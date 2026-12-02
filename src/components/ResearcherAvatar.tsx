@@ -12,9 +12,9 @@ interface ResearcherAvatarProps {
 const SIZE_CLASSES = {
   xs: 'w-6 h-6 text-[9px]',
   sm: 'w-8 h-8 text-[10px]',
-  md: 'w-11 h-11 text-xs',
-  lg: 'w-14 h-14 text-sm',
-  xl: 'w-20 h-20 text-base',
+  md: 'w-10 h-10 text-xs',
+  lg: 'w-12 h-12 text-xs',
+  xl: 'w-16 h-16 text-sm',
 };
 
 export const ResearcherAvatar: React.FC<ResearcherAvatarProps> = ({
@@ -25,24 +25,21 @@ export const ResearcherAvatar: React.FC<ResearcherAvatarProps> = ({
 }) => {
   const [imgError, setImgError] = useState(false);
   const axis = AXIS_MAP[researcher.primaryAxis];
-  const initials = researcher.name
-    .split(' ')
-    .filter((p) => p.length > 2 || p === researcher.name.split(' ')[0])
-    .slice(0, 2)
-    .map((s) => s[0])
-    .join('')
-    .toUpperCase();
+  const parts = researcher.name.trim().split(/\s+/);
+  const initials = (
+    parts.length > 1 ? `${parts[0][0]}${parts[parts.length - 1][0]}` : parts[0].slice(0, 2)
+  ).toUpperCase();
 
   const ringStyle = showAxisRing
     ? {
-        boxShadow: `0 0 0 2px ${axis.color}`,
+        boxShadow: `0 0 0 1.5px ${axis.color}`,
       }
     : undefined;
 
   if (researcher.photoUrl && !imgError) {
     return (
       <div
-        className={`relative rounded-full overflow-hidden shrink-0 bg-slate-800 ${SIZE_CLASSES[size]} ${className}`}
+        className={`relative rounded-full overflow-hidden shrink-0 bg-slate-200 dark:bg-slate-800 ${SIZE_CLASSES[size]} ${className}`}
         style={ringStyle}
       >
         <img
@@ -56,28 +53,17 @@ export const ResearcherAvatar: React.FC<ResearcherAvatarProps> = ({
     );
   }
 
-  // Stylized Portrait Silhouette + Initials fallback when photo isn't uploaded yet
   return (
     <div
-      className={`relative rounded-full overflow-hidden shrink-0 flex items-center justify-center select-none ${SIZE_CLASSES[size]} ${className}`}
+      className={`relative rounded-full overflow-hidden shrink-0 flex items-center justify-center select-none font-mono-code font-bold tracking-tight ${SIZE_CLASSES[size]} ${className}`}
       style={{
         ...ringStyle,
-        background: `radial-gradient(circle at 35% 25%, ${axis.color}55 0%, #16222f 80%)`,
+        background: `linear-gradient(135deg, ${axis.color}28 0%, rgba(15, 23, 42, 0.92) 100%)`,
+        color: '#F8FAFC',
       }}
       title={researcher.name}
     >
-      {/* Subtle human portrait silhouette SVG */}
-      <svg
-        viewBox="0 0 40 40"
-        className="absolute inset-0 w-full h-full opacity-35 text-slate-200"
-        fill="currentColor"
-      >
-        <circle cx="20" cy="14" r="7" />
-        <path d="M7 37c0-7.2 5.8-13 13-13s13 5.8 13 13H7z" />
-      </svg>
-      <span className="relative z-10 font-display font-bold text-white drop-shadow-xs tracking-tight">
-        {initials}
-      </span>
+      <span>{initials}</span>
     </div>
   );
 };

@@ -1,11 +1,12 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import {
-  ExternalLink,
+  ArrowUpRight,
   Folder,
+  GitBranch,
+  Mail,
   MessageSquare,
   Plus,
   RefreshCw,
-  ShieldCheck,
   Wifi,
   X,
 } from 'lucide-react';
@@ -19,6 +20,7 @@ import { POST_KIND_META, UI } from '../i18n';
 import {
   AxisId,
   Lang,
+  LatentBridge,
   MuralFolderId,
   MuralPost,
   MuralPostKind,
@@ -29,24 +31,25 @@ import { ResearcherAvatar } from './ResearcherAvatar';
 
 interface MuralViewProps {
   researchers: Researcher[];
+  bridges: LatentBridge[];
   lang: Lang;
   onSelectResearcher: (id: string) => void;
+  onOpenWarmIntro: (target: Researcher, bridge: LatentBridge | null, fromId?: string) => void;
   onPostsLoaded?: (count: number) => void;
 }
 
-// Honest fallback posts ONLY shown if offline / API unreachable — ZERO fake professor quotes!
 const FALLBACK_POSTS: MuralPost[] = [
   {
     id: 'sys-welcome',
     folderId: 'general',
     kind: 'discussion',
-    title: 'Guia Rápido do Mural & Fórum CLIMARES (Sincronizado Online)',
-    authorName: 'Sistema CLIMARES Hub',
-    authorUnit: 'Plataforma Aberta',
+    title: 'Mural & Fórum Científico CLIMARES (Sincronizado via GitHub Issues)',
+    authorName: 'Coordenação Digital CLIMARES',
+    authorUnit: 'IEE-USP',
     isSystemSeed: true,
     createdAt: 'Nov 2026',
-    body: 'Este Mural unifica Tópicos Gerais, Avisos Administrativos FAPESP, Ofertas de Dados/Modelos e Buscas de Parceria entre os 11 Eixos.\n\nToda publicação criada aqui fica visível online em tempo real para todos os membros do Centro.',
-    tags: ['Guia', '11 Eixos'],
+    body: 'Este canal centraliza ofertas de bases de dados, demandas de variáveis entre os 11 Eixos Temáticos, chamadas para artigos conjuntos e avisos administrativos FAPESP.\n\nToda publicação submetida via GitHub Issues fica imediatamente disponível online para todos os pesquisadores do Centro.',
+    tags: ['Governança', '11 Eixos'],
     pinned: true,
     repliesCount: 0,
   },
@@ -60,19 +63,28 @@ const FALLBACK_POSTS: MuralPost[] = [
     authorUnit: 'IAG-USP',
     authorAxis: 1,
     createdAt: 'Nov 2026',
-    body: 'Disponibilizo a ferramenta web CMIP7 Area Explorer (https://mgpcamargo.github.io/cmip7-area-explorer/) para seleção de recortes espaciais, verificação de variáveis CMIP7 (MIP-DRS7) e geração automática de scripts Python/wget para qualquer bacia ou região estudada pelos 11 Eixos.',
-    tags: ['CMIP7', 'ESGF-NG', 'Dados Climáticos'],
+    body: 'Disponibilizo a aplicação web CMIP7 Area Explorer (https://mgpcamargo.github.io/cmip7-area-explorer/) para seleção interativa de recortes espaciais sobre bacias sul-americanas, inspeção de variáveis MIP-DRS7 e geração automatizada de scripts de download CMIP7 para uso nos demais eixos.',
+    tags: ['CMIP7', 'ESGF-NG', 'Projeções Climáticas'],
     repliesCount: 0,
   },
 ];
 
 export const MuralView: React.FC<MuralViewProps> = ({
   researchers,
+  bridges,
   lang,
   onSelectResearcher,
+  onOpenWarmIntro,
   onPostsLoaded,
 }) => {
   const t = UI[lang].mural;
+  const [subTab, setSubTab] = useState<'matchmaker' | 'board'>('matchmaker');
+
+  // Matchmaker state
+  const [myAxis, setMyAxis] = useState<AxisId | 'all'>('all');
+  const [myResearcherId, setMyResearcherId] = useState<string>('all');
+
+  // Board state
   const [posts, setPosts] = useState<MuralPost[]>(FALLBACK_POSTS);
   const [loading, setLoading] = useState<boolean>(true);
   const [activeFolder, setActiveFolder] = useState<MuralFolderId>('all');
@@ -115,34 +127,26 @@ export const MuralView: React.FC<MuralViewProps> = ({
     loadPosts();
   }, []);
 
-  const folders: {
-    id: MuralFolderId;
-    label: string;
-    code: string;
-    color: string;
-    icon?: React.ReactNode;
-  }[] = useMemo(() => {
+  // Matchmaker filtered bridges
+  const matchedBridges = useMemo(() => {
+    return bridges
+      .filter((b) => {
+        if (myResearcherId !== 'all') {
+          return b.sourceId === myResearcherId || b.targetId === myResearcherId;
+        }
+        if (myAxis !== 'all') {
+          return b.sourceAxis === myAxis || b.targetAxis === myAxis;
+        }
+        return true;
+      })
+      .slice(0, 48);
+  }, [bridges, myAxis, myResearcherId]);
+
+  const folders = useMemo(() => {
     return [
-      {
-        id: 'all',
-        label: t.allFolders,
-        code: 'TUDO',
-        color: '#0D9488',
-      },
-      {
-        id: 'general',
-        label: t.generalFolder,
-        code: 'GERAL',
-        color: '#14B8A6',
-        icon: <MessageSquare className="w-3.5 h-3.5" />,
-      },
-      {
-        id: 'admin',
-        label: t.adminFolder,
-        code: 'FAPESP',
-        color: '#F59E0B',
-        icon: <ShieldCheck className="w-3.5 h-3.5" />,
-      },
+      { id: 'all' as MuralFolderId, label: t.allFolders, code: 'TUDO', color: '#0D9488' },
+      { id: 'general' as MuralFolderId, label: t.generalFolder, code: 'GERAL', color: '#14B8A6' },
+      { id: 'admin' as MuralFolderId, label: t.adminFolder, code: 'FAPESP', color: '#F59E0B' },
       ...AXES.map((ax) => ({
         id: `axis-${ax.id}` as MuralFolderId,
         label: ax.shortName[lang],
@@ -169,14 +173,10 @@ export const MuralView: React.FC<MuralViewProps> = ({
   }, [posts, activeFolder, kindFilter]);
 
   const activePost = useMemo(
-    () =>
-      filteredPosts.find((p) => p.id === selectedPostId) ||
-      filteredPosts[0] ||
-      null,
+    () => filteredPosts.find((p) => p.id === selectedPostId) || filteredPosts[0] || null,
     [filteredPosts, selectedPostId]
   );
 
-  // Fetch live comments when selecting a GitHub-backed post
   useEffect(() => {
     if (!activePost?.issueNumber || repliesMap[activePost.id]) return;
     let cancelled = false;
@@ -200,7 +200,7 @@ export const MuralView: React.FC<MuralViewProps> = ({
     kind: newKind,
     title: newTitle || 'Nova publicação CLIMARES',
     body: newBody,
-    authorName: newAuthorName || 'Pesquisador(a) CLIMARES',
+    authorName: newAuthorName || 'Pesquisador CLIMARES',
     authorUnit: newAuthorUnit || undefined,
     authorAxis: newAuthorAxis,
   });
@@ -208,307 +208,500 @@ export const MuralView: React.FC<MuralViewProps> = ({
   const mailtoPostUrl = `mailto:climares@iee.usp.br?subject=${encodeURIComponent(
     `[Mural CLIMARES - ${newFolder.toUpperCase()}] ${newTitle}`
   )}&body=${encodeURIComponent(
-    `Autor(a): ${newAuthorName} (${newAuthorUnit}, Eixo ${newAuthorAxis})\nTipo: ${POST_KIND_META[newKind].pt}\n\n${newBody}`
+    `Autor: ${newAuthorName} (${newAuthorUnit}, Eixo ${newAuthorAxis})\nTipo: ${POST_KIND_META[newKind].pt}\n\n${newBody}`
   )}`;
+
+  const sortedPeople = useMemo(
+    () => [...researchers].sort((a, b) => a.name.localeCompare(b.name, 'pt-BR')),
+    [researchers]
+  );
 
   return (
     <div className="space-y-4">
-      {/* Top Bar: Unified Post Types (Discussion | Offer | Need | Joint Paper) + New Post */}
-      <div className="bg-white dark:bg-[#121C26] rounded-2xl border border-slate-200 dark:border-slate-800 p-3 flex flex-wrap items-center justify-between gap-3">
-        <div className="flex flex-wrap items-center gap-1.5">
+      {/* Mode Switcher Bar */}
+      <div className="bg-white dark:bg-[#0B1118] rounded-2xl border border-slate-900/[0.08] dark:border-white/[0.08] p-3.5 flex flex-wrap items-center justify-between gap-3">
+        <div className="inline-flex rounded-xl bg-slate-100 dark:bg-[#060A0F] p-1 border border-slate-900/[0.06] dark:border-white/[0.06]">
           <button
-            onClick={() => setKindFilter('all')}
-            className={`px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer ${
-              kindFilter === 'all'
-                ? 'bg-teal-600 text-white'
-                : 'bg-slate-50 dark:bg-[#0B1219] text-slate-600 dark:text-slate-300'
+            onClick={() => setSubTab('matchmaker')}
+            className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer ${
+              subTab === 'matchmaker'
+                ? 'bg-white dark:bg-[#141E2B] text-slate-950 dark:text-white shadow-2xs'
+                : 'text-slate-500 dark:text-slate-400'
             }`}
           >
-            {t.allKinds}
+            <GitBranch className="w-3.5 h-3.5 text-amber-500" />
+            {t.tabMatchmaker}
+            <span className="font-mono-code text-[10px] opacity-75">{bridges.length}</span>
           </button>
-          {(['offer', 'need', 'paper', 'discussion'] as MuralPostKind[]).map((k) => {
-            const meta = POST_KIND_META[k];
-            const active = kindFilter === k;
-            return (
-              <button
-                key={k}
-                onClick={() => setKindFilter(active ? 'all' : k)}
-                className={`px-3 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${
-                  active
-                    ? 'bg-slate-900 dark:bg-slate-700 text-white border-transparent'
-                    : 'bg-slate-50 dark:bg-[#0B1219] text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-800'
-                }`}
-              >
-                {meta.emoji} {meta[lang]}
-              </button>
-            );
-          })}
+          <button
+            onClick={() => setSubTab('board')}
+            className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer ${
+              subTab === 'board'
+                ? 'bg-white dark:bg-[#141E2B] text-slate-950 dark:text-white shadow-2xs'
+                : 'text-slate-500 dark:text-slate-400'
+            }`}
+          >
+            <MessageSquare className="w-3.5 h-3.5 text-teal-500" />
+            {t.tabBoard}
+            <span className="font-mono-code text-[10px] opacity-75">{posts.length}</span>
+          </button>
         </div>
 
         <div className="flex items-center gap-2">
-          <span className="hidden xl:inline-flex items-center gap-1.5 text-[11px] font-medium text-emerald-600 dark:text-emerald-400">
-            <Wifi className="w-3.5 h-3.5" />
-            {t.liveSynced}
-          </span>
-          <button
-            onClick={loadPosts}
-            className="p-2 rounded-xl border border-slate-200 dark:border-slate-800 text-slate-500 hover:text-teal-500 cursor-pointer"
-            title="Atualizar feed online"
-          >
-            <RefreshCw className={`w-3.5 h-3.5 ${loading ? 'animate-spin' : ''}`} />
-          </button>
+          {subTab === 'board' && (
+            <>
+              <span className="hidden xl:inline-flex items-center gap-1.5 text-[11px] font-mono-code text-emerald-600 dark:text-emerald-400">
+                <Wifi className="w-3.5 h-3.5" />
+                {t.liveSynced}
+              </span>
+              <button
+                onClick={loadPosts}
+                className="p-2 rounded-lg border border-slate-900/10 dark:border-white/10 text-slate-500 hover:text-teal-500 cursor-pointer"
+                title="Sincronizar"
+              >
+                <RefreshCw className={`w-3.5 h-3.5 ${loading ? 'animate-spin' : ''}`} />
+              </button>
+            </>
+          )}
           <button
             onClick={() => {
               if (activeFolder !== 'all') setNewFolder(activeFolder);
               setModalOpen(true);
             }}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-teal-600 text-white hover:bg-teal-500 shadow-xs cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-white dark:bg-white dark:text-slate-950 hover:opacity-90 cursor-pointer"
           >
-            <Plus className="w-4 h-4" />
-            {t.newPost.replace('+ ', '')}
+            <Plus className="w-3.5 h-3.5" />
+            {t.newPost}
           </button>
         </div>
       </div>
 
-      {/* Main 3-Column Layout: Folders | Unified Feed | Active Thread */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
-        {/* Left: Folders (All + Geral + Admin FAPESP + 11 Axes) */}
-        <aside className="lg:col-span-3 bg-white dark:bg-[#121C26] rounded-2xl border border-slate-200 dark:border-slate-800 p-3 space-y-1 max-h-[650px] overflow-y-auto">
-          <div className="px-2 py-1 text-xs font-bold text-slate-400 flex items-center gap-1.5">
-            <Folder className="w-3.5 h-3.5 text-teal-500" />
-            Pastas
-          </div>
-          {folders.map((f) => {
-            const active = f.id === activeFolder;
-            const cnt = folderCounts[f.id] || 0;
-            return (
-              <button
-                key={f.id}
-                onClick={() => setActiveFolder(f.id)}
-                className={`w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-xl text-xs font-semibold transition cursor-pointer ${
-                  active
-                    ? 'bg-slate-900 dark:bg-slate-800 text-white'
-                    : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/50'
-                }`}
-              >
-                <div className="flex items-center gap-2 min-w-0">
-                  <span
-                    className="px-1.5 py-0.5 rounded text-[10px] font-mono-code font-bold text-white shrink-0"
-                    style={{ backgroundColor: f.color }}
-                  >
-                    {f.code}
-                  </span>
-                  <span className="truncate">{f.label}</span>
-                </div>
-                {cnt > 0 && (
-                  <span className="text-[10px] font-mono-code px-1.5 py-0.2 rounded-full bg-teal-500/15 text-teal-600 dark:text-teal-300 font-bold">
-                    {cnt}
-                  </span>
-                )}
-              </button>
-            );
-          })}
-        </aside>
-
-        {/* Center: Feed Cards */}
-        <section className="lg:col-span-4 bg-white dark:bg-[#121C26] rounded-2xl border border-slate-200 dark:border-slate-800 p-4 space-y-2.5 max-h-[650px] overflow-y-auto">
-          {filteredPosts.length === 0 ? (
-            <div className="py-12 text-center space-y-3">
+      {subTab === 'matchmaker' ? (
+        /* TAB 1: CROSS-AXIS MATCHMAKER */
+        <div className="space-y-4">
+          {/* Personalization Bar ("Quem é você?" / "Qual o seu Eixo?") */}
+          <div className="bg-white dark:bg-[#0B1118] rounded-2xl border border-slate-900/[0.08] dark:border-white/[0.08] p-4 flex flex-wrap items-center justify-between gap-4">
+            <div className="space-y-0.5 max-w-xl">
+              <h3 className="font-display font-bold text-sm sm:text-base text-slate-950 dark:text-white">
+                {lang === 'pt'
+                  ? 'Pareamento Científico Empírico entre os 11 Eixos'
+                  : 'Empirical Cross-Axis Collaborator Matchmaking'}
+              </h3>
               <p className="text-xs text-slate-500 dark:text-slate-400">
                 {lang === 'pt'
-                  ? 'Nenhuma publicação nesta pasta ainda.'
-                  : 'No posts in this folder yet.'}
+                  ? 'Pares de pesquisadores de eixos distintos que publicam sobre os mesmos tópicos OpenAlex ou atuam nos mesmos territórios, mas ainda não possuem artigos juntos.'
+                  : 'Researcher pairs from distinct axes sharing empirical OpenAlex topics or study territories with zero joint papers so far.'}
               </p>
-              <button
-                onClick={() => {
-                  if (activeFolder !== 'all') setNewFolder(activeFolder);
-                  setModalOpen(true);
-                }}
-                className="px-3.5 py-2 rounded-xl text-xs font-bold bg-teal-600 text-white cursor-pointer"
-              >
-                {t.newPost}
-              </button>
             </div>
-          ) : (
-            filteredPosts.map((p) => {
-              const kMeta = POST_KIND_META[p.kind];
-              const linkedMember = p.authorResearcherId ? rById.get(p.authorResearcherId) : undefined;
-              const isSel = activePost?.id === p.id;
+
+            <div className="flex flex-wrap items-center gap-2">
+              <select
+                value={myAxis}
+                onChange={(e) => {
+                  setMyAxis(e.target.value === 'all' ? 'all' : (Number(e.target.value) as AxisId));
+                  setMyResearcherId('all');
+                }}
+                className="text-xs font-semibold bg-slate-50 dark:bg-[#060A0F] border border-slate-900/10 dark:border-white/10 rounded-xl px-3 py-2 text-slate-800 dark:text-slate-200 cursor-pointer"
+              >
+                <option value="all">
+                  {lang === 'pt' ? 'Filtrar por Eixo (Todos)' : 'Filter by Axis (All)'}
+                </option>
+                {AXES.map((ax) => (
+                  <option key={ax.id} value={ax.id}>
+                    {ax.code} — {ax.shortName[lang]}
+                  </option>
+                ))}
+              </select>
+
+              <select
+                value={myResearcherId}
+                onChange={(e) => setMyResearcherId(e.target.value)}
+                className="text-xs font-semibold bg-slate-50 dark:bg-[#060A0F] border border-slate-900/10 dark:border-white/10 rounded-xl px-3 py-2 text-slate-800 dark:text-slate-200 max-w-[260px] cursor-pointer"
+              >
+                <option value="all">
+                  {lang === 'pt' ? 'Filtrar por Pesquisador (Todos)' : 'Filter by Researcher (All)'}
+                </option>
+                {sortedPeople.map((r) => (
+                  <option key={r.id} value={r.id}>
+                    {r.name} ({AXIS_MAP[r.primaryAxis].code})
+                  </option>
+                ))}
+              </select>
+            </div>
+          </div>
+
+          {/* Matchmaker Cards Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3.5">
+            {matchedBridges.map((br) => {
+              const rA = rById.get(br.sourceId);
+              const rB = rById.get(br.targetId);
+              if (!rA || !rB) return null;
+              const axA = AXIS_MAP[rA.primaryAxis];
+              const axB = AXIS_MAP[rB.primaryAxis];
+              const senderId =
+                myResearcherId !== 'all'
+                  ? myResearcherId
+                  : myAxis !== 'all'
+                  ? rA.primaryAxis === myAxis
+                    ? rA.id
+                    : rB.id
+                  : rA.id;
+              const targetPerson = senderId === rA.id ? rB : rA;
 
               return (
-                <button
-                  key={p.id}
-                  onClick={() => setSelectedPostId(p.id)}
-                  className={`w-full text-left p-3.5 rounded-xl border transition cursor-pointer ${
-                    isSel
-                      ? 'bg-teal-500/10 border-teal-500/50'
-                      : 'bg-slate-50 dark:bg-[#0B1219] border-slate-200/80 dark:border-slate-800 hover:border-slate-400'
-                  }`}
+                <div
+                  key={br.id}
+                  className="bg-white dark:bg-[#0B1118] rounded-2xl border border-slate-900/[0.08] dark:border-white/[0.08] hover:border-teal-500/50 transition p-4 flex flex-col justify-between gap-3.5"
                 >
-                  <div className="flex items-center justify-between gap-2 mb-1.5">
-                    <span
-                      className={`text-[10px] font-bold px-2 py-0.5 rounded-md border ${kMeta.badgeCls}`}
-                    >
-                      {kMeta.emoji} {kMeta[lang]}
-                    </span>
-                    <span className="text-[10px] font-mono-code text-slate-400">
-                      {p.createdAt}
-                    </span>
-                  </div>
-
-                  <h3 className="font-display font-bold text-xs sm:text-sm text-slate-900 dark:text-white leading-snug">
-                    {p.title}
-                  </h3>
-
-                  <div className="flex items-center justify-between gap-2 mt-2.5">
-                    <div className="flex items-center gap-2 min-w-0">
-                      {linkedMember && <ResearcherAvatar researcher={linkedMember} size="xs" />}
-                      <span className="text-[11px] font-semibold text-slate-600 dark:text-slate-300 truncate">
-                        {p.authorName}
+                  <div className="space-y-3">
+                    <div className="flex items-center justify-between gap-2">
+                      <div className="flex items-center gap-1.5">
+                        <span
+                          className="px-1.5 py-0.5 rounded text-[10px] font-mono-code font-bold text-white"
+                          style={{ backgroundColor: axA.color }}
+                        >
+                          {axA.code}
+                        </span>
+                        <span className="text-xs font-mono-code text-slate-400">↔</span>
+                        <span
+                          className="px-1.5 py-0.5 rounded text-[10px] font-mono-code font-bold text-white"
+                          style={{ backgroundColor: axB.color }}
+                        >
+                          {axB.code}
+                        </span>
+                      </div>
+                      <span className="text-[11px] font-mono-code font-bold text-amber-600 dark:text-amber-400">
+                        {br.score}% {lang === 'pt' ? 'sinergia' : 'synergy'}
                       </span>
                     </div>
-                    <span className="text-[10px] font-mono-code text-teal-600 dark:text-teal-400 font-bold shrink-0">
-                      {p.repliesCount} {t.replies}
-                    </span>
+
+                    {/* Paired Researchers */}
+                    <div className="grid grid-cols-2 gap-2">
+                      {[rA, rB].map((person) => (
+                        <button
+                          key={person.id}
+                          onClick={() => onSelectResearcher(person.id)}
+                          className="text-left p-2 rounded-xl bg-slate-900/[0.025] dark:bg-white/[0.03] hover:bg-teal-500/10 transition cursor-pointer"
+                        >
+                          <div className="flex items-center gap-2">
+                            <ResearcherAvatar researcher={person} size="xs" />
+                            <span className="font-display font-bold text-xs text-slate-900 dark:text-white truncate">
+                              {person.name}
+                            </span>
+                          </div>
+                          <div className="text-[10px] text-slate-500 dark:text-slate-400 truncate mt-1">
+                            {person.unit}
+                          </div>
+                        </button>
+                      ))}
+                    </div>
+
+                    {/* Empirical Convergence Reasons */}
+                    <div className="space-y-1">
+                      {br.reasons.map((reason, idx) => (
+                        <p
+                          key={idx}
+                          className="text-[11px] text-slate-600 dark:text-slate-300 leading-snug"
+                        >
+                          · {reason.text[lang]}
+                        </p>
+                      ))}
+                    </div>
                   </div>
+
+                  <div className="pt-2.5 border-t border-slate-900/[0.06] dark:border-white/[0.06] flex items-center justify-between gap-2">
+                    <span className="text-[10px] font-mono-code text-slate-400 truncate">
+                      {br.reasons[0]?.shortTag[lang]}
+                    </span>
+                    <button
+                      onClick={() => onOpenWarmIntro(targetPerson, br, senderId)}
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-teal-600 text-white hover:bg-teal-500 shrink-0 cursor-pointer"
+                    >
+                      <Mail className="w-3 h-3" />
+                      {lang === 'pt' ? 'Apresentar Par' : 'Connect Pair'}
+                    </button>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      ) : (
+        /* TAB 2: LIVE SHARED MURAL & FORUM */
+        <div className="space-y-3">
+          {/* Post Kind Filter Pills */}
+          <div className="flex flex-wrap items-center gap-1.5">
+            <button
+              onClick={() => setKindFilter('all')}
+              className={`px-3 py-1 rounded-lg text-xs font-semibold transition cursor-pointer ${
+                kindFilter === 'all'
+                  ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-950'
+                  : 'bg-white dark:bg-[#0B1118] border border-slate-900/10 dark:border-white/10 text-slate-600 dark:text-slate-300'
+              }`}
+            >
+              {t.allKinds}
+            </button>
+            {(['offer', 'need', 'paper', 'discussion'] as MuralPostKind[]).map((k) => {
+              const meta = POST_KIND_META[k];
+              const active = kindFilter === k;
+              return (
+                <button
+                  key={k}
+                  onClick={() => setKindFilter(active ? 'all' : k)}
+                  className={`px-3 py-1 rounded-lg text-xs font-semibold border transition cursor-pointer ${
+                    active
+                      ? 'bg-teal-600 text-white border-teal-600'
+                      : 'bg-white dark:bg-[#0B1118] text-slate-600 dark:text-slate-300 border-slate-900/10 dark:border-white/10'
+                  }`}
+                >
+                  {meta[lang]}
                 </button>
               );
-            })
-          )}
-        </section>
+            })}
+          </div>
 
-        {/* Right: Active Post & Live Replies */}
-        <section className="lg:col-span-5 bg-white dark:bg-[#121C26] rounded-2xl border border-slate-200 dark:border-slate-800 p-5 flex flex-col justify-between max-h-[650px]">
-          {activePost ? (
-            <>
-              <div className="overflow-y-auto space-y-4 pr-1">
-                <div className="pb-4 border-b border-slate-200 dark:border-slate-800">
-                  <div className="flex items-center justify-between gap-2 mb-2.5">
-                    <span
-                      className={`text-xs font-bold px-2.5 py-0.5 rounded-lg border ${
-                        POST_KIND_META[activePost.kind].badgeCls
-                      }`}
-                    >
-                      {POST_KIND_META[activePost.kind].emoji}{' '}
-                      {POST_KIND_META[activePost.kind][lang]}
-                    </span>
-                    <span className="text-xs font-mono-code text-slate-400">
-                      {activePost.createdAt}
-                    </span>
-                  </div>
-
-                  <h2 className="font-display font-extrabold text-base sm:text-lg text-slate-900 dark:text-white leading-snug">
-                    {activePost.title}
-                  </h2>
-
-                  {/* Author row */}
-                  <div className="flex items-center gap-2.5 mt-3">
-                    {activePost.authorResearcherId && rById.get(activePost.authorResearcherId) ? (
-                      <button
-                        onClick={() => onSelectResearcher(activePost.authorResearcherId!)}
-                        className="flex items-center gap-2.5 cursor-pointer group"
-                      >
-                        <ResearcherAvatar
-                          researcher={rById.get(activePost.authorResearcherId)!}
-                          size="sm"
-                        />
-                        <div className="text-left">
-                          <div className="text-xs font-bold text-slate-900 dark:text-white group-hover:text-teal-400">
-                            {activePost.authorName}
-                          </div>
-                          <div className="text-[11px] text-slate-400">
-                            {activePost.authorUnit}
-                            {activePost.authorAxis
-                              ? ` • ${AXIS_MAP[activePost.authorAxis].code}`
-                              : ''}
-                          </div>
-                        </div>
-                      </button>
-                    ) : (
-                      <div className="text-xs font-bold text-slate-700 dark:text-slate-300">
-                        {activePost.authorName}
-                        {activePost.authorUnit ? ` (${activePost.authorUnit})` : ''}
-                      </div>
-                    )}
-                  </div>
-
-                  <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-200 mt-3.5 leading-relaxed whitespace-pre-line">
-                    {activePost.body}
-                  </p>
-                </div>
-
-                {/* Live Comments / Replies */}
-                <div className="space-y-2.5">
-                  {loadingReplies && (
-                    <p className="text-xs text-slate-400">Carregando respostas...</p>
-                  )}
-                  {(repliesMap[activePost.id] || []).map((rep) => (
-                    <div
-                      key={rep.id}
-                      className="p-3 rounded-xl bg-slate-50 dark:bg-[#0B1219] border border-slate-200 dark:border-slate-800"
-                    >
-                      <div className="flex items-center justify-between text-[11px] mb-1">
-                        <strong className="text-slate-900 dark:text-white">
-                          {rep.authorName}
-                        </strong>
-                        <span className="font-mono-code text-slate-400">{rep.createdAt}</span>
-                      </div>
-                      <p className="text-xs text-slate-700 dark:text-slate-300 whitespace-pre-line">
-                        {rep.body}
-                      </p>
-                    </div>
-                  ))}
-                </div>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
+            {/* Channels Sidebar */}
+            <aside className="lg:col-span-3 bg-white dark:bg-[#0B1118] rounded-2xl border border-slate-900/[0.08] dark:border-white/[0.08] p-3 space-y-1 max-h-[640px] overflow-y-auto">
+              <div className="px-2 py-1 text-[10px] font-mono-code font-bold uppercase tracking-widest text-slate-400 flex items-center gap-1.5">
+                <Folder className="w-3.5 h-3.5 text-teal-500" />
+                {lang === 'pt' ? 'Canais' : 'Channels'}
               </div>
-
-              {/* Action Footer: Reply Live on GitHub Issue */}
-              <div className="pt-3 mt-4 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between gap-2">
-                <span className="text-[11px] text-slate-400">
-                  {lang === 'pt'
-                    ? 'Respostas ficam públicas e visíveis para todos os 11 Eixos.'
-                    : 'Replies are public and visible to all 11 Axes.'}
-                </span>
-                {activePost.issueUrl ? (
-                  <a
-                    href={`${activePost.issueUrl}#issuecomment-new`}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-teal-600 text-white hover:bg-teal-500 shrink-0"
-                  >
-                    {t.replyBtn} <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
-                ) : (
+              {folders.map((f) => {
+                const active = f.id === activeFolder;
+                const cnt = folderCounts[f.id] || 0;
+                return (
                   <button
-                    onClick={() => setModalOpen(true)}
-                    className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-teal-600 text-white hover:bg-teal-500 shrink-0 cursor-pointer"
+                    key={f.id}
+                    onClick={() => setActiveFolder(f.id)}
+                    className={`w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-xl text-xs font-semibold transition cursor-pointer ${
+                      active
+                        ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-950'
+                        : 'text-slate-700 dark:text-slate-300 hover:bg-slate-900/[0.04] dark:hover:bg-white/[0.04]'
+                    }`}
+                  >
+                    <div className="flex items-center gap-2 min-w-0">
+                      <span
+                        className="px-1.5 py-0.5 rounded text-[9px] font-mono-code font-bold text-white shrink-0"
+                        style={{ backgroundColor: f.color }}
+                      >
+                        {f.code}
+                      </span>
+                      <span className="truncate">{f.label}</span>
+                    </div>
+                    {cnt > 0 && (
+                      <span className="text-[10px] font-mono-code px-1.5 py-0.2 rounded bg-teal-500/15 text-teal-600 dark:text-teal-300 font-bold">
+                        {cnt}
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
+            </aside>
+
+            {/* Feed List */}
+            <section className="lg:col-span-4 bg-white dark:bg-[#0B1118] rounded-2xl border border-slate-900/[0.08] dark:border-white/[0.08] p-4 space-y-2.5 max-h-[640px] overflow-y-auto">
+              {filteredPosts.length === 0 ? (
+                <div className="py-12 text-center space-y-3">
+                  <p className="text-xs text-slate-500 dark:text-slate-400">
+                    {lang === 'pt'
+                      ? 'Nenhuma publicação neste canal ainda.'
+                      : 'No posts in this channel yet.'}
+                  </p>
+                  <button
+                    onClick={() => {
+                      if (activeFolder !== 'all') setNewFolder(activeFolder);
+                      setModalOpen(true);
+                    }}
+                    className="px-3.5 py-2 rounded-lg text-xs font-semibold bg-teal-600 text-white cursor-pointer"
                   >
                     {t.newPost}
                   </button>
-                )}
-              </div>
-            </>
-          ) : null}
-        </section>
-      </div>
+                </div>
+              ) : (
+                filteredPosts.map((p) => {
+                  const kMeta = POST_KIND_META[p.kind];
+                  const linkedMember = p.authorResearcherId
+                    ? rById.get(p.authorResearcherId)
+                    : undefined;
+                  const isSel = activePost?.id === p.id;
 
-      {/* New Live Shared Post Modal */}
+                  return (
+                    <button
+                      key={p.id}
+                      onClick={() => setSelectedPostId(p.id)}
+                      className={`w-full text-left p-3.5 rounded-xl border transition cursor-pointer ${
+                        isSel
+                          ? 'bg-teal-500/[0.08] border-teal-500/50'
+                          : 'bg-slate-900/[0.015] dark:bg-white/[0.015] border-slate-900/[0.07] dark:border-white/[0.07] hover:border-slate-400'
+                      }`}
+                    >
+                      <div className="flex items-center justify-between gap-2 mb-1.5">
+                        <span
+                          className={`text-[10px] font-mono-code font-bold px-2 py-0.5 rounded border ${kMeta.badgeCls}`}
+                        >
+                          {lang === 'pt' ? kMeta.codePt : kMeta.codeEn}
+                        </span>
+                        <span className="text-[10px] font-mono-code text-slate-400">
+                          {p.createdAt}
+                        </span>
+                      </div>
+
+                      <h3 className="font-display font-bold text-xs sm:text-sm text-slate-900 dark:text-white leading-snug">
+                        {p.title}
+                      </h3>
+
+                      <div className="flex items-center justify-between gap-2 mt-2.5">
+                        <div className="flex items-center gap-2 min-w-0">
+                          {linkedMember && (
+                            <ResearcherAvatar researcher={linkedMember} size="xs" />
+                          )}
+                          <span className="text-[11px] font-medium text-slate-600 dark:text-slate-300 truncate">
+                            {p.authorName}
+                          </span>
+                        </div>
+                        <span className="text-[10px] font-mono-code text-teal-600 dark:text-teal-400 font-semibold shrink-0">
+                          {p.repliesCount} {t.replies}
+                        </span>
+                      </div>
+                    </button>
+                  );
+                })
+              )}
+            </section>
+
+            {/* Active Thread Reader */}
+            <section className="lg:col-span-5 bg-white dark:bg-[#0B1118] rounded-2xl border border-slate-900/[0.08] dark:border-white/[0.08] p-5 flex flex-col justify-between max-h-[640px]">
+              {activePost ? (
+                <>
+                  <div className="overflow-y-auto space-y-4 pr-1">
+                    <div className="pb-4 border-b border-slate-900/[0.08] dark:border-white/[0.08]">
+                      <div className="flex items-center justify-between gap-2 mb-2.5">
+                        <span
+                          className={`text-[10px] font-mono-code font-bold px-2 py-0.5 rounded border ${
+                            POST_KIND_META[activePost.kind].badgeCls
+                          }`}
+                        >
+                          {POST_KIND_META[activePost.kind][lang]}
+                        </span>
+                        <span className="text-xs font-mono-code text-slate-400">
+                          {activePost.createdAt}
+                        </span>
+                      </div>
+
+                      <h2 className="font-display font-extrabold text-base sm:text-lg text-slate-950 dark:text-white leading-snug">
+                        {activePost.title}
+                      </h2>
+
+                      <div className="flex items-center gap-2.5 mt-3">
+                        {activePost.authorResearcherId &&
+                        rById.get(activePost.authorResearcherId) ? (
+                          <button
+                            onClick={() => onSelectResearcher(activePost.authorResearcherId!)}
+                            className="flex items-center gap-2.5 cursor-pointer group"
+                          >
+                            <ResearcherAvatar
+                              researcher={rById.get(activePost.authorResearcherId)!}
+                              size="sm"
+                            />
+                            <div className="text-left">
+                              <div className="text-xs font-bold text-slate-900 dark:text-white group-hover:text-teal-500">
+                                {activePost.authorName}
+                              </div>
+                              <div className="text-[11px] text-slate-400">
+                                {activePost.authorUnit}
+                                {activePost.authorAxis
+                                  ? ` · ${AXIS_MAP[activePost.authorAxis].code}`
+                                  : ''}
+                              </div>
+                            </div>
+                          </button>
+                        ) : (
+                          <div className="text-xs font-bold text-slate-700 dark:text-slate-300">
+                            {activePost.authorName}
+                            {activePost.authorUnit ? ` (${activePost.authorUnit})` : ''}
+                          </div>
+                        )}
+                      </div>
+
+                      <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-200 mt-3.5 leading-relaxed whitespace-pre-line">
+                        {activePost.body}
+                      </p>
+                    </div>
+
+                    <div className="space-y-2.5">
+                      {loadingReplies && (
+                        <p className="text-xs text-slate-400">Carregando respostas...</p>
+                      )}
+                      {(repliesMap[activePost.id] || []).map((rep) => (
+                        <div
+                          key={rep.id}
+                          className="p-3 rounded-xl bg-slate-900/[0.02] dark:bg-white/[0.025] border border-slate-900/[0.07] dark:border-white/[0.07]"
+                        >
+                          <div className="flex items-center justify-between text-[11px] mb-1">
+                            <strong className="text-slate-900 dark:text-white">
+                              {rep.authorName}
+                            </strong>
+                            <span className="font-mono-code text-slate-400">
+                              {rep.createdAt}
+                            </span>
+                          </div>
+                          <p className="text-xs text-slate-700 dark:text-slate-300 whitespace-pre-line">
+                            {rep.body}
+                          </p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="pt-3 mt-4 border-t border-slate-900/[0.08] dark:border-white/[0.08] flex items-center justify-between gap-2">
+                    <span className="text-[11px] text-slate-400">
+                      {lang === 'pt'
+                        ? 'Visível em tempo real para todos os 11 Eixos.'
+                        : 'Visible live across all 11 Axes.'}
+                    </span>
+                    {activePost.issueUrl ? (
+                      <a
+                        href={`${activePost.issueUrl}#issuecomment-new`}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold bg-teal-600 text-white hover:bg-teal-500 shrink-0"
+                      >
+                        {t.replyBtn} <ArrowUpRight className="w-3.5 h-3.5" />
+                      </a>
+                    ) : (
+                      <button
+                        onClick={() => setModalOpen(true)}
+                        className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold bg-teal-600 text-white hover:bg-teal-500 shrink-0 cursor-pointer"
+                      >
+                        {t.newPost}
+                      </button>
+                    )}
+                  </div>
+                </>
+              ) : null}
+            </section>
+          </div>
+        </div>
+      )}
+
+      {/* Publish Modal */}
       {modalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/65 backdrop-blur-xs">
-          <div className="w-full max-w-lg bg-white dark:bg-[#121C26] rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xl">
-            <div className="px-5 py-3.5 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+          <div className="animate-modal w-full max-w-lg bg-white dark:bg-[#0B1118] rounded-2xl border border-slate-900/15 dark:border-white/15 overflow-hidden shadow-2xl">
+            <div className="px-5 py-3.5 border-b border-slate-900/[0.08] dark:border-white/[0.08] flex items-center justify-between">
               <h3 className="font-display font-bold text-sm text-slate-900 dark:text-white">
                 {t.modalTitle}
               </h3>
               <button
                 onClick={() => setModalOpen(false)}
-                className="text-slate-400 hover:text-white cursor-pointer"
+                className="text-slate-400 hover:text-slate-900 dark:hover:text-white cursor-pointer"
               >
                 <X className="w-4 h-4" />
               </button>
             </div>
 
             <div className="p-5 space-y-3 text-xs">
-              {/* Post Type Selector */}
               <div className="grid grid-cols-2 gap-2">
                 {(['offer', 'need', 'paper', 'discussion'] as MuralPostKind[]).map((k) => {
                   const meta = POST_KIND_META[k];
@@ -518,13 +711,13 @@ export const MuralView: React.FC<MuralViewProps> = ({
                       type="button"
                       key={k}
                       onClick={() => setNewKind(k)}
-                      className={`p-2.5 rounded-xl font-bold border text-left transition cursor-pointer ${
+                      className={`p-2.5 rounded-xl font-semibold border text-left transition cursor-pointer ${
                         active
-                          ? 'bg-teal-600 text-white border-teal-600'
-                          : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'
+                          ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-950 border-transparent'
+                          : 'border-slate-900/10 dark:border-white/10 text-slate-600 dark:text-slate-300'
                       }`}
                     >
-                      {meta.emoji} {meta[lang]}
+                      {meta[lang]}
                     </button>
                   );
                 })}
@@ -532,13 +725,15 @@ export const MuralView: React.FC<MuralViewProps> = ({
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 <div>
-                  <label className="block font-bold text-slate-400 mb-1">{t.folderLabel}</label>
+                  <label className="block font-mono-code text-[10px] uppercase text-slate-400 mb-1">
+                    {t.folderLabel}
+                  </label>
                   <select
                     value={newFolder}
                     onChange={(e) =>
                       setNewFolder(e.target.value as Exclude<MuralFolderId, 'all'>)
                     }
-                    className="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-[#0B1219] border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white"
+                    className="w-full px-3 py-2 rounded-lg bg-slate-50 dark:bg-[#060A0F] border border-slate-900/10 dark:border-white/10 text-slate-900 dark:text-white"
                   >
                     {folders
                       .filter((f) => f.id !== 'all')
@@ -551,11 +746,13 @@ export const MuralView: React.FC<MuralViewProps> = ({
                 </div>
 
                 <div>
-                  <label className="block font-bold text-slate-400 mb-1">Seu Eixo</label>
+                  <label className="block font-mono-code text-[10px] uppercase text-slate-400 mb-1">
+                    Seu Eixo
+                  </label>
                   <select
                     value={newAuthorAxis}
                     onChange={(e) => setNewAuthorAxis(Number(e.target.value) as AxisId)}
-                    className="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-[#0B1219] border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white"
+                    className="w-full px-3 py-2 rounded-lg bg-slate-50 dark:bg-[#060A0F] border border-slate-900/10 dark:border-white/10 text-slate-900 dark:text-white"
                   >
                     {AXES.map((ax) => (
                       <option key={ax.id} value={ax.id}>
@@ -571,15 +768,15 @@ export const MuralView: React.FC<MuralViewProps> = ({
                   type="text"
                   value={newAuthorName}
                   onChange={(e) => setNewAuthorName(e.target.value)}
-                  placeholder="Seu nome (ex.: Maria Silva)"
-                  className="px-3 py-2 rounded-xl bg-slate-50 dark:bg-[#0B1219] border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white"
+                  placeholder="Seu nome"
+                  className="px-3 py-2 rounded-lg bg-slate-50 dark:bg-[#060A0F] border border-slate-900/10 dark:border-white/10 text-slate-900 dark:text-white"
                 />
                 <input
                   type="text"
                   value={newAuthorUnit}
                   onChange={(e) => setNewAuthorUnit(e.target.value)}
                   placeholder="Unidade (ex.: IAG-USP, CEMADEN)"
-                  className="px-3 py-2 rounded-xl bg-slate-50 dark:bg-[#0B1219] border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white"
+                  className="px-3 py-2 rounded-lg bg-slate-50 dark:bg-[#060A0F] border border-slate-900/10 dark:border-white/10 text-slate-900 dark:text-white"
                 />
               </div>
 
@@ -588,7 +785,7 @@ export const MuralView: React.FC<MuralViewProps> = ({
                 value={newTitle}
                 onChange={(e) => setNewTitle(e.target.value)}
                 placeholder={t.titleLabel}
-                className="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-[#0B1219] border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white"
+                className="w-full px-3 py-2 rounded-lg bg-slate-50 dark:bg-[#060A0F] border border-slate-900/10 dark:border-white/10 text-slate-900 dark:text-white"
               />
 
               <textarea
@@ -596,13 +793,13 @@ export const MuralView: React.FC<MuralViewProps> = ({
                 value={newBody}
                 onChange={(e) => setNewBody(e.target.value)}
                 placeholder={t.bodyLabel}
-                className="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-[#0B1219] border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white"
+                className="w-full px-3 py-2 rounded-lg bg-slate-50 dark:bg-[#060A0F] border border-slate-900/10 dark:border-white/10 text-slate-900 dark:text-white"
               />
 
               <div className="flex flex-wrap items-center justify-end gap-2 pt-2">
                 <a
                   href={mailtoPostUrl}
-                  className="px-3 py-2 rounded-xl font-semibold border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
+                  className="px-3 py-2 rounded-lg font-semibold border border-slate-900/15 dark:border-white/15 text-slate-700 dark:text-slate-300"
                 >
                   {t.submitEmail}
                 </a>
@@ -611,9 +808,9 @@ export const MuralView: React.FC<MuralViewProps> = ({
                   target="_blank"
                   rel="noreferrer"
                   onClick={() => setModalOpen(false)}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl font-bold bg-teal-600 text-white hover:bg-teal-500"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg font-semibold bg-teal-600 text-white hover:bg-teal-500"
                 >
-                  {t.submitGithub} <ExternalLink className="w-3.5 h-3.5" />
+                  {t.submitGithub} <ArrowUpRight className="w-3.5 h-3.5" />
                 </a>
               </div>
             </div>

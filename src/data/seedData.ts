@@ -47,20 +47,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "Ancestral Human-Water Feedbacks Help on New Regional Models of Anthropogenic Effects and Interactions with Local Communities",
-        "year": 2025,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.5194/egusphere-egu25-15950",
-        "coAuthorIds": [
-          "denise-taffarello",
-          "eduardo-mendiondo",
-          "suzana-maria-gico-lima-montenegro",
-          "adelaide-cassia-nardocci",
-          "jose-marengo"
-        ],
-        "crossAxis": true
-      },
-      {
         "title": "Extreme Droughts and Socioeconomic Impacts in Brazil’s North Region: 2001–2024",
         "year": 2026,
         "journal": "Earth",
@@ -68,6 +54,20 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "coAuthorIds": [
           "jose-marengo",
           "victor-marchezini"
+        ],
+        "crossAxis": true
+      },
+      {
+        "title": "Ancestral Human-Water Feedbacks Help on New Regional Models of Anthropogenic Effects and Interactions with Local Communities",
+        "year": 2025,
+        "journal": "EGU General Assembly",
+        "doi": "https://doi.org/10.5194/egusphere-egu25-15950",
+        "coAuthorIds": [
+          "denise-taffarello",
+          "eduardo-mendiondo",
+          "suzana-maria-gico-lima-montenegro",
+          "adelaide-cassia-nardocci",
+          "jose-marengo"
         ],
         "crossAxis": true
       },
@@ -104,7 +104,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Mesoscale Convective Systems and Their Atmospheric Drivers Over South America",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu25-13914",
         "coAuthorIds": [
           "amanda-rehbein"
@@ -188,20 +188,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "Ancestral Human-Water Feedbacks Help on New Regional Models of Anthropogenic Effects and Interactions with Local Communities",
-        "year": 2025,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.5194/egusphere-egu25-15950",
-        "coAuthorIds": [
-          "denise-taffarello",
-          "eduardo-mendiondo",
-          "tercio-ambrizzi",
-          "suzana-maria-gico-lima-montenegro",
-          "adelaide-cassia-nardocci"
-        ],
-        "crossAxis": true
-      },
-      {
         "title": "Extreme Droughts and Socioeconomic Impacts in Brazil’s North Region: 2001–2024",
         "year": 2026,
         "journal": "Earth",
@@ -213,20 +199,23 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": true
       },
       {
-        "title": "Early warning services for disaster risk reduction in Brazil: The experience of CEMADEN during the floods of Rio Grande do Sul of May 2024",
+        "title": "Ancestral Human-Water Feedbacks Help on New Regional Models of Anthropogenic Effects and Interactions with Local Communities",
         "year": 2025,
-        "journal": "International Journal of Disaster Risk Reduction",
-        "doi": "https://doi.org/10.1016/j.ijdrr.2025.105645",
+        "journal": "EGU General Assembly",
+        "doi": "https://doi.org/10.5194/egusphere-egu25-15950",
         "coAuthorIds": [
-          "regina-celia-dos-santos-alvala",
-          "enner-herenio-de-alcantara"
+          "denise-taffarello",
+          "eduardo-mendiondo",
+          "tercio-ambrizzi",
+          "suzana-maria-gico-lima-montenegro",
+          "adelaide-cassia-nardocci"
         ],
-        "crossAxis": false
+        "crossAxis": true
       },
       {
         "title": "O que é evidência científica e o que é especulação sobre o El Niño que vem por aí",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "The Conversation Brasil",
         "doi": "https://doi.org/10.64628/ade.w6e4cjhjs",
         "coAuthorIds": [
           "regina-celia-dos-santos-alvala"
@@ -236,10 +225,21 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Emergência climática: o que o Brasil precisa fazer para enfrentar os impactos esperados do El Niño que já começou",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "The Conversation Brasil",
         "doi": "https://doi.org/10.64628/ade.mmrufyurc",
         "coAuthorIds": [
           "regina-celia-dos-santos-alvala"
+        ],
+        "crossAxis": false
+      },
+      {
+        "title": "Early warning services for disaster risk reduction in Brazil: The experience of CEMADEN during the floods of Rio Grande do Sul of May 2024",
+        "year": 2025,
+        "journal": "International Journal of Disaster Risk Reduction",
+        "doi": "https://doi.org/10.1016/j.ijdrr.2025.105645",
+        "coAuthorIds": [
+          "regina-celia-dos-santos-alvala",
+          "enner-herenio-de-alcantara"
         ],
         "crossAxis": false
       }
@@ -307,33 +307,9 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "Who Should Own the Residual Rights over Distributed Resources?",
-        "year": 2024,
-        "journal": "Energies",
-        "doi": "https://doi.org/10.3390/en17215286",
-        "coAuthorIds": [
-          "erick-del-bianco-pelegia",
-          "nilton-bispo-amado",
-          "welson-bassi"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Regulatory Proposals for the Insertion of Distributed Energy Resources based on a Brazilian Utility Case and International Experiences",
-        "year": 2023,
-        "journal": "International Journal of Energy Economics and Policy",
-        "doi": "https://doi.org/10.32479/ijeep.14575",
-        "coAuthorIds": [
-          "erick-del-bianco-pelegia",
-          "nilton-bispo-amado",
-          "welson-bassi"
-        ],
-        "crossAxis": false
-      },
-      {
         "title": "Accelerating Electric Vehicle Adoption in Nigeria: A System Dynamics Analysis",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "SSRN Working Paper",
         "doi": "https://doi.org/10.2139/ssrn.5381095",
         "coAuthorIds": [
           "nilton-bispo-amado",
@@ -353,6 +329,18 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
+        "title": "Who Should Own the Residual Rights over Distributed Resources?",
+        "year": 2024,
+        "journal": "Energies",
+        "doi": "https://doi.org/10.3390/en17215286",
+        "coAuthorIds": [
+          "erick-del-bianco-pelegia",
+          "nilton-bispo-amado",
+          "welson-bassi"
+        ],
+        "crossAxis": false
+      },
+      {
         "title": "Comparative review of hydrogen and electricity as energy carriers for the energy transition",
         "year": 2024,
         "journal": "International Journal of Hydrogen Energy",
@@ -360,6 +348,18 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "coAuthorIds": [
           "michael-moses-aba",
           "nilton-bispo-amado"
+        ],
+        "crossAxis": false
+      },
+      {
+        "title": "Regulatory Proposals for the Insertion of Distributed Energy Resources based on a Brazilian Utility Case and International Experiences",
+        "year": 2023,
+        "journal": "International Journal of Energy Economics and Policy",
+        "doi": "https://doi.org/10.32479/ijeep.14575",
+        "coAuthorIds": [
+          "erick-del-bianco-pelegia",
+          "nilton-bispo-amado",
+          "welson-bassi"
         ],
         "crossAxis": false
       },
@@ -537,7 +537,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Forced changes in Atlantic overturning are distinctly fingerprinted by South Atlantic western boundary transports",
         "year": 2026,
-        "journal": "Communications Earth &amp; Environment",
+        "journal": "Communications Earth & Environment",
         "doi": "https://doi.org/10.1038/s43247-026-03282-9",
         "coAuthorIds": [
           "marcia-caruso-bicego"
@@ -567,7 +567,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Hadley Cell Variability during the Last Millenium and response to volcanism in the PMIP4/CMIP6 models",
         "year": 2023,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu23-574",
         "coAuthorIds": [
           "myriam-khodri"
@@ -577,7 +577,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Tropical Atlantic variability during the Last Millennium",
         "year": 2023,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu23-532",
         "coAuthorIds": [
           "myriam-khodri"
@@ -668,34 +668,12 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Urban climate characteristics simulated by convection-permitting models over the main metropolitan regions of southeastern Brazil",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu26-5906",
         "coAuthorIds": [
           "caroline-santos-segura",
           "michelle-simoes-reboita",
           "ana-maria-pereira-nunes"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Synoptic-Scale Cyclones Affecting South America and the South Atlantic Ocean",
-        "year": 2024,
-        "journal": "Oxford Research Encyclopedia of Climate Science",
-        "doi": "https://doi.org/10.1093/acrefore/9780190228620.013.970",
-        "coAuthorIds": [
-          "luiz-felippe-gozzo",
-          "michelle-simoes-reboita"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Performance of RegCM4 in Simulating Subtropical Cyclones over the Southwestern South Atlantic Ocean&amp;#160;",
-        "year": 2021,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.5194/egusphere-egu21-5900",
-        "coAuthorIds": [
-          "luiz-felippe-gozzo",
-          "michelle-simoes-reboita"
         ],
         "crossAxis": false
       },
@@ -738,6 +716,28 @@ export const SEED_RESEARCHERS: Researcher[] = [
           "michelle-simoes-reboita"
         ],
         "crossAxis": false
+      },
+      {
+        "title": "Synoptic-Scale Cyclones Affecting South America and the South Atlantic Ocean",
+        "year": 2024,
+        "journal": "Oxford Research Encyclopedia of Climate Science",
+        "doi": "https://doi.org/10.1093/acrefore/9780190228620.013.970",
+        "coAuthorIds": [
+          "luiz-felippe-gozzo",
+          "michelle-simoes-reboita"
+        ],
+        "crossAxis": false
+      },
+      {
+        "title": "Performance of RegCM4 in Simulating Subtropical Cyclones over the Southwestern South Atlantic Ocean&#160;",
+        "year": 2021,
+        "journal": "EGU General Assembly",
+        "doi": "https://doi.org/10.5194/egusphere-egu21-5900",
+        "coAuthorIds": [
+          "luiz-felippe-gozzo",
+          "michelle-simoes-reboita"
+        ],
+        "crossAxis": false
       }
     ],
     "openalexId": "A5057726556",
@@ -772,7 +772,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "photoUrl": "./photos/cristiano-chiessi.jpg",
     "bio": {
       "pt": "PI do Eixo 1 (EACH-USP). Paleoclimatologia, Monção Sul-Americana e variabilidade hidroclimática da Amazônia e Nordeste.",
-      "en": "Axis 1 PI (EACH-USP). Paleoclimatology, South American Monsoon, and Amazon/Northeast hydroclimate variability."
+      "en": "Axis 1 PI (EACH-USP). Paleoclimatologytology, South American Monsoon, and Amazon/Northeast hydroclimate variability."
     },
     "bvFapespUrl": "https://bv.fapesp.br/",
     "methods": [
@@ -796,6 +796,46 @@ export const SEED_RESEARCHERS: Researcher[] = [
       "mentoring"
     ],
     "publications": [
+      {
+        "title": "Atlantic ITCZ dynamics during millennial-scale North Atlantic cold events",
+        "year": 2026,
+        "journal": "EGU General Assembly",
+        "doi": "https://doi.org/10.5194/egusphere-egu26-6035",
+        "coAuthorIds": [
+          "aline-govin"
+        ],
+        "crossAxis": false
+      },
+      {
+        "title": "Radiocarbon offsets between organic carbon and carbonates: implications for Holocene paleoceanographic reconstructions in the Cabo Frio upwelling system",
+        "year": 2026,
+        "journal": "Quaternary Geochronology",
+        "doi": "https://doi.org/10.1016/j.quageo.2025.101722",
+        "coAuthorIds": [
+          "ana-luiza-spadano-albuquerque"
+        ],
+        "crossAxis": false
+      },
+      {
+        "title": "Natural variability of the Amazonian hydroclimate over the last two glacial cycles (220,000 years).",
+        "year": 2026,
+        "journal": "EGU General Assembly",
+        "doi": "https://doi.org/10.5194/egusphere-egu26-6411",
+        "coAuthorIds": [
+          "aline-govin"
+        ],
+        "crossAxis": false
+      },
+      {
+        "title": "Climate and vegetation dynamics during the last deglaciation in Northeastern Brazil inferred from molecular biomarkers and their isotopic composition",
+        "year": 2026,
+        "journal": "EGU General Assembly",
+        "doi": "https://doi.org/10.5194/egusphere-egu26-19453",
+        "coAuthorIds": [
+          "aline-govin"
+        ],
+        "crossAxis": false
+      },
       {
         "title": "A Ship Grounding Over a Century Ago Left a Lasting Channel Among Corals",
         "year": 2025,
@@ -826,46 +866,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "coAuthorIds": [
           "andre-bahr",
           "ana-luiza-spadano-albuquerque"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Atlantic ITCZ dynamics during millennial-scale North Atlantic cold events",
-        "year": 2026,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.5194/egusphere-egu26-6035",
-        "coAuthorIds": [
-          "aline-govin"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Radiocarbon offsets between organic carbon and carbonates: implications for Holocene paleoceanographic reconstructions in the Cabo Frio upwelling system",
-        "year": 2026,
-        "journal": "Quaternary Geochronology",
-        "doi": "https://doi.org/10.1016/j.quageo.2025.101722",
-        "coAuthorIds": [
-          "ana-luiza-spadano-albuquerque"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Natural variability of the Amazonian hydroclimate over the last two glacial cycles (220,000 years).",
-        "year": 2026,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.5194/egusphere-egu26-6411",
-        "coAuthorIds": [
-          "aline-govin"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Climate and vegetation dynamics during the last deglaciation in Northeastern Brazil inferred from molecular biomarkers and their isotopic composition",
-        "year": 2026,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.5194/egusphere-egu26-19453",
-        "coAuthorIds": [
-          "aline-govin"
         ],
         "crossAxis": false
       }
@@ -1000,66 +1000,74 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "Adsorption, Migration, and Magnetism of Metal Adatoms on Biphenylene Sheet",
-        "year": 2026,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.2139/ssrn.7438212",
+        "title": "Climate change projections over three metropolitan regions in Southeast Brazil using the non-hydrostatic Eta regional climate model at 5-km resolution",
+        "year": 2017,
+        "journal": "Theoretical and Applied Climatology",
+        "doi": "https://doi.org/10.1007/s00704-017-2067-z",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Adsorption, migration, and magnetism of metal adatoms on biphenylene sheet",
-        "year": 2026,
-        "journal": "Computational Condensed Matter",
-        "doi": "https://doi.org/10.1016/j.cocom.2026.e01522",
+        "title": "Assessment of Climate Change over South America under RCP 4.5 and 8.5 Downscaling Scenarios",
+        "year": 2014,
+        "journal": "American Journal of Climate Change",
+        "doi": "https://doi.org/10.4236/ajcc.2014.35043",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "A novel seismic strengthening method for RC frames: Precast ultra-high performance concrete braces",
-        "year": 2023,
-        "journal": "Journal of Building Engineering",
-        "doi": "https://doi.org/10.1016/j.jobe.2023.106592",
+        "title": "Evaluation of the Eta Simulations Nested in Three Global Climate Models",
+        "year": 2014,
+        "journal": "American Journal of Climate Change",
+        "doi": "https://doi.org/10.4236/ajcc.2014.35039",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Modeling the Effects of Local Atmospheric Conditions on the Thermodynamics of Sobradinho Lake, Northeast Brazil",
-        "year": 2023,
-        "journal": "Climate",
-        "doi": "https://doi.org/10.3390/cli11100208",
+        "title": "Evaluation of an ensemble of regional climate model simulations over South America driven by the ERA-Interim reanalysis: model performance and uncertainties",
+        "year": 2013,
+        "journal": "Climate Dynamics",
+        "doi": "https://doi.org/10.1007/s00382-013-1667-2",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "SISTEMA DE PREVISÃO DE SECAS E ENCHENTES EM APOIO À GESTÃO DA RESERVA DE DESENVOLVIMENTO SUSTENTÁVEL DO RIO MADEIRA",
-        "year": 2022,
-        "journal": "Anais  XXIV Encontro Nacional dos Comitês de Bacias Hidrográficas",
-        "doi": "https://doi.org/10.29327/177483.1-9",
+        "title": "An upgraded version of the Eta model",
+        "year": 2012,
+        "journal": "Meteorology and Atmospheric Physics",
+        "doi": "https://doi.org/10.1007/s00703-012-0182-z",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Post-annealed Aluminum-Doped Zinc Oxide/Tin-Doped Indium Oxide Bilayer Films for Low Emissivity Glass",
-        "year": 2020,
-        "journal": "International Journal of Electrochemical Science",
-        "doi": "https://doi.org/10.20964/2020.05.75",
+        "title": "Development of regional future climate change scenarios in South America using the Eta CPTEC/HadCM3 climate change projections: climatology and regional analyses for the Amazon, São Francisco and the Paraná River basins",
+        "year": 2011,
+        "journal": "Climate Dynamics",
+        "doi": "https://doi.org/10.1007/s00382-011-1155-5",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Lateral boundary relaxation and large scale nudging in RCM runs",
-        "year": 2020,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.5194/egusphere-egu2020-20830",
+        "title": "Downscaling of South America present climate driven by 4-member HadCM3 runs",
+        "year": 2011,
+        "journal": "Climate Dynamics",
+        "doi": "https://doi.org/10.1007/s00382-011-1002-8",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Model characterization of the South American low-level flow during the 1997-1998 spring-summer season",
+        "year": 2000,
+        "journal": "Climate Dynamics",
+        "doi": "https://doi.org/10.1007/s003820000085",
         "coAuthorIds": [],
         "crossAxis": false
       }
     ],
     "openalexId": "A5018870863",
     "orcid": "0000-0002-8973-1808",
-    "worksCount": 213,
-    "citedByCount": 6553,
+    "worksCount": 214,
+    "citedByCount": 6527,
     "empiricalTopics": [
       "Climate variability and models",
       "Meteorological Phenomena and Simulations",
@@ -1135,12 +1143,20 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Allocation of Microgrid-Forming resources for distribution systems reliability improvement",
         "year": 2024,
-        "journal": "International Journal of Electrical Power &amp; Energy Systems",
+        "journal": "International Journal of Electrical Power & Energy Systems",
         "doi": "https://doi.org/10.1016/j.ijepes.2024.110285",
         "coAuthorIds": [
           "pedro-henrique-campello-torres"
         ],
         "crossAxis": true
+      },
+      {
+        "title": "Solar neighborhoods: Contributing to the energy transition, resilience, and decarbonization through photovoltaic integration in urban planning",
+        "year": 2025,
+        "journal": "ENSUS - Encontro de Sustentabilidade em Projeto",
+        "doi": "https://doi.org/10.29183/2596-237x.ensus2025.v13.n1.p1280-1288",
+        "coAuthorIds": [],
+        "crossAxis": false
       },
       {
         "title": "Overcoming the power factor apparent degradation of loads fed by photovoltaic distributed generators",
@@ -1160,22 +1176,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "coAuthorIds": [
           "marcelo-pinho-almeida"
         ],
-        "crossAxis": false
-      },
-      {
-        "title": "Solar neighborhoods: Contributing to the energy transition, resilience, and decarbonization through photovoltaic integration in urban planning",
-        "year": 2025,
-        "journal": "ENSUS - Encontro de Sustentabilidade em Projeto",
-        "doi": "https://doi.org/10.29183/2596-237x.ensus2025.v13.n1.p1280-1288",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Entre a Memória e a Luz: Retrofit Patrimonial, Museologia Ativa e Arquitetura Fotovoltaica no GES 2 de Moscou",
-        "year": 2025,
-        "journal": "Revista ARA",
-        "doi": "https://doi.org/10.11606/issn.2525-8354.v18i18p140-161",
-        "coAuthorIds": [],
         "crossAxis": false
       }
     ],
@@ -1237,58 +1237,66 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "Meu corpo como voz de resistência: prática de letramentos crítico e digital para o debate sobre racismo algorítmico e IA generativa",
-        "year": 2026,
-        "journal": "Letramentos e Educação Semiótica",
-        "doi": "https://doi.org/10.31560/pimentacultural/978-85-7221-621-0.2",
+        "title": "Empirical and learning machine approaches to estimating reference evapotranspiration based on temperature data",
+        "year": 2019,
+        "journal": "Computers and Electronics in Agriculture",
+        "doi": "https://doi.org/10.1016/j.compag.2019.104937",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "A arte cosplay no contexto dos elementos visuais e sonoros do teatro",
-        "year": 2025,
-        "journal": "Cuadernos de Educación y Desarrollo",
-        "doi": "https://doi.org/10.55905/cuadv17n3-050",
+        "title": "Use of NDVI/AVHRR time-series profiles for soybean crop monitoring in Brazil",
+        "year": 2011,
+        "journal": "International Journal of Remote Sensing",
+        "doi": "https://doi.org/10.1080/01431161003764112",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "A BUSCA PESSOAL E A FUNDADA SUSPEITA SOB A PERSPECTIVA DA TEORIA DO ETIQUETAMENTO E DO RACISMO ESTRUTURAL",
-        "year": 2024,
-        "journal": "Direito, Ação política e Democracia em pesquisa",
-        "doi": "https://doi.org/10.37885/240717253",
+        "title": "Potential for growing Arabica coffee in the extreme south of Brazil in a warmer world",
+        "year": 2011,
+        "journal": "Climatic Change",
+        "doi": "https://doi.org/10.1007/s10584-011-0058-0",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "SINAL ABERTO PARA O RESPEITO: COMO A EDUCAÇÃO CONECTADA PODE DESCONTRUIR PRECONCEITOS",
-        "year": 2024,
-        "journal": "Minerva Magazine Science",
-        "doi": "https://doi.org/10.31070/rm2024ecs02",
+        "title": "An unsupervised method of classifying remotely sensed images using Kohonen self‐organizing maps and agglomerative hierarchical clustering methods",
+        "year": 2008,
+        "journal": "International Journal of Remote Sensing",
+        "doi": "https://doi.org/10.1080/01431160701442146",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Ensino de português como segunda língua para surdos",
-        "year": 2024,
-        "journal": "Kiri-Kerê - Pesquisa em Ensino",
-        "doi": "https://doi.org/10.47456/krkr.v1i20.43718",
+        "title": "Quantification of tropical soil attributes from ETM+/LANDSAT‐7 data",
+        "year": 2007,
+        "journal": "International Journal of Remote Sensing",
+        "doi": "https://doi.org/10.1080/01431160601121469",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Figurino TransAvesso",
-        "year": 2023,
-        "journal": "PÓS: Revista do Programa de Pós-graduação em Artes da EBA/UFMG",
-        "doi": "https://doi.org/10.35699/2237-5864.2023.41771",
+        "title": "Impact assessment study of climate change on agricultural zoning",
+        "year": 2006,
+        "journal": "Meteorological Applications",
+        "doi": "https://doi.org/10.1017/s135048270600257x",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "O Impacto do Sistema Tributário Brasileiro para Perpetuação da Desigualdade Racial no Brasil",
-        "year": 2023,
-        "journal": "Revista Direito Tributário Atual",
-        "doi": "https://doi.org/10.46801/2595-6280.53.8.2023.1921",
+        "title": "Impacto das mudanças climáticas no zoneamento agroclimático do café no Brasil",
+        "year": 2004,
+        "journal": "Pesquisa Agropecuária Brasileira",
+        "doi": "https://doi.org/10.1590/s0100-204x2004001100001",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Correção atmosferica de imagens de satelite e aplicações",
+        "year": 1994,
+        "journal": "Periódico Científico",
+        "doi": "https://doi.org/10.47749/t/unicamp.1994.81424",
         "coAuthorIds": [],
         "crossAxis": false
       }
@@ -1296,7 +1304,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "openalexId": "A5018315021",
     "orcid": "0000-0002-5945-4918",
     "worksCount": 144,
-    "citedByCount": 2214,
+    "citedByCount": 2283,
     "empiricalTopics": [
       "Remote Sensing in Agriculture",
       "Climate change impacts on agriculture",
@@ -1354,7 +1362,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Ancestral Human-Water Feedbacks Help on New Regional Models of Anthropogenic Effects and Interactions with Local Communities",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu25-15950",
         "coAuthorIds": [
           "denise-taffarello",
@@ -1366,9 +1374,19 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": true
       },
       {
+        "title": "Assessing the Influence of Socio-Economic and Environmental Drivers on Water Availability Ecosystem Services: A Geographically Weighted Regression approach",
+        "year": 2026,
+        "journal": "EGU General Assembly",
+        "doi": "https://doi.org/10.5194/egusphere-egu26-892",
+        "coAuthorIds": [
+          "marcos-roberto-benso"
+        ],
+        "crossAxis": false
+      },
+      {
         "title": "Are Brazilian schools safe? Incorporating school resilience as response to water related disasters and adaptive management",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu24-18385",
         "coAuthorIds": [
           "denise-taffarello",
@@ -1379,19 +1397,9 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "Assessing the Influence of Socio-Economic and Environmental Drivers on Water Availability Ecosystem Services: A Geographically Weighted Regression approach",
-        "year": 2026,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.5194/egusphere-egu26-892",
-        "coAuthorIds": [
-          "marcos-roberto-benso"
-        ],
-        "crossAxis": false
-      },
-      {
         "title": "A serious game approach to promote non-traditional solutions and ecosystem services for water adaptive management",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu24-13529",
         "coAuthorIds": [
           "marcos-roberto-benso"
@@ -1421,7 +1429,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Spatiotemporal distribution of hydrological extremes in Brazil",
         "year": 2022,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu22-410",
         "coAuthorIds": [
           "marcos-roberto-benso"
@@ -1491,14 +1499,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "year": 2025,
         "journal": "Revista VérticeFIB",
         "doi": "https://doi.org/10.59237/vertifib.v4i.882",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "CONTRADIÇÕES DA GARANTIA DO EMPREGO: UMA ANÁLISE SOBRE AS RELAÇÕES DE GÊNERO ESTABELECIDAS ENTRE MULHERES E SEU TRABALHO NA ENFERMAGEM",
-        "year": 2022,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.1590/scielopreprints.4383",
         "coAuthorIds": [],
         "crossAxis": false
       },
@@ -1574,6 +1574,26 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
+        "title": "Avaliação da viabilidade da exploração sustentável do Shale gas na região sudeste do Brasil, com base em aspectos geológicos",
+        "year": 2023,
+        "journal": "Brazilian Journal of Development",
+        "doi": "https://doi.org/10.34117/bjdv9n2-144",
+        "coAuthorIds": [
+          "haline-de-vasconcellos-rocha"
+        ],
+        "crossAxis": true
+      },
+      {
+        "title": "Reservoir quality evaluation as a measure to forecast hydrocarbon and CO2 storage prospects in Irati and Rio Bonito Formations, Paraná Basin",
+        "year": 2023,
+        "journal": "Results in Geophysical Sciences",
+        "doi": "https://doi.org/10.1016/j.ringps.2023.100059",
+        "coAuthorIds": [
+          "haline-de-vasconcellos-rocha"
+        ],
+        "crossAxis": true
+      },
+      {
         "title": "CO2 geological storage in shale gas reservoirs: a case study of Irati Formation, Paraná Basin, Brazil",
         "year": 2022,
         "journal": "Rio Oil and Gas Expo and Conference",
@@ -1592,26 +1612,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "coAuthorIds": [
           "haline-de-vasconcellos-rocha",
           "saulo-batista-de-oliveira"
-        ],
-        "crossAxis": true
-      },
-      {
-        "title": "Avaliação da viabilidade da exploração sustentável do Shale gas na região sudeste do Brasil, com base em aspectos geológicos",
-        "year": 2023,
-        "journal": "Brazilian Journal of Development",
-        "doi": "https://doi.org/10.34117/bjdv9n2-144",
-        "coAuthorIds": [
-          "haline-de-vasconcellos-rocha"
-        ],
-        "crossAxis": true
-      },
-      {
-        "title": "Reservoir quality evaluation as a measure to forecast hydrocarbon and CO2 storage prospects in Irati and Rio Bonito Formations, Paraná Basin",
-        "year": 2023,
-        "journal": "Results in Geophysical Sciences",
-        "doi": "https://doi.org/10.1016/j.ringps.2023.100059",
-        "coAuthorIds": [
-          "haline-de-vasconcellos-rocha"
         ],
         "crossAxis": true
       },
@@ -1718,7 +1718,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Ciências ambientais: temas atuais",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "Editora Blucher",
         "doi": "https://doi.org/10.5151/9786555502794",
         "coAuthorIds": [
           "sueli-angelo-furlan",
@@ -1738,6 +1738,16 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
+        "title": "APRENDIZAGEM SOCIAL E CIÊNCIA CIDADÃ NA ESCOLA: MOBILIZAÇÃO PARA ADAPTAÇÃO CLIMÁTICA",
+        "year": 2026,
+        "journal": "Anais do XII Enanppas 2025",
+        "doi": "https://doi.org/10.29327/9786527222279.1216599",
+        "coAuthorIds": [
+          "leila-maria-vendrametto"
+        ],
+        "crossAxis": false
+      },
+      {
         "title": "Resiliência urbana em uma perspectiva sistêmica",
         "year": 2021,
         "journal": "arq.urb",
@@ -1751,7 +1761,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Editorial N° 03/2020 The COVID-19 epoch: Interdisciplinary research towards a new just and sustainable ethic",
         "year": 2020,
-        "journal": "Ambiente &amp; Sociedade",
+        "journal": "Ambiente & Sociedade",
         "doi": "https://doi.org/10.1590/1809-4422asoceditorialvu2020l3ed",
         "coAuthorIds": [
           "zenaida-luisa-lauda-rodriguez",
@@ -1762,21 +1772,11 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "The interactions among science, politics and communication in a context of crisis",
         "year": 2020,
-        "journal": "Ambiente &amp; Sociedade",
+        "journal": "Ambiente & Sociedade",
         "doi": "https://doi.org/10.1590/1809-4422asoceditorialvu2020l5ed",
         "coAuthorIds": [
           "zenaida-luisa-lauda-rodriguez",
           "gabriela-marques-di-giulio"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "APRENDIZAGEM SOCIAL E CIÊNCIA CIDADÃ NA ESCOLA: MOBILIZAÇÃO PARA ADAPTAÇÃO CLIMÁTICA",
-        "year": 2026,
-        "journal": "Anais do XII Enanppas 2025",
-        "doi": "https://doi.org/10.29327/9786527222279.1216599",
-        "coAuthorIds": [
-          "leila-maria-vendrametto"
         ],
         "crossAxis": false
       }
@@ -1957,7 +1957,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "A Composite Index to Estimate Losses and Damages Due to Natural Hazards in the BRICS Countries",
         "year": 2024,
-        "journal": "Scientific Publication",
+        "journal": "SSRN Working Paper",
         "doi": "https://doi.org/10.2139/ssrn.5011221",
         "coAuthorIds": [
           "regina-celia-dos-santos-alvala"
@@ -1975,14 +1975,14 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": true
       },
       {
-        "title": "Natural Hazards Fatalities in Brazil, 1979–2019",
-        "year": 2022,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.21203/rs.3.rs-1609882/v1",
+        "title": "Sociobioeconomia de Floresta em Pé: mais que preservação, uma solução econômica viável para desenvolvimento da Amazônia",
+        "year": 2023,
+        "journal": "The Conversation Brasil",
+        "doi": "https://doi.org/10.64628/ade.vfrsy3shm",
         "coAuthorIds": [
-          "regina-celia-dos-santos-alvala"
+          "diego-oliveira-brandao"
         ],
-        "crossAxis": true
+        "crossAxis": false
       },
       {
         "title": "The Effects of Environmental Changes on Plant Species and Forest Dependent Communities in the Amazon Region",
@@ -2007,19 +2007,9 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "Sociobioeconomia de Floresta em Pé: mais que preservação, uma solução econômica viável para desenvolvimento da Amazônia",
-        "year": 2023,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.64628/ade.vfrsy3shm",
-        "coAuthorIds": [
-          "diego-oliveira-brandao"
-        ],
-        "crossAxis": false
-      },
-      {
         "title": "Amazonian Forest: The Products of Agroecological Systems: Considerations about the Natural Forest and Economic Exploitation for its Conservation and How to Develop Sustainable Agroforestry Systems that Induce the Reduction of Deforestation",
         "year": 2021,
-        "journal": "Scientific Publication",
+        "journal": "Inter-American Development Bank (IDB)",
         "doi": "https://doi.org/10.18235/0003693",
         "coAuthorIds": [
           "nathalia-cristina-costa-do-nascimento"
@@ -2058,8 +2048,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       11
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (Paleoclima & Oceanografia). Especialista em paleoceanografia, isótopos.",
-      "en": "Axis 1 Associate Researcher (Paleoclima & Oceanografia). Specialist in Paleoceanografia, Isótopos."
+      "pt": "Pesquisador Associado do Eixo 1 (Paleoclima & Oceanografia). Especialista em paleoceanografia, isótopos.",
+      "en": "Axis 1 Associate Researcher (Paleoclimatology & Oceanografia). Specialist in Paleoceanography, Isotope Geochemistry."
     },
     "methods": [
       "Paleoceanografia",
@@ -2088,16 +2078,16 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "aline-govin",
     "name": "Aline Govin",
     "role": "associate",
-    "institution": "LSCE / Colaboradora",
-    "unit": "Paleoclima",
+    "institution": "Rede Internacional",
+    "unit": "LSCE • Paleoclima",
     "city": "Paris / São Paulo",
     "primaryAxis": 1,
     "secondaryAxes": [
       11
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (Paleoclima). Especialista em paleoclima, sedimentos marinhos.",
-      "en": "Axis 1 Associate Researcher (Paleoclima). Specialist in Paleoclima, Sedimentos Marinhos."
+      "pt": "Pesquisador Associado do Eixo 1 (Paleoclima). Especialista em paleoclima, sedimentos marinhos.",
+      "en": "Axis 1 Associate Researcher (Paleoclimatology). Specialist in Paleoclimatology, Marine Sediments."
     },
     "methods": [
       "Paleoclima",
@@ -2119,7 +2109,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Atlantic ITCZ dynamics during millennial-scale North Atlantic cold events",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu26-6035",
         "coAuthorIds": [
           "cristiano-chiessi"
@@ -2129,7 +2119,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Natural variability of the Amazonian hydroclimate over the last two glacial cycles (220,000 years).",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu26-6411",
         "coAuthorIds": [
           "cristiano-chiessi"
@@ -2139,7 +2129,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Climate and vegetation dynamics during the last deglaciation in Northeastern Brazil inferred from molecular biomarkers and their isotopic composition",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu26-19453",
         "coAuthorIds": [
           "cristiano-chiessi"
@@ -2165,7 +2155,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Development of interoperable web applications for paleoclimate research",
         "year": 2023,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu23-13420",
         "coAuthorIds": [],
         "crossAxis": false
@@ -2173,7 +2163,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Drivers of the evolution and amplitude of African Humid Periods",
         "year": 2022,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu22-6415",
         "coAuthorIds": [],
         "crossAxis": false
@@ -2210,8 +2200,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       11
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (Geociências UFF). Especialista em paleoclima, geoquímica.",
-      "en": "Axis 1 Associate Researcher (Geociências UFF). Specialist in Paleoclima, Geoquímica."
+      "pt": "Pesquisador Associado do Eixo 1 (Geociências UFF). Especialista em paleoclima, geoquímica.",
+      "en": "Axis 1 Associate Researcher (Geociências UFF). Specialist in Paleoclimatology, Geochemistry."
     },
     "methods": [
       "Paleoclima",
@@ -2230,6 +2220,16 @@ export const SEED_RESEARCHERS: Researcher[] = [
       "coauthor"
     ],
     "publications": [
+      {
+        "title": "Radiocarbon offsets between organic carbon and carbonates: implications for Holocene paleoceanographic reconstructions in the Cabo Frio upwelling system",
+        "year": 2026,
+        "journal": "Quaternary Geochronology",
+        "doi": "https://doi.org/10.1016/j.quageo.2025.101722",
+        "coAuthorIds": [
+          "cristiano-chiessi"
+        ],
+        "crossAxis": false
+      },
       {
         "title": "Role of the Tropical Atlantic for the Interhemispheric Heat Transport During the Last Deglaciation",
         "year": 2021,
@@ -2250,48 +2250,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
           "cristiano-chiessi",
           "andre-bahr"
         ],
-        "crossAxis": false
-      },
-      {
-        "title": "Radiocarbon offsets between organic carbon and carbonates: implications for Holocene paleoceanographic reconstructions in the Cabo Frio upwelling system",
-        "year": 2026,
-        "journal": "Quaternary Geochronology",
-        "doi": "https://doi.org/10.1016/j.quageo.2025.101722",
-        "coAuthorIds": [
-          "cristiano-chiessi"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Myths and Reality: The Contribution of Illustration Towards the Intangible Heritage",
-        "year": 2027,
-        "journal": "Springer Series in Design and Innovation",
-        "doi": "https://doi.org/10.1007/978-3-032-41117-4_27",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "From the Right to the City to Urban Citizenship: Emotional and Political Heritage Landscapes in the Context of Tourism Gentrification in Porto, Portugal",
-        "year": 2026,
-        "journal": "Heritage and Human Rights",
-        "doi": "https://doi.org/10.1007/978-3-032-16754-5_9",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "COMPARAÇÃO ENTRE O TEMPO GASTO ANALISANDO AS INFORMAÇÕES FINANCEIRAS POR GESTORES",
-        "year": 2026,
-        "journal": "Revista Acadêmica Online",
-        "doi": "https://doi.org/10.36238/2359-5787.2026.v12n64.2345",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Leitura literária e literacia digital em São Tomé e Príncipe",
-        "year": 2026,
-        "journal": "Texto Digital",
-        "doi": "https://doi.org/10.5007/1807-9288.2026.e112477",
-        "coAuthorIds": [],
         "crossAxis": false
       }
     ],
@@ -2317,14 +2275,14 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "andre-bahr",
     "name": "André Bahr",
     "role": "associate",
-    "institution": "Univ. Heidelberg / Colab.",
-    "unit": "Geociências",
+    "institution": "Rede Internacional",
+    "unit": "Univ. Heidelberg • Geociências",
     "city": "Heidelberg / SP",
     "primaryAxis": 1,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (Geociências). Especialista em paleoceanografia, foraminíferos.",
-      "en": "Axis 1 Associate Researcher (Geociências). Specialist in Paleoceanografia, Foraminíferos."
+      "pt": "Pesquisador Associado do Eixo 1 (Geociências). Especialista em paleoceanografia, foraminíferos.",
+      "en": "Axis 1 Associate Researcher (Geociências). Specialist in Paleoceanography, Foraminíferos."
     },
     "methods": [
       "Paleoceanografia",
@@ -2344,6 +2302,26 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
+        "title": "The fate of carbon in upper and intermediate waters in the South Atlantic during rapid climate change of the late Pleistocene",
+        "year": 2025,
+        "journal": "Goldschmidt2025 abstracts",
+        "doi": "https://doi.org/10.7185/gold2025.31207",
+        "coAuthorIds": [
+          "cristiano-chiessi"
+        ],
+        "crossAxis": false
+      },
+      {
+        "title": "Editorial: Climate and ocean dynamics at the Brazilian margin – Past and present",
+        "year": 2022,
+        "journal": "Frontiers in Marine Science",
+        "doi": "https://doi.org/10.3389/fmars.2022.1033387",
+        "coAuthorIds": [
+          "cristiano-chiessi"
+        ],
+        "crossAxis": false
+      },
+      {
         "title": "Role of the Tropical Atlantic for the Interhemispheric Heat Transport During the Last Deglaciation",
         "year": 2021,
         "journal": "Paleoceanography and Paleoclimatology",
@@ -2362,26 +2340,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "coAuthorIds": [
           "cristiano-chiessi",
           "ana-luiza-spadano-albuquerque"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "The fate of carbon in upper and intermediate waters in the South Atlantic during rapid climate change of the late Pleistocene",
-        "year": 2025,
-        "journal": "Goldschmidt2025 abstracts",
-        "doi": "https://doi.org/10.7185/gold2025.31207",
-        "coAuthorIds": [
-          "cristiano-chiessi"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Editorial: Climate and ocean dynamics at the Brazilian margin – Past and present",
-        "year": 2022,
-        "journal": "Frontiers in Marine Science",
-        "doi": "https://doi.org/10.3389/fmars.2022.1033387",
-        "coAuthorIds": [
-          "cristiano-chiessi"
         ],
         "crossAxis": false
       }
@@ -2407,15 +2365,15 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "christopher-brierley",
     "name": "Christopher Brierley",
     "role": "associate",
-    "institution": "UCL / Colaborador",
-    "unit": "University College London",
+    "institution": "Rede Internacional",
+    "unit": "UCL • University College London",
     "city": "Londres / SP",
     "primaryAxis": 1,
     "secondaryAxes": [
       2
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (University College London). Especialista em pmip / cmip, modelagem global.",
+      "pt": "Pesquisador Associado do Eixo 1 (University College London). Especialista em pmip / cmip, modelagem global.",
       "en": "Axis 1 Associate Researcher (University College London). Specialist in PMIP / CMIP, Modelagem Global."
     },
     "methods": [
@@ -2439,7 +2397,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "A comparison of regional climate projections with a range of climate sensitivities",
         "year": 2023,
-        "journal": "Scientific Publication",
+        "journal": "ESS Open Archive",
         "doi": "https://doi.org/10.22541/essoar.168056825.50630084/v1",
         "coAuthorIds": [],
         "crossAxis": false
@@ -2447,7 +2405,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Future Global and Regional Human Exposure to Tropical Night Heat Events",
         "year": 2020,
-        "journal": "Scientific Publication",
+        "journal": "ESS Open Archive",
         "doi": "https://doi.org/10.1002/essoar.10505285.1",
         "coAuthorIds": [],
         "crossAxis": false
@@ -2482,8 +2440,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       2
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (Ciências Climáticas UFRN). Especialista em climatologia sinótica, extremos ne.",
-      "en": "Axis 1 Associate Researcher (Ciências Climáticas UFRN). Specialist in Climatologia Sinótica, Extremos NE."
+      "pt": "Pesquisador Associado do Eixo 1 (Ciências Climáticas UFRN). Especialista em climatologia sinótica, extremos ne.",
+      "en": "Axis 1 Associate Researcher (Ciências Climáticas UFRN). Specialist in Climatologia Sinótica, Climate Extremes NE."
     },
     "methods": [
       "Climatologia Sinótica",
@@ -2524,7 +2482,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "enno-schefuss",
     "name": "Enno Schefuss",
     "role": "associate",
-    "institution": "MARUM / Colaborador",
+    "institution": "Rede Internacional",
     "unit": "MARUM Bremen",
     "city": "Bremen / SP",
     "primaryAxis": 1,
@@ -2532,8 +2490,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       11
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (MARUM Bremen). Especialista em biomarcadores, paleohidrologia.",
-      "en": "Axis 1 Associate Researcher (MARUM Bremen). Specialist in Biomarcadores, Paleohidrologia."
+      "pt": "Pesquisador Associado do Eixo 1 (MARUM Bremen). Especialista em biomarcadores, paleohidrologia.",
+      "en": "Axis 1 Associate Researcher (MARUM Bremen). Specialist in Biomarcadores, PaleoHydrology."
     },
     "methods": [
       "Biomarcadores",
@@ -2555,7 +2513,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Constraining the relationship between South Asian monsoon evolution and northeastern Arabian Sea primary productivity since the Last Glacial Maximum",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "ESS Open Archive",
         "doi": "https://doi.org/10.22541/essoar.15010730/v1",
         "coAuthorIds": [],
         "crossAxis": false
@@ -2563,7 +2521,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Disentangling the contribution of moisture source change to isotopic proxy signatures: Deuterium tracing with WRF-Hydro-iso-tag and application to Southern African Holocene sediment archives",
         "year": 2022,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu22-913",
         "coAuthorIds": [],
         "crossAxis": false
@@ -2596,8 +2554,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 1,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (IO-USP). Especialista em oceanografia geológica, paleoceanografia.",
-      "en": "Axis 1 Associate Researcher (IO-USP). Specialist in Oceanografia Geológica, Paleoceanografia."
+      "pt": "Pesquisador Associado do Eixo 1 (IO-USP). Especialista em oceanografia geológica, paleoceanografia.",
+      "en": "Axis 1 Associate Researcher (IO-USP). Specialist in Oceanografia Geológica, Paleoceanography."
     },
     "methods": [
       "Oceanografia Geológica",
@@ -2617,26 +2575,10 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "Volver A Ser Ciudadanos: Sobre La Urgencia Y El Sentido De La Convivencia Política En Hannah Arendt",
-        "year": 2026,
-        "journal": "Síntesis. Revista de Filosofía",
-        "doi": "https://doi.org/10.15691/0718-5448vol9iss1a520",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
         "title": "The Grievances of a Failed Reform: Chilean Land Reform and Conflict with Indigenous Communities",
         "year": 2026,
         "journal": "The Economic Journal",
         "doi": "https://doi.org/10.1093/ej/ueag029",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "The Grievances of a Failed Reform: Chilean Land Reform and Conflict with Indigenous Communities",
-        "year": 2025,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.2139/ssrn.5678426",
         "coAuthorIds": [],
         "crossAxis": false
       },
@@ -2649,18 +2591,10 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "Historical Range, Past Declines and Future Niche Suitability of Populations of Frogs of the Genus\n                    Dryadobates\n                    in the Atlantic Forest",
+        "title": "Historical Range, Past Declines and Future Niche Suitability of Populations of Frogs of the Genus Dryadobates in the Atlantic Forest",
         "year": 2025,
         "journal": "Tropical Conservation Science",
         "doi": "https://doi.org/10.1177/19400829251379553",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "TERRA COMO SUBSTRATO DA ESCRITA GEOPOÉTICA EM PEÇAS EM FUGA, DE ANNE MICHAELS",
-        "year": 2024,
-        "journal": "Revista Guará - Revista de Linguagem e Literatura",
-        "doi": "https://doi.org/10.18224/gua.v14i2.14842",
         "coAuthorIds": [],
         "crossAxis": false
       },
@@ -2693,7 +2627,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "francesco-s-r-pausata",
     "name": "Francesco S. R. Pausata",
     "role": "associate",
-    "institution": "UQAM / Colaborador",
+    "institution": "Rede Internacional",
     "unit": "Ciências da Terra UQAM",
     "city": "Montreal / SP",
     "primaryAxis": 1,
@@ -2701,8 +2635,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       11
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (Ciências da Terra UQAM). Especialista em modelagem climática, monções.",
-      "en": "Axis 1 Associate Researcher (Ciências da Terra UQAM). Specialist in Modelagem Climática, Monções."
+      "pt": "Pesquisador Associado do Eixo 1 (Ciências da Terra UQAM). Especialista em modelagem climática, monções.",
+      "en": "Axis 1 Associate Researcher (Ciências da Terra UQAM). Specialist in Climate Modeling, Monções."
     },
     "methods": [
       "Modelagem Climática",
@@ -2724,7 +2658,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "publications": [
       {
         "title": "Volcanic forcing of the climate system: Mechanisms, responses, and feedbacks",
-        "year": 2027,
+        "year": 2026,
         "journal": "Encyclopedia of Climate System Science",
         "doi": "https://doi.org/10.1016/b978-0-443-15748-6.00092-7",
         "coAuthorIds": [],
@@ -2732,7 +2666,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       },
       {
         "title": "The African Humid Periods: From Green Sahara dynamics to Earth-system sensitivity",
-        "year": 2027,
+        "year": 2026,
         "journal": "Encyclopedia of Climate System Science",
         "doi": "https://doi.org/10.1016/b978-0-443-15748-6.00091-5",
         "coAuthorIds": [],
@@ -2741,7 +2675,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Seasonal Timing Controls ENSO Responses to Tropical Volcanic Eruptions",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu26-6092",
         "coAuthorIds": [],
         "crossAxis": false
@@ -2757,7 +2691,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "ENSO response to tropical volcanic eruptions: the role of the season",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu25-12390",
         "coAuthorIds": [],
         "crossAxis": false
@@ -2765,15 +2699,15 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "On the climate impacts of four different Great Green Wall scenarios on the northern Africa and the Atlantic Tropical Cyclones variability.",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu24-2883",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Assessment of tropical cyclone hazard and risk in a changing climate by means of a new global&amp;#160;hybrid model",
+        "title": "Assessment of tropical cyclone hazard and risk in a changing climate by means of a new global&#160;hybrid model",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu24-12765",
         "coAuthorIds": [],
         "crossAxis": false
@@ -2806,8 +2740,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 1,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (Geociências UFF). Especialista em paleoceanografia, micropaleontologia.",
-      "en": "Axis 1 Associate Researcher (Geociências UFF). Specialist in Paleoceanografia, Micropaleontologia."
+      "pt": "Pesquisador Associado do Eixo 1 (Geociências UFF). Especialista em paleoceanografia, micropaleontologia.",
+      "en": "Axis 1 Associate Researcher (Geociências UFF). Specialist in Paleoceanography, Micropaleontologia."
     },
     "methods": [
       "Paleoceanografia",
@@ -2842,8 +2776,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 1,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (IO-USP). Especialista em paleoceanografia, margem sul-sudeste.",
-      "en": "Axis 1 Associate Researcher (IO-USP). Specialist in Paleoceanografia, Margem Sul-Sudeste."
+      "pt": "Pesquisador Associado do Eixo 1 (IO-USP). Especialista em paleoceanografia, margem sul-sudeste.",
+      "en": "Axis 1 Associate Researcher (IO-USP). Specialist in Paleoceanography, Margem Sul-Sudeste."
     },
     "methods": [
       "Paleoceanografia",
@@ -2892,7 +2826,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       4
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (FCT-UNESP / IPMet). Especialista em modelagem atmosférica, ciclones.",
+      "pt": "Pesquisador Associado do Eixo 1 (FCT-UNESP / IPMet). Especialista em modelagem atmosférica, ciclones.",
       "en": "Axis 1 Associate Researcher (FCT-UNESP / IPMet). Specialist in Modelagem Atmosférica, Ciclones."
     },
     "methods": [
@@ -2916,25 +2850,11 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "Synoptic-Scale Cyclones Affecting South America and the South Atlantic Ocean",
-        "year": 2024,
-        "journal": "Oxford Research Encyclopedia of Climate Science",
-        "doi": "https://doi.org/10.1093/acrefore/9780190228620.013.970",
-        "coAuthorIds": [
-          "michelle-simoes-reboita",
-          "rosmeri-rocha"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Performance of RegCM4 in Simulating Subtropical Cyclones over the Southwestern South Atlantic Ocean&amp;#160;",
-        "year": 2021,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.5194/egusphere-egu21-5900",
-        "coAuthorIds": [
-          "rosmeri-rocha",
-          "michelle-simoes-reboita"
-        ],
+        "title": "Variability of the Southern Hemisphere stratospheric polar vortex and its association with surface climate over Southern and Southeastern Brazil",
+        "year": 2026,
+        "journal": "Journal of Atmospheric and Solar-Terrestrial Physics",
+        "doi": "https://doi.org/10.1016/j.jastp.2026.106882",
+        "coAuthorIds": [],
         "crossAxis": false
       },
       {
@@ -2944,6 +2864,17 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "doi": "https://doi.org/10.26848/rbgf.v18.6.p4236-4251",
         "coAuthorIds": [
           "michelle-simoes-reboita"
+        ],
+        "crossAxis": false
+      },
+      {
+        "title": "Synoptic-Scale Cyclones Affecting South America and the South Atlantic Ocean",
+        "year": 2024,
+        "journal": "Oxford Research Encyclopedia of Climate Science",
+        "doi": "https://doi.org/10.1093/acrefore/9780190228620.013.970",
+        "coAuthorIds": [
+          "michelle-simoes-reboita",
+          "rosmeri-rocha"
         ],
         "crossAxis": false
       },
@@ -2958,6 +2889,17 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
+        "title": "Performance of RegCM4 in Simulating Subtropical Cyclones over the Southwestern South Atlantic Ocean&#160;",
+        "year": 2021,
+        "journal": "EGU General Assembly",
+        "doi": "https://doi.org/10.5194/egusphere-egu21-5900",
+        "coAuthorIds": [
+          "rosmeri-rocha",
+          "michelle-simoes-reboita"
+        ],
+        "crossAxis": false
+      },
+      {
         "title": "Etapas de uma previsão climática sazonal",
         "year": 2021,
         "journal": "Terrae Didatica",
@@ -2965,14 +2907,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "coAuthorIds": [
           "michelle-simoes-reboita"
         ],
-        "crossAxis": false
-      },
-      {
-        "title": "Variability of the Southern Hemisphere stratospheric polar vortex and its association with surface climate over Southern and Southeastern Brazil",
-        "year": 2026,
-        "journal": "Journal of Atmospheric and Solar-Terrestrial Physics",
-        "doi": "https://doi.org/10.1016/j.jastp.2026.106882",
-        "coAuthorIds": [],
         "crossAxis": false
       },
       {
@@ -3015,7 +2949,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       8
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (IO-USP). Especialista em química marinha, biomarcadores.",
+      "pt": "Pesquisador Associado do Eixo 1 (IO-USP). Especialista em química marinha, biomarcadores.",
       "en": "Axis 1 Associate Researcher (IO-USP). Specialist in Química Marinha, Biomarcadores."
     },
     "methods": [
@@ -3037,7 +2971,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Forced changes in Atlantic overturning are distinctly fingerprinted by South Atlantic western boundary transports",
         "year": 2026,
-        "journal": "Communications Earth &amp; Environment",
+        "journal": "Communications Earth & Environment",
         "doi": "https://doi.org/10.1038/s43247-026-03282-9",
         "coAuthorIds": [
           "ilana-wainer"
@@ -3087,7 +3021,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Petroleum Hydrocarbon Ecological Risk and Induced Changes on Macrobenthic Communities of a Microtidal Estuary in South America",
         "year": 2023,
-        "journal": "Scientific Publication",
+        "journal": "SSRN Working Paper",
         "doi": "https://doi.org/10.2139/ssrn.4607470",
         "coAuthorIds": [],
         "crossAxis": false
@@ -3116,7 +3050,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "maria-laura-bettolli",
     "name": "Maria Laura Bettolli",
     "role": "associate",
-    "institution": "UBA / Colaboradora",
+    "institution": "Rede Internacional",
     "unit": "DCAO-UBA / CORDEX",
     "city": "Buenos Aires / SP",
     "primaryAxis": 1,
@@ -3125,7 +3059,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (DCAO-UBA / CORDEX). Especialista em downscaling estatístico, cordex.",
+      "pt": "Pesquisador Associado do Eixo 1 (DCAO-UBA / CORDEX). Especialista em downscaling estatístico, cordex.",
       "en": "Axis 1 Associate Researcher (DCAO-UBA / CORDEX). Specialist in Downscaling Estatístico, CORDEX."
     },
     "methods": [
@@ -3149,7 +3083,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Supplementary material to \"Bias adjustment of multivariable heat-stress indices: evaluation of CORDEX historical simulations over southeastern South America\"",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "EGUsphere",
         "doi": "https://doi.org/10.5194/egusphere-2026-5472-supplement",
         "coAuthorIds": [],
         "crossAxis": false
@@ -3157,7 +3091,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Disentangling the effect of bias adjustment on climate change projections of heat stress in Southeastern South America",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu26-1233",
         "coAuthorIds": [],
         "crossAxis": false
@@ -3165,7 +3099,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Bias adjustment of multivariable heat-stress indices: evaluation of CORDEX historical simulations over southeastern South America",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "EGUsphere",
         "doi": "https://doi.org/10.5194/egusphere-2026-5472",
         "coAuthorIds": [],
         "crossAxis": false
@@ -3189,15 +3123,15 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Evaluation of multiple bias-adjustment methods for estimating heat stress conditions in southern South America",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu25-724",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Downscaling a heat stress index in southern South America using deep-learning&amp;#160;",
+        "title": "Downscaling a heat stress index in southern South America using deep-learning&#160;",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu25-13504",
         "coAuthorIds": [],
         "crossAxis": false
@@ -3230,8 +3164,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 1,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (IO-USP). Especialista em oceanografia, paleoclima.",
-      "en": "Axis 1 Associate Researcher (IO-USP). Specialist in Oceanografia, Paleoclima."
+      "pt": "Pesquisador Associado do Eixo 1 (IO-USP). Especialista em oceanografia, paleoclima.",
+      "en": "Axis 1 Associate Researcher (IO-USP). Specialist in Oceanografia, Paleoclimatology."
     },
     "methods": [
       "Oceanografia",
@@ -3249,38 +3183,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
       "coauthor"
     ],
     "publications": [
-      {
-        "title": "Entre lembranças e silêncios: a paisagem literária da velhice em As horas nuas, de Lygia Fagundes Telles",
-        "year": 2026,
-        "journal": "Palimpsesto - Revista do Programa de Pós-Graduação em Letras da UERJ",
-        "doi": "https://doi.org/10.12957/palimpsesto.2026.95283",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Guerra cotidiana: a escuta psicanalítica dos laços sociais ante a violência política",
-        "year": 2025,
-        "journal": "Analytica: Revista de Psicanálise",
-        "doi": "https://doi.org/10.69751/arp.v14i27.5763",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Lygia Fagundes Telles e seu flerte com o feminismo Desafios e dilemas da “geração esgarçada” em Verão no Aquário",
-        "year": 2025,
-        "journal": "Línguas&amp;Letras",
-        "doi": "https://doi.org/10.5935/1981-4755.20250029",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "História sobre decadência",
-        "year": 2025,
-        "journal": "Travessias",
-        "doi": "https://doi.org/10.48075/rt.v19i2.35705",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
       {
         "title": "Espinhos e flores",
         "year": 2025,
@@ -3337,7 +3239,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (IRN-UNIFEI). Especialista em regcm, ciclones.",
+      "pt": "Pesquisador Associado do Eixo 1 (IRN-UNIFEI). Especialista em regcm, ciclones.",
       "en": "Axis 1 Associate Researcher (IRN-UNIFEI). Specialist in RegCM, Ciclones."
     },
     "methods": [
@@ -3364,34 +3266,12 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Urban climate characteristics simulated by convection-permitting models over the main metropolitan regions of southeastern Brazil",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu26-5906",
         "coAuthorIds": [
           "caroline-santos-segura",
           "rosmeri-rocha",
           "ana-maria-pereira-nunes"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Synoptic-Scale Cyclones Affecting South America and the South Atlantic Ocean",
-        "year": 2024,
-        "journal": "Oxford Research Encyclopedia of Climate Science",
-        "doi": "https://doi.org/10.1093/acrefore/9780190228620.013.970",
-        "coAuthorIds": [
-          "luiz-felippe-gozzo",
-          "rosmeri-rocha"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Performance of RegCM4 in Simulating Subtropical Cyclones over the Southwestern South Atlantic Ocean&amp;#160;",
-        "year": 2021,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.5194/egusphere-egu21-5900",
-        "coAuthorIds": [
-          "luiz-felippe-gozzo",
-          "rosmeri-rocha"
         ],
         "crossAxis": false
       },
@@ -3416,6 +3296,17 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
+        "title": "Synoptic-Scale Cyclones Affecting South America and the South Atlantic Ocean",
+        "year": 2024,
+        "journal": "Oxford Research Encyclopedia of Climate Science",
+        "doi": "https://doi.org/10.1093/acrefore/9780190228620.013.970",
+        "coAuthorIds": [
+          "luiz-felippe-gozzo",
+          "rosmeri-rocha"
+        ],
+        "crossAxis": false
+      },
+      {
         "title": "Ciclones extratropicais causadores de eventos extremos no sul do Brasil no inverno de 2023",
         "year": 2024,
         "journal": "Terrae Didatica",
@@ -3431,6 +3322,17 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "journal": "Journal Health NPEPS",
         "doi": "https://doi.org/10.30681/2526101012603",
         "coAuthorIds": [
+          "rosmeri-rocha"
+        ],
+        "crossAxis": false
+      },
+      {
+        "title": "Performance of RegCM4 in Simulating Subtropical Cyclones over the Southwestern South Atlantic Ocean&#160;",
+        "year": 2021,
+        "journal": "EGU General Assembly",
+        "doi": "https://doi.org/10.5194/egusphere-egu21-5900",
+        "coAuthorIds": [
+          "luiz-felippe-gozzo",
           "rosmeri-rocha"
         ],
         "crossAxis": false
@@ -3461,14 +3363,14 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "myriam-khodri",
     "name": "Myriam Khodri",
     "role": "associate",
-    "institution": "IRD / LOCEAN",
-    "unit": "LOCEAN-IPSL",
+    "institution": "Rede Internacional",
+    "unit": "IRD • LOCEAN-IPSL",
     "city": "Paris / SP",
     "primaryAxis": 1,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (LOCEAN-IPSL). Especialista em ipsl-cm, teleconexões.",
-      "en": "Axis 1 Associate Researcher (LOCEAN-IPSL). Specialist in IPSL-CM, Teleconexões."
+      "pt": "Pesquisador Associado do Eixo 1 (LOCEAN-IPSL). Especialista em ipsl-cm, teleconexões.",
+      "en": "Axis 1 Associate Researcher (LOCEAN-IPSL). Specialist in IPSL-CM, Teleconnections."
     },
     "methods": [
       "IPSL-CM",
@@ -3510,7 +3412,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Hadley Cell Variability during the Last Millenium and response to volcanism in the PMIP4/CMIP6 models",
         "year": 2023,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu23-574",
         "coAuthorIds": [
           "ilana-wainer"
@@ -3520,7 +3422,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Tropical Atlantic variability during the Last Millennium",
         "year": 2023,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu23-532",
         "coAuthorIds": [
           "ilana-wainer"
@@ -3550,7 +3452,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Weakened Interannual Variability in the Tropical Atlantic",
         "year": 2021,
-        "journal": "Scientific Publication",
+        "journal": "Research Square",
         "doi": "https://doi.org/10.21203/rs.3.rs-1108528/v1",
         "coAuthorIds": [
           "ilana-wainer"
@@ -3585,7 +3487,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 1,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (CEM-UFPR). Especialista em oceanografia geológica, plataforma sul.",
+      "pt": "Pesquisador Associado do Eixo 1 (CEM-UFPR). Especialista em oceanografia geológica, plataforma sul.",
       "en": "Axis 1 Associate Researcher (CEM-UFPR). Specialist in Oceanografia Geológica, Plataforma Sul."
     },
     "methods": [
@@ -3640,7 +3542,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "A Deep-Sea Record of Late Quaternary Terrigenous Input to the Northeastern South China Sea (Iodp Hole U1432c)",
         "year": 2024,
-        "journal": "Scientific Publication",
+        "journal": "SSRN Working Paper",
         "doi": "https://doi.org/10.2139/ssrn.4705843",
         "coAuthorIds": [],
         "crossAxis": false
@@ -3692,8 +3594,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (Física / Meteorologia UFSM). Especialista em variabilidade climática, extremos no rs.",
-      "en": "Axis 1 Associate Researcher (Física / Meteorologia UFSM). Specialist in Variabilidade Climática, Extremos no RS."
+      "pt": "Pesquisador Associado do Eixo 1 (Física / Meteorologia UFSM). Especialista em variabilidade climática, extremos no rs.",
+      "en": "Axis 1 Associate Researcher (Física / Meteorologia UFSM). Specialist in Variabilidade Climática, Climate Extremes no RS."
     },
     "methods": [
       "Variabilidade Climática",
@@ -3751,22 +3653,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "doi": "https://doi.org/10.13037/rea-e.vol8.9248",
         "coAuthorIds": [],
         "crossAxis": false
-      },
-      {
-        "title": "AS POLÍTICAS DE AVALIAÇÃO EXTERNA E UM PROCESSO DE ESTRANHAMENTO DO TRABALHO DOCENTE",
-        "year": 2022,
-        "journal": "Trabalho e reestruturação produtiva do capital",
-        "doi": "https://doi.org/10.29388/978-65-81417-67-3-0-f.188-200",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "políticas de avaliação externa e suas repercussões no trabalho do docente",
-        "year": 2022,
-        "journal": "Olhares &amp; Trilhas",
-        "doi": "https://doi.org/10.14393/ot2022v24.n.1.64506",
-        "coAuthorIds": [],
-        "crossAxis": false
       }
     ],
     "openalexId": "A5000087684",
@@ -3791,14 +3677,14 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "stefan-mulitza",
     "name": "Stefan Mulitza",
     "role": "associate",
-    "institution": "MARUM / Colaborador",
+    "institution": "Rede Internacional",
     "unit": "MARUM Bremen",
     "city": "Bremen / SP",
     "primaryAxis": 1,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (MARUM Bremen). Especialista em paleoceanografia, modelagem proxy.",
-      "en": "Axis 1 Associate Researcher (MARUM Bremen). Specialist in Paleoceanografia, Modelagem Proxy."
+      "pt": "Pesquisador Associado do Eixo 1 (MARUM Bremen). Especialista em paleoceanografia, modelagem proxy.",
+      "en": "Axis 1 Associate Researcher (MARUM Bremen). Specialist in Paleoceanography, Modelagem Proxy."
     },
     "methods": [
       "Paleoceanografia",
@@ -3818,25 +3704,15 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "Subsurface ocean warming preceded Heinrich Events",
-        "year": 2022,
-        "journal": "Nature Communications",
-        "doi": "https://doi.org/10.1038/s41467-022-31754-x",
-        "coAuthorIds": [
-          "cristiano-chiessi"
-        ],
-        "crossAxis": false
-      },
-      {
         "title": "Data-model comparison of marine 13C across Termination I",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu26-3078",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Net Carbon Transfer From Ocean to Land During the Last Deglaciation Synchronous With Sea Level Rise and Lagging Atmospheric CO\n                    2\n                    by Several Millennia",
+        "title": "Net Carbon Transfer From Ocean to Land During the Last Deglaciation Synchronous With Sea Level Rise and Lagging Atmospheric CO 2 by Several Millennia",
         "year": 2026,
         "journal": "Geophysical Research Letters",
         "doi": "https://doi.org/10.1029/2026gl123828",
@@ -3846,7 +3722,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Deglacial ocean density de-stratification with a weaker Atlantic Meridional Overturning Circulation",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu26-1299",
         "coAuthorIds": [],
         "crossAxis": false
@@ -3854,13 +3730,13 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Southern Hemisphere leads global temperature changes during the last Glacial Cycle",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu25-16252",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "No detectable influence of the carbonate ion effect on changes in stable carbon isotope ratios (\n                    δ\n                    13\n                    C) of shallow dwelling planktic foraminifera over the past 160 kyr",
+        "title": "No detectable influence of the carbonate ion effect on changes in stable carbon isotope ratios ( δ 13 C) of shallow dwelling planktic foraminifera over the past 160 kyr",
         "year": 2024,
         "journal": "Climate of the Past",
         "doi": "https://doi.org/10.5194/cp-20-991-2024",
@@ -3870,9 +3746,19 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Enhanced ventilation of Eastern North Atlantic Oxygen Minimum Zone with deglacial slowdown of Meridional Overturning",
         "year": 2024,
-        "journal": "Scientific Publication",
+        "journal": "Research Square",
         "doi": "https://doi.org/10.21203/rs.3.rs-4083170/v1",
         "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Subsurface ocean warming preceded Heinrich Events",
+        "year": 2022,
+        "journal": "Nature Communications",
+        "doi": "https://doi.org/10.1038/s41467-022-31754-x",
+        "coAuthorIds": [
+          "cristiano-chiessi"
+        ],
         "crossAxis": false
       }
     ],
@@ -3903,8 +3789,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 1,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (Geociências UFF). Especialista em paleoclima, foraminíferos.",
-      "en": "Axis 1 Associate Researcher (Geociências UFF). Specialist in Paleoclima, Foraminíferos."
+      "pt": "Pesquisador Associado do Eixo 1 (Geociências UFF). Especialista em paleoclima, foraminíferos.",
+      "en": "Axis 1 Associate Researcher (Geociências UFF). Specialist in Paleoclimatology, Foraminíferos."
     },
     "methods": [
       "Paleoclima",
@@ -3926,7 +3812,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "O conteúdo da crise cíclica de superprodução de capital",
         "year": 2022,
-        "journal": "Pesquisa &amp; Debate Revista do Programa de Estudos Pós-Graduados em Economia Política",
+        "journal": "Pesquisa & Debate Revista do Programa de Estudos Pós-Graduados em Economia Política",
         "doi": "https://doi.org/10.23925/1806-9029.v34i1e60239",
         "coAuthorIds": [
           "thiago-nogueira"
@@ -3955,7 +3841,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "valdir-felipe-novello",
     "name": "Valdir Felipe Novello",
     "role": "associate",
-    "institution": "USP / Univ. Tübingen",
+    "institution": "USP",
     "unit": "IGc-USP / Geociências",
     "city": "São Paulo, SP",
     "primaryAxis": 1,
@@ -3963,8 +3849,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (IGc-USP / Geociências). Especialista em espeleotemas, isótopos estáveis.",
-      "en": "Axis 1 Associate Researcher (IGc-USP / Geociências). Specialist in Espeleotemas, Isótopos Estáveis."
+      "pt": "Pesquisador Associado do Eixo 1 (IGc-USP / Geociências). Especialista em espeleotemas, isótopos estáveis.",
+      "en": "Axis 1 Associate Researcher (IGc-USP / Geociências). Specialist in Espeleotemas, Isotope Geochemistry Estáveis."
     },
     "methods": [
       "Espeleotemas",
@@ -3994,7 +3880,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Implementing a cave and climate monitoring system across the Swabian Alb, southwestern Germany",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu26-7468",
         "coAuthorIds": [],
         "crossAxis": false
@@ -4002,13 +3888,13 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "A regional scale data–model comparison of modern oxygen stable isotopes in precipitation (Swabian Alb, southwest Germany)",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu26-7765",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "A continental reconstruction of hydroclimatic variability in South America during the past 2000 years",
+        "title": "A continental reconstruction of hydroclimatic variability in South America during the past 2000 years",
         "year": 2024,
         "journal": "Climate of the Past",
         "doi": "https://doi.org/10.5194/cp-20-2117-2024",
@@ -4016,17 +3902,9 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "A continental reconstruction of hydroclimatic variability in South America during the past 2000 years",
-        "year": 2024,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.5194/egusphere-2024-545",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
         "title": "Paleoclimatic and paleoenvironmental changes in the Pantanal region during the Holocene based on speleothem records",
         "year": 2023,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu23-3191",
         "coAuthorIds": [],
         "crossAxis": false
@@ -4034,7 +3912,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Determining SISALv2-speleothem growth rates during the Holocene",
         "year": 2023,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu23-6205",
         "coAuthorIds": [],
         "crossAxis": false
@@ -4074,7 +3952,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (IMar-UNIFESP). Especialista em geomorfologia costeira, luminescência osl.",
+      "pt": "Pesquisador Associado do Eixo 1 (IMar-UNIFESP). Especialista em geomorfologia costeira, luminescência osl.",
       "en": "Axis 1 Associate Researcher (IMar-UNIFESP). Specialist in Geomorfologia Costeira, Luminescência OSL."
     },
     "methods": [
@@ -4096,17 +3974,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "A Ship Grounding Over a Century Ago Left a Lasting Channel Among Corals",
-        "year": 2025,
-        "journal": "Ecology and Evolution",
-        "doi": "https://doi.org/10.1002/ece3.71857",
-        "coAuthorIds": [
-          "leticia-maria-cavole",
-          "cristiano-chiessi"
-        ],
-        "crossAxis": false
-      },
-      {
         "title": "VARIABILIDADE DO CRESCIMENTO CORALÍNEO EM BÚZIOS (RJ): UMA COMPARAÇÃO COM ANOMALIAS ASSOCIADAS AO EL NIÑO–SOUTHERN OSCILLATION (ENSO)",
         "year": 2026,
         "journal": "Anais do Congresso Brasileiro de Iniciação Científica",
@@ -4127,9 +3994,20 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Global soy chains and producer pushback to zero-deforestation commitments in Brazil",
         "year": 2026,
-        "journal": "Competition &amp; Change",
+        "journal": "Competition & Change",
         "doi": "https://doi.org/10.1177/10245294261424960",
         "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "A Ship Grounding Over a Century Ago Left a Lasting Channel Among Corals",
+        "year": 2025,
+        "journal": "Ecology and Evolution",
+        "doi": "https://doi.org/10.1002/ece3.71857",
+        "coAuthorIds": [
+          "leticia-maria-cavole",
+          "cristiano-chiessi"
+        ],
         "crossAxis": false
       },
       {
@@ -4137,22 +4015,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "year": 2025,
         "journal": "RECIMA21 - Revista Científica Multidisciplinar - ISSN 2675-6218",
         "doi": "https://doi.org/10.47820/recima21.v6i5.6428",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Morenos e mercados, cholitas e sambódromos",
-        "year": 2025,
-        "journal": "Laje",
-        "doi": "https://doi.org/10.9771/lj.v4i0.70766",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Trabalho, moralidade e controle social na Doca das Frutas (Porto Alegre/RS, 1947)",
-        "year": 2024,
-        "journal": "Revista Discente Ofícios de Clio",
-        "doi": "https://doi.org/10.15210/clio.v8i15.26001",
         "coAuthorIds": [],
         "crossAxis": false
       }
@@ -4190,7 +4052,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (FFLCH-USP). Especialista em climatologia geográfica, clima urbano.",
+      "pt": "Pesquisador Associado do Eixo 1 (FFLCH-USP). Especialista em climatologia geográfica, clima urbano.",
       "en": "Axis 1 Associate Researcher (FFLCH-USP). Specialist in Climatologia Geográfica, Clima Urbano."
     },
     "methods": [
@@ -4263,8 +4125,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (CECS-UFABC). Especialista em clima urbano abc, extremos de chuva.",
-      "en": "Axis 1 Associate Researcher (CECS-UFABC). Specialist in Clima Urbano ABC, Extremos de Chuva."
+      "pt": "Pesquisador Associado do Eixo 1 (CECS-UFABC). Especialista em clima urbano abc, extremos de chuva.",
+      "en": "Axis 1 Associate Researcher (CECS-UFABC). Specialist in Clima Urbano ABC, Climate Extremes de Chuva."
     },
     "methods": [
       "Clima Urbano ABC",
@@ -4287,7 +4149,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "Ondas de calor e os seus impactos na intensidade da Ilha de Calor Intraurbana em  São Caetano do Sul, São Paulo",
+        "title": "Ondas de calor e os seus impactos na intensidade da Ilha de Calor Intraurbana em São Caetano do Sul, São Paulo",
         "year": 2026,
         "journal": "Revista Brasileira de Geografia",
         "doi": "https://doi.org/10.21579/issn.2526-0375_2025_n2_213-235",
@@ -4332,7 +4194,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       3
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (IMar-UNIFESP). Especialista em radiação solar, energia renovável.",
+      "pt": "Pesquisador Associado do Eixo 1 (IMar-UNIFESP). Especialista em radiação solar, energia renovável.",
       "en": "Axis 1 Associate Researcher (IMar-UNIFESP). Specialist in Radiação Solar, Energia Renovável."
     },
     "methods": [
@@ -4384,7 +4246,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (FUNCEME). Especialista em previsão sazonal, secas no semiárido.",
+      "pt": "Pesquisador Associado do Eixo 1 (FUNCEME). Especialista em previsão sazonal, secas no semiárido.",
       "en": "Axis 1 Associate Researcher (FUNCEME). Specialist in Previsão Sazonal, Secas no Semiárido."
     },
     "methods": [
@@ -4406,22 +4268,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "O inimigo da janela e o amante da paisagem",
-        "year": 2026,
-        "journal": "História da Historiografia: International Journal of Theory and History of Historiography",
-        "doi": "https://doi.org/10.15848/hh.v18.2144",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Hermenêutica segundo Paul Ricoeur",
-        "year": 2025,
-        "journal": "Argumentos - Revista de Filosofia",
-        "doi": "https://doi.org/10.36517/argumentos.23.2",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
         "title": "AS CONTRIBUIÇÕES DA ANÁLISE DO COMPORTAMENTO APLICADA AOS PROCESSOS DE EDUCAÇÃO INCLUSIVA DE ALUNOS AUTISTAS MATRICULADOS NA EDUCAÇÃO INFANTIL",
         "year": 2025,
         "journal": "Anais do V Congresso Científico da Federação das APAEs do Estado de São Paulo",
@@ -4430,34 +4276,10 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "Método teológico latino-americano",
-        "year": 2025,
-        "journal": "Revista de Cultura Teológica",
-        "doi": "https://doi.org/10.23925/rct.i34.72951",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
         "title": "Popular Catholicism and Liberation",
         "year": 2025,
         "journal": "Catholicism in Brazil",
         "doi": "https://doi.org/10.1163/9789004727465_007",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Sobre a historicidade da salvação cristã",
-        "year": 2024,
-        "journal": "Revista Eclesiástica Brasileira",
-        "doi": "https://doi.org/10.29386/reb.v84i329.4421",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Catolicismo popular e libertação",
-        "year": 2023,
-        "journal": "Revista de Cultura Teológica",
-        "doi": "https://doi.org/10.23925/rct.i105.61443",
         "coAuthorIds": [],
         "crossAxis": false
       }
@@ -4491,8 +4313,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 1,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (IO-USP). Especialista em oceanografia, paleoclima.",
-      "en": "Axis 1 Associate Researcher (IO-USP). Specialist in Oceanografia, Paleoclima."
+      "pt": "Pesquisador Associado do Eixo 1 (IO-USP). Especialista em oceanografia, paleoclima.",
+      "en": "Axis 1 Associate Researcher (IO-USP). Specialist in Oceanografia, Paleoclimatology."
     },
     "methods": [
       "Oceanografia",
@@ -4511,14 +4333,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "Projeto Vênus Reais: a fotografia como espelho e potência coletiva",
-        "year": 2026,
-        "journal": "Revista Em Pauta",
-        "doi": "https://doi.org/10.12957/rep.2026.102318",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
         "title": "CONSTRUINDO MUNDOS, PERSONAGENS E A RETOMADA DO EU: UM RELATO DE EXPERIÊNCIA SOBRE GRUPO DE RPG PARA SAÚDE MENTAL NA ADOLESCÊNCIA",
         "year": 2026,
         "journal": "Anais do IV Congresso Nacional de Saúde da Família",
@@ -4531,14 +4345,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "year": 2026,
         "journal": "Algal Research",
         "doi": "https://doi.org/10.1016/j.algal.2026.104610",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "El papel estratégico de los jefes de enfermería y partería de gobierno en América Latina y el Caribe",
-        "year": 2025,
-        "journal": "Revista Panamericana de Salud Pública",
-        "doi": "https://doi.org/10.26633/rpsp.2025.48",
         "coAuthorIds": [],
         "crossAxis": false
       },
@@ -4594,7 +4400,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 1,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (IO-USP). Especialista em oceanografia física, atlântico sul.",
+      "pt": "Pesquisador Associado do Eixo 1 (IO-USP). Especialista em oceanografia física, atlântico sul.",
       "en": "Axis 1 Associate Researcher (IO-USP). Specialist in Oceanografia Física, Atlântico Sul."
     },
     "methods": [
@@ -4614,6 +4420,26 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
+        "title": "Avaliação da viabilidade da exploração sustentável do Shale gas na região sudeste do Brasil, com base em aspectos geológicos",
+        "year": 2023,
+        "journal": "Brazilian Journal of Development",
+        "doi": "https://doi.org/10.34117/bjdv9n2-144",
+        "coAuthorIds": [
+          "colombo-tassinari"
+        ],
+        "crossAxis": true
+      },
+      {
+        "title": "Reservoir quality evaluation as a measure to forecast hydrocarbon and CO2 storage prospects in Irati and Rio Bonito Formations, Paraná Basin",
+        "year": 2023,
+        "journal": "Results in Geophysical Sciences",
+        "doi": "https://doi.org/10.1016/j.ringps.2023.100059",
+        "coAuthorIds": [
+          "colombo-tassinari"
+        ],
+        "crossAxis": true
+      },
+      {
         "title": "CO2 geological storage in shale gas reservoirs: a case study of Irati Formation, Paraná Basin, Brazil",
         "year": 2022,
         "journal": "Rio Oil and Gas Expo and Conference",
@@ -4631,26 +4457,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "doi": "https://doi.org/10.1016/j.ijggc.2021.103563",
         "coAuthorIds": [
           "saulo-batista-de-oliveira",
-          "colombo-tassinari"
-        ],
-        "crossAxis": true
-      },
-      {
-        "title": "Avaliação da viabilidade da exploração sustentável do Shale gas na região sudeste do Brasil, com base em aspectos geológicos",
-        "year": 2023,
-        "journal": "Brazilian Journal of Development",
-        "doi": "https://doi.org/10.34117/bjdv9n2-144",
-        "coAuthorIds": [
-          "colombo-tassinari"
-        ],
-        "crossAxis": true
-      },
-      {
-        "title": "Reservoir quality evaluation as a measure to forecast hydrocarbon and CO2 storage prospects in Irati and Rio Bonito Formations, Paraná Basin",
-        "year": 2023,
-        "journal": "Results in Geophysical Sciences",
-        "doi": "https://doi.org/10.1016/j.ringps.2023.100059",
-        "coAuthorIds": [
           "colombo-tassinari"
         ],
         "crossAxis": true
@@ -4710,7 +4516,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       4
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (IO-USP). Especialista em ecologia marinha, impactos climáticos.",
+      "pt": "Pesquisador Associado do Eixo 1 (IO-USP). Especialista em ecologia marinha, impactos climáticos.",
       "en": "Axis 1 Associate Researcher (IO-USP). Specialist in Ecologia Marinha, Impactos Climáticos."
     },
     "methods": [
@@ -4730,6 +4536,16 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
+        "title": "VARIABILIDADE DO CRESCIMENTO CORALÍNEO EM BÚZIOS (RJ): UMA COMPARAÇÃO COM ANOMALIAS ASSOCIADAS AO EL NIÑO–SOUTHERN OSCILLATION (ENSO)",
+        "year": 2026,
+        "journal": "Anais do Congresso Brasileiro de Iniciação Científica",
+        "doi": "https://doi.org/10.66221/gew3y804",
+        "coAuthorIds": [
+          "vinicius-ribau-mendes"
+        ],
+        "crossAxis": false
+      },
+      {
         "title": "A Ship Grounding Over a Century Ago Left a Lasting Channel Among Corals",
         "year": 2025,
         "journal": "Ecology and Evolution",
@@ -4737,16 +4553,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "coAuthorIds": [
           "vinicius-ribau-mendes",
           "cristiano-chiessi"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "VARIABILIDADE DO CRESCIMENTO CORALÍNEO EM BÚZIOS (RJ): UMA COMPARAÇÃO COM ANOMALIAS ASSOCIADAS AO EL NIÑO–SOUTHERN OSCILLATION (ENSO)",
-        "year": 2026,
-        "journal": "Anais do Congresso Brasileiro de Iniciação Científica",
-        "doi": "https://doi.org/10.66221/gew3y804",
-        "coAuthorIds": [
-          "vinicius-ribau-mendes"
         ],
         "crossAxis": false
       },
@@ -4814,7 +4620,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       10
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (IO-USP). Especialista em ecossistemas pesqueiros, segurança alimentar marinha.",
+      "pt": "Pesquisador Associado do Eixo 1 (IO-USP). Especialista em ecossistemas pesqueiros, segurança alimentar marinha.",
       "en": "Axis 1 Associate Researcher (IO-USP). Specialist in Ecossistemas Pesqueiros, Segurança Alimentar Marinha."
     },
     "methods": [
@@ -4919,8 +4725,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 1,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (IGc / IO-USP). Especialista em paleoclima, palinologia.",
-      "en": "Axis 1 Associate Researcher (IGc / IO-USP). Specialist in Paleoclima, Palinologia."
+      "pt": "Pesquisador Associado do Eixo 1 (IGc / IO-USP). Especialista em paleoclima, palinologia.",
+      "en": "Axis 1 Associate Researcher (IGc / IO-USP). Specialist in Paleoclimatology, Palinologia."
     },
     "methods": [
       "Paleoclima",
@@ -4969,7 +4775,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       11
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (IAG-USP). Especialista em sistemas convectivos (scm), amazônia.",
+      "pt": "Pesquisador Associado do Eixo 1 (IAG-USP). Especialista em sistemas convectivos (scm), amazônia.",
       "en": "Axis 1 Associate Researcher (IAG-USP). Specialist in Sistemas Convectivos (SCM), Amazônia."
     },
     "methods": [
@@ -5025,11 +4831,19 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Mesoscale Convective Systems and Their Atmospheric Drivers Over South America",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu25-13914",
         "coAuthorIds": [
           "tercio-ambrizzi"
         ],
+        "crossAxis": false
+      },
+      {
+        "title": "Mesoscale Convective Systems over Ecuador: Climatology, Trends and Teleconnections",
+        "year": 2025,
+        "journal": "Atmosphere",
+        "doi": "https://doi.org/10.3390/atmos16101157",
+        "coAuthorIds": [],
         "crossAxis": false
       },
       {
@@ -5050,14 +4864,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "coAuthorIds": [
           "tercio-ambrizzi"
         ],
-        "crossAxis": false
-      },
-      {
-        "title": "Mesoscale Convective Systems over Ecuador: Climatology, Trends and Teleconnections",
-        "year": 2025,
-        "journal": "Atmosphere",
-        "doi": "https://doi.org/10.3390/atmos16101157",
-        "coAuthorIds": [],
         "crossAxis": false
       }
     ],
@@ -5092,7 +4898,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       2
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 1 (IAG-USP). Especialista em modelagem atmosférica, assimilação de dados.",
+      "pt": "Pesquisador Associado do Eixo 1 (IAG-USP). Especialista em modelagem atmosférica, assimilação de dados.",
       "en": "Axis 1 Associate Researcher (IAG-USP). Specialist in Modelagem Atmosférica, Assimilação de Dados."
     },
     "methods": [
@@ -5116,7 +4922,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Urban climate characteristics simulated by convection-permitting models over the main metropolitan regions of southeastern Brazil",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu26-5906",
         "coAuthorIds": [
           "caroline-santos-segura",
@@ -5136,6 +4942,62 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
+        "title": "The Record-Breaking Low-Level Jet Event in Subtropical South America During the Winter of 2026",
+        "year": 2026,
+        "journal": "Climate",
+        "doi": "https://doi.org/10.3390/cli14110231",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Record Breaking SALLJ 2026",
+        "year": 2026,
+        "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+        "doi": "https://doi.org/10.5281/zenodo.21987614",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Nighttime thunderstorms over southwestern Amazon basin: characterization and preconditioning large-local scales ingredients",
+        "year": 2026,
+        "journal": "Meteorology and Atmospheric Physics",
+        "doi": "https://doi.org/10.1007/s00703-025-01106-7",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Brazil climate highlights 2023",
+        "year": 2025,
+        "journal": "Annals of the New York Academy of Sciences",
+        "doi": "https://doi.org/10.1111/nyas.15394",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Unraveling the coupled HighResMIP-CMIP6 models resolution impacts in present climate and future projections of water availability over South America",
+        "year": 2025,
+        "journal": "Frontiers in Earth Science",
+        "doi": "https://doi.org/10.3389/feart.2025.1537081",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Impacts of Low‐Level Jets on Moisture Transport to the Pantanal, Brazil",
+        "year": 2025,
+        "journal": "International Journal of Climatology",
+        "doi": "https://doi.org/10.1002/joc.70228",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Moisture Transport during Anomalous Climate Events in the La Plata Basin",
+        "year": 2024,
+        "journal": "Atmosphere",
+        "doi": "https://doi.org/10.3390/atmos15080876",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
         "title": "Projections of subcontinental changes in seasonal precipitation over the two major river basins in South America under an extreme climate scenario",
         "year": 2022,
         "journal": "Climate Dynamics",
@@ -5144,56 +5006,24 @@ export const SEED_RESEARCHERS: Researcher[] = [
           "tercio-ambrizzi"
         ],
         "crossAxis": false
-      },
-      {
-        "title": "Mapping Health and Climate Action Research",
-        "year": 2026,
-        "journal": "Advances in Public Health",
-        "doi": "https://doi.org/10.1155/adph/5045220",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "A comunicação de risco como ciência constitutiva e reflexiva do risco",
-        "year": 2026,
-        "journal": "Comunicação na/para sociedade de risco",
-        "doi": "https://doi.org/10.29327/5818573.1-6",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Burning issues: trends in newspaper coverage of wildfire events and health",
-        "year": 2026,
-        "journal": "Journal of Public Health",
-        "doi": "https://doi.org/10.1093/pubmed/fdag010",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Legislative theatre: how this interactive artform empowers communities to create social change",
-        "year": 2025,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.64628/ab.vqcexpeq7",
-        "coAuthorIds": [],
-        "crossAxis": false
       }
-    ],
-    "openalexId": "A5122602356",
-    "orcid": "0000-0002-0726-096X",
-    "worksCount": 155,
-    "citedByCount": 69,
-    "empiricalTopics": [
-      "Education Pedagogy and Practices",
-      "Literature, Culture, and Criticism",
-      "Race, Identity, and Education in Brazil",
-      "Brazilian Legal Issues",
-      "Reading and Literacy Development"
     ],
     "homeState": "SP",
     "studiedStates": [
       "SP"
     ],
-    "profileClaimed": false
+    "profileClaimed": false,
+    "openalexId": "A5055055003",
+    "orcid": "0000-0002-3990-1995",
+    "worksCount": 12,
+    "citedByCount": 73,
+    "empiricalTopics": [
+      "Climate variability and models",
+      "Meteorological Phenomena and Simulations",
+      "Hydrology and Drought Analysis",
+      "Precipitation Measurement and Analysis",
+      "Climate Change and Environmental Impact"
+    ]
   },
   {
     "id": "ana-paula-martins-do-amaral-cunha",
@@ -5208,7 +5038,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (CEMADEN). Especialista em monitoramento de secas, índices vhi/spi.",
+      "pt": "Pesquisador Associado do Eixo 2 (CEMADEN). Especialista em monitoramento de secas, índices vhi/spi.",
       "en": "Axis 2 Associate Researcher (CEMADEN). Specialist in Monitoramento de Secas, Índices VHI/SPI."
     },
     "methods": [
@@ -5255,50 +5085,74 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "A ausência de comunidade salvífica no teatro de Pedro Penim",
-        "year": 2026,
-        "journal": "Materiais para a Salvação do Mundo 12",
-        "doi": "https://doi.org/10.21747/978-989-36147-6-1/lib44a1",
+        "title": "Extreme Drought in the Brazilian Pantanal in 2019–2020: Characterization, Causes, and Impacts",
+        "year": 2021,
+        "journal": "Frontiers in Water",
+        "doi": "https://doi.org/10.3389/frwa.2021.639204",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Connecting Memories and Experiences at Quitandinha Palace - New Technologies for Storytelling in Cultural Tourism",
-        "year": 2026,
-        "journal": "Smart Innovation, Systems and Technologies",
-        "doi": "https://doi.org/10.1007/978-3-032-27837-1_11",
+        "title": "Drought in Northeast Brazil: A review of agricultural and policy adaptation options for food security",
+        "year": 2021,
+        "journal": "Climate Resilience and Sustainability",
+        "doi": "https://doi.org/10.1002/cli2.17",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "“Nothing about us without us”: a representação da deficiência no livro-álbum",
-        "year": 2025,
-        "journal": "Elos: Revista de Literatura Infantil e Xuvenil",
-        "doi": "https://doi.org/10.15304/elos.12.10438",
+        "title": "Assessing drought in the drylands of northeast Brazil under regional warming exceeding 4 °C",
+        "year": 2020,
+        "journal": "Natural Hazards",
+        "doi": "https://doi.org/10.1007/s11069-020-04097-3",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Barbie (2023): Gino-mitos de criação",
-        "year": 2025,
-        "journal": "Mulheres: Guardiãs dos Lugares",
-        "doi": "https://doi.org/10.21747/9789899193475/mula14",
+        "title": "Extreme Drought Events over Brazil from 2011 to 2019",
+        "year": 2019,
+        "journal": "Atmosphere",
+        "doi": "https://doi.org/10.3390/atmos10110642",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Backpackers, influencers, and hobos: The reality of contemporary Portuguese solo female travellers",
-        "year": 2025,
-        "journal": "DIY, Alternative Cultures &amp; Society",
-        "doi": "https://doi.org/10.1177/27538702251343341",
+        "title": "Drought monitoring in the Brazilian Semiarid region",
+        "year": 2019,
+        "journal": "Anais da Academia Brasileira de Ciências",
+        "doi": "https://doi.org/10.1590/0001-3765201720170209",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Climatic characteristics of the 2010-2016 drought in the semiarid Northeast Brazil region",
+        "year": 2018,
+        "journal": "Anais da Academia Brasileira de Ciências",
+        "doi": "https://doi.org/10.1590/0001-3765201720170206",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Frequency, duration and severity of drought in the Semiarid Northeast Brazil region",
+        "year": 2017,
+        "journal": "International Journal of Climatology",
+        "doi": "https://doi.org/10.1002/joc.5225",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Identifying areas susceptible to desertification in the Brazilian northeast",
+        "year": 2015,
+        "journal": "Solid Earth",
+        "doi": "https://doi.org/10.5194/se-6-347-2015",
         "coAuthorIds": [],
         "crossAxis": false
       }
     ],
     "openalexId": "A5055386705",
     "orcid": "0000-0002-9924-6523",
-    "worksCount": 119,
-    "citedByCount": 5912,
+    "worksCount": 120,
+    "citedByCount": 5991,
     "empiricalTopics": [
       "Hydrology and Drought Analysis",
       "Climate variability and models",
@@ -5324,7 +5178,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (CEMADEN). Especialista em gestão de risco, defesa civil.",
+      "pt": "Pesquisador Associado do Eixo 2 (CEMADEN). Especialista em gestão de risco, defesa civil.",
       "en": "Axis 2 Associate Researcher (CEMADEN). Specialist in Gestão de Risco, Defesa Civil."
     },
     "methods": [
@@ -5364,7 +5218,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (CEMADEN). Especialista em educação em risco, cemaden educação.",
+      "pt": "Pesquisador Associado do Eixo 2 (CEMADEN). Especialista em educação em risco, cemaden educação.",
       "en": "Axis 2 Associate Researcher (CEMADEN). Specialist in Educação em Risco, Cemaden Educação."
     },
     "methods": [
@@ -5388,17 +5242,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "Planejando Rotas de Fuga em Caso de Deslizamentos – Estudo em Campos do Jordão-Brasil",
-        "year": 2023,
-        "journal": "Revista FSA",
-        "doi": "https://doi.org/10.12819/2023.20.9.8",
-        "coAuthorIds": [
-          "irineu-de-brito-junior",
-          "victor-marchezini"
-        ],
-        "crossAxis": false
-      },
-      {
         "title": "Structuring resilience indicators applicable for educational institutions: a conceptual framework for climate adaptation and management",
         "year": 2026,
         "journal": "Revista Ibero-Americana de Estudos em Educação",
@@ -5420,6 +5263,17 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "journal": "Revista Ciência Geográfica",
         "doi": "https://doi.org/10.18817/26755122.29.3.2025.4354",
         "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Planejando Rotas de Fuga em Caso de Deslizamentos – Estudo em Campos do Jordão-Brasil",
+        "year": 2023,
+        "journal": "Revista FSA",
+        "doi": "https://doi.org/10.12819/2023.20.9.8",
+        "coAuthorIds": [
+          "irineu-de-brito-junior",
+          "victor-marchezini"
+        ],
         "crossAxis": false
       },
       {
@@ -5469,8 +5323,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       6
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (ICT-UNESP). Especialista em sensoriamento remoto, qualidade da água.",
-      "en": "Axis 2 Associate Researcher (ICT-UNESP). Specialist in Sensoriamento Remoto, Qualidade da Água."
+      "pt": "Pesquisador Associado do Eixo 2 (ICT-UNESP). Especialista em sensoriamento remoto, qualidade da água.",
+      "en": "Axis 2 Associate Researcher (ICT-UNESP). Specialist in Remote Sensing, Qualidade da Água."
     },
     "methods": [
       "Sensoriamento Remoto",
@@ -5599,7 +5453,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (CEMADEN). Especialista em hidrometeorologia, radar.",
+      "pt": "Pesquisador Associado do Eixo 2 (CEMADEN). Especialista em hidrometeorologia, radar.",
       "en": "Axis 2 Associate Researcher (CEMADEN). Specialist in Hidrometeorologia, Radar."
     },
     "methods": [
@@ -5641,6 +5495,14 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
+        "title": "Feasibility study on operational use of neural networks in a flash flood early warning system",
+        "year": 2021,
+        "journal": "RBRH",
+        "doi": "https://doi.org/10.1590/2318-0331.262120200152",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
         "title": "Emergency funding public policy for disaster response in Brazil from 2013 to 2017",
         "year": 2020,
         "journal": "Sustentabilidade em Debate",
@@ -5648,14 +5510,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "coAuthorIds": [
           "victor-marchezini"
         ],
-        "crossAxis": false
-      },
-      {
-        "title": "Feasibility study on operational use of neural networks in a flash flood early warning system",
-        "year": 2021,
-        "journal": "RBRH",
-        "doi": "https://doi.org/10.1590/2318-0331.262120200152",
-        "coAuthorIds": [],
         "crossAxis": false
       }
     ],
@@ -5680,7 +5534,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "javier-tomasella",
     "name": "Javier Tomasella",
     "role": "associate",
-    "institution": "INPE / CEMADEN",
+    "institution": "CEMADEN",
     "unit": "INPE",
     "city": "Cachoeira Paulista, SP",
     "primaryAxis": 2,
@@ -5689,8 +5543,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       11
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (INPE). Especialista em hidrologia de grande escala, mhd-inpe.",
-      "en": "Axis 2 Associate Researcher (INPE). Specialist in Hidrologia de Grande Escala, MHD-INPE."
+      "pt": "Pesquisador Associado do Eixo 2 (INPE). Especialista em hidrologia de grande escala, mhd-inpe.",
+      "en": "Axis 2 Associate Researcher (INPE). Specialist in Hydrology de Grande Escala, MHD-INPE."
     },
     "methods": [
       "Hidrologia de Grande Escala",
@@ -5713,6 +5567,14 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
+        "title": "Coastal erosion in the Paraíba do Sul River basin: a preliminary analysis of land use and sedimentary dynamics",
+        "year": 2025,
+        "journal": "Sustainability in Debate",
+        "doi": "https://doi.org/10.18472/sustdeb.v16n3.2025.58101",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
         "title": "MAPEAMENTO DAS MUDANÇAS DE USO E COBERTURA DA TERRA NA REGIÃO DAS BACIAS HIDROGRÁFICAS DOS RIOS PIRACICABA, CAPIVARI E JUNDIAÍ (PCJ) E JUQUERI",
         "year": 2024,
         "journal": "Geosciences = Geociências",
@@ -5723,6 +5585,14 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
+        "title": "An open-source tool for improving on-farm yield forecasting systems",
+        "year": 2023,
+        "journal": "Frontiers in Sustainable Food Systems",
+        "doi": "https://doi.org/10.3389/fsufs.2023.1084728",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
         "title": "Impacts of sugarcane expansion on water availability in a river basin in southeastern Brazil",
         "year": 2022,
         "journal": "CATENA",
@@ -5730,22 +5600,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "coAuthorIds": [
           "rochane-de-oliveira-caram"
         ],
-        "crossAxis": false
-      },
-      {
-        "title": "Coastal erosion in the Paraíba do Sul River  basin: a preliminary analysis of land use and  sedimentary dynamics",
-        "year": 2025,
-        "journal": "Sustainability in Debate",
-        "doi": "https://doi.org/10.18472/sustdeb.v16n3.2025.58101",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "An open-source tool for improving on-farm yield forecasting systems",
-        "year": 2023,
-        "journal": "Frontiers in Sustainable Food Systems",
-        "doi": "https://doi.org/10.3389/fsufs.2023.1084728",
-        "coAuthorIds": [],
         "crossAxis": false
       },
       {
@@ -5789,7 +5643,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       3
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (INPE). Especialista em modelo eta, downscaling dinâmico.",
+      "pt": "Pesquisador Associado do Eixo 2 (INPE). Especialista em modelo eta, downscaling dinâmico.",
       "en": "Axis 2 Associate Researcher (INPE). Specialist in Modelo Eta, Downscaling Dinâmico."
     },
     "methods": [
@@ -5816,46 +5670,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "year": 2026,
         "journal": "International Journal of Geoscience, Engineering and Technology",
         "doi": "https://doi.org/10.70597/2ntxh432",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "The Aesthetic Algorithm: Ethics, Generative AI, and the Transformation of Visual Culture",
-        "year": 2026,
-        "journal": "Social Visualities",
-        "doi": "https://doi.org/10.1007/978-3-032-20159-1_7",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Entre a teia e a hospitalidade",
-        "year": 2026,
-        "journal": "Religare",
-        "doi": "https://doi.org/10.22478/ufpb.1982-6605.2026v23n1.77485",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Creating public value: a partial least squares structural equation model for the Portuguese Armed Forces performance",
-        "year": 2025,
-        "journal": "International Journal of Public Sector Performance Management",
-        "doi": "https://doi.org/10.1504/ijpspm.2025.10069204",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Creating public value: a partial least squares structural equation model for the Portuguese Armed Forces performance",
-        "year": 2025,
-        "journal": "International Journal of Public Sector Performance Management",
-        "doi": "https://doi.org/10.1504/ijpspm.2025.144432",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Verantwortungsvolles Management durch verantwortungsvolle Bildung: Die zentrale Rolle der Hochschuldozenten",
-        "year": 2025,
-        "journal": "Humanismus in der Wirtschaft",
-        "doi": "https://doi.org/10.1007/978-3-031-82358-9_6",
         "coAuthorIds": [],
         "crossAxis": false
       },
@@ -5899,7 +5713,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       10
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (CEMADEN). Especialista em grafos & mobilidade, redes complexas.",
+      "pt": "Pesquisador Associado do Eixo 2 (CEMADEN). Especialista em grafos & mobilidade, redes complexas.",
       "en": "Axis 2 Associate Researcher (CEMADEN). Specialist in Grafos & Mobilidade, Redes Complexas."
     },
     "methods": [
@@ -5973,7 +5787,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (CEMADEN). Especialista em impactos humanos, desabrigados.",
+      "pt": "Pesquisador Associado do Eixo 2 (CEMADEN). Especialista em impactos humanos, desabrigados.",
       "en": "Axis 2 Associate Researcher (CEMADEN). Specialist in Impactos Humanos, Desabrigados."
     },
     "methods": [
@@ -6008,39 +5822,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "Implementation Challenges of Disaster Risk Management Policies: The Needs and Capacities of Municipal Civil Defense Units in Brazil",
-        "year": 2024,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.2139/ssrn.4973704",
-        "coAuthorIds": [
-          "silvia-midori-saito",
-          "victor-marchezini"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Communication in the Brazilian civil defense system",
-        "year": 2023,
-        "journal": "International Journal of Disaster Risk Reduction",
-        "doi": "https://doi.org/10.1016/j.ijdrr.2023.103869",
-        "coAuthorIds": [
-          "silvia-midori-saito",
-          "victor-marchezini"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Communication in the Brazilian Civil Defense System",
-        "year": 2022,
-        "journal": "SSRN Electronic Journal",
-        "doi": "https://doi.org/10.2139/ssrn.4305920",
-        "coAuthorIds": [
-          "silvia-midori-saito",
-          "victor-marchezini"
-        ],
-        "crossAxis": false
-      },
-      {
         "title": "Human Displacements Related to Disasters in Brazil",
         "year": 2025,
         "journal": "Environmental Politics and Theory",
@@ -6057,6 +5838,28 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "doi": "https://doi.org/10.18817/26755122.29.3.2025.4349",
         "coAuthorIds": [
           "silvia-midori-saito"
+        ],
+        "crossAxis": false
+      },
+      {
+        "title": "Implementation Challenges of Disaster Risk Management Policies: The Needs and Capacities of Municipal Civil Defense Units in Brazil",
+        "year": 2024,
+        "journal": "SSRN Working Paper",
+        "doi": "https://doi.org/10.2139/ssrn.4973704",
+        "coAuthorIds": [
+          "silvia-midori-saito",
+          "victor-marchezini"
+        ],
+        "crossAxis": false
+      },
+      {
+        "title": "Communication in the Brazilian civil defense system",
+        "year": 2023,
+        "journal": "International Journal of Disaster Risk Reduction",
+        "doi": "https://doi.org/10.1016/j.ijdrr.2023.103869",
+        "coAuthorIds": [
+          "silvia-midori-saito",
+          "victor-marchezini"
         ],
         "crossAxis": false
       },
@@ -6100,7 +5903,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       4
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (CEMADEN). Especialista em agrometeorologia, fluxos de carbono/água.",
+      "pt": "Pesquisador Associado do Eixo 2 (CEMADEN). Especialista em agrometeorologia, fluxos de carbono/água.",
       "en": "Axis 2 Associate Researcher (CEMADEN). Specialist in Agrometeorologia, Fluxos de Carbono/Água."
     },
     "methods": [
@@ -6149,7 +5952,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (CEMADEN). Especialista em previsão hidrológica, bacias hidrográficas.",
+      "pt": "Pesquisador Associado do Eixo 2 (CEMADEN). Especialista em previsão hidrológica, bacias hidrográficas.",
       "en": "Axis 2 Associate Researcher (CEMADEN). Specialist in Previsão Hidrológica, Bacias Hidrográficas."
     },
     "methods": [
@@ -6200,7 +6003,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       8
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (CEMADEN). Especialista em sensores geotécnicos, rede observacional.",
+      "pt": "Pesquisador Associado do Eixo 2 (CEMADEN). Especialista em sensores geotécnicos, rede observacional.",
       "en": "Axis 2 Associate Researcher (CEMADEN). Specialist in Sensores Geotécnicos, Rede Observacional."
     },
     "methods": [
@@ -6221,7 +6024,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "(Post-)Work Lumpen: Inequality and Deprivation in Contemporary Society in  Amarelo Manga",
+        "title": "(Post-)Work Lumpen: Inequality and Deprivation in Contemporary Society in Amarelo Manga",
         "year": 2026,
         "journal": "Parasitical Logic in Culture and Society",
         "doi": "https://doi.org/10.5040/9798765138359.ch-005",
@@ -6239,24 +6042,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Construção de catálogo de dados geológicos para potencializar ciência de dados e analytics",
         "year": 2026,
-        "journal": "Revista E&amp;S",
+        "journal": "Revista E&S",
         "doi": "https://doi.org/10.22167/2675-6528-202603257",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "RENTISMO GLOBAL NO PENSAMENTO DE DAVID HARVEY",
-        "year": 2025,
-        "journal": "Mercator",
-        "doi": "https://doi.org/10.36517/rm2025.e24020",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "PARA QUEM FALOU DOM HELDER CÂMARA?",
-        "year": 2024,
-        "journal": "PARALELLUS Revista de Estudos de Religião - UNICAP",
-        "doi": "https://doi.org/10.25247/paralellus.2023.v14n35.p599-617",
         "coAuthorIds": [],
         "crossAxis": false
       },
@@ -6271,7 +6058,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Creativity in architecture: expressing conceptual foundations in sketch model experimentation",
         "year": 2024,
-        "journal": "Cogent Arts &amp; Humanities",
+        "journal": "Cogent Arts & Humanities",
         "doi": "https://doi.org/10.1080/23311983.2024.2423522",
         "coAuthorIds": [],
         "crossAxis": false
@@ -6308,7 +6095,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       10
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (CEMADEN). Especialista em índices de risco climático, adaptação municipal.",
+      "pt": "Pesquisador Associado do Eixo 2 (CEMADEN). Especialista em índices de risco climático, adaptação municipal.",
       "en": "Axis 2 Associate Researcher (CEMADEN). Specialist in Índices de Risco Climático, Adaptação Municipal."
     },
     "methods": [
@@ -6331,19 +6118,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "Desastres, impactos e vulnerabilidades relacionados às mudanças climáticas no Brasil",
-        "year": 2025,
-        "journal": "Mudanças climáticas no Brasil: estado da arte e fronteiras do conhecimento",
-        "doi": "https://doi.org/10.22477/9788570132468.cap9",
-        "coAuthorIds": [
-          "regina-celia-dos-santos-alvala",
-          "ana-paula-martins-do-amaral-cunha",
-          "silvia-midori-saito",
-          "rachel-trajber"
-        ],
-        "crossAxis": false
-      },
-      {
         "title": "LaRaTh-Br: An Event-Based Probabilistic Framework for Modeling Rainfall Conditions Associated with Landslides",
         "year": 2026,
         "journal": "Geosciences",
@@ -6362,9 +6136,22 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
+        "title": "Desastres, impactos e vulnerabilidades relacionados às mudanças climáticas no Brasil",
+        "year": 2025,
+        "journal": "Mudanças climáticas no Brasil: estado da arte e fronteiras do conhecimento",
+        "doi": "https://doi.org/10.22477/9788570132468.cap9",
+        "coAuthorIds": [
+          "regina-celia-dos-santos-alvala",
+          "ana-paula-martins-do-amaral-cunha",
+          "silvia-midori-saito",
+          "rachel-trajber"
+        ],
+        "crossAxis": false
+      },
+      {
         "title": "Comparative analysis between impact data related to landslides and extreme rainfall events in Southern Brazil: a proposal to establish potential impact indicators",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu25-11982",
         "coAuthorIds": [],
         "crossAxis": false
@@ -6372,7 +6159,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Rio Grande do Sul: ‘o problema é gigantesco e exige soluções em muitas frentes’",
         "year": 2024,
-        "journal": "Scientific Publication",
+        "journal": "The Conversation Brasil",
         "doi": "https://doi.org/10.64628/ade.x96jxyk59",
         "coAuthorIds": [],
         "crossAxis": false
@@ -6380,7 +6167,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Sistemas de alerta são fundamentais para mitigar os impactos de eventos extremos",
         "year": 2024,
-        "journal": "Scientific Publication",
+        "journal": "The Conversation Brasil",
         "doi": "https://doi.org/10.64628/ade.r5jtdreqe",
         "coAuthorIds": [],
         "crossAxis": false
@@ -6425,8 +6212,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (CEMADEN). Especialista em educação ambiental, comunicação de risco.",
-      "en": "Axis 2 Associate Researcher (CEMADEN). Specialist in Educação Ambiental, Comunicação de Risco."
+      "pt": "Pesquisador Associado do Eixo 2 (CEMADEN). Especialista em educação ambiental, comunicação de risco.",
+      "en": "Axis 2 Associate Researcher (CEMADEN). Specialist in Environmental Education, Comunicação de Risco."
     },
     "methods": [
       "Educação Ambiental",
@@ -6474,7 +6261,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Clima, desastres e a ciência cidadã na convivência entre o ver e o não ver",
         "year": 2022,
-        "journal": "Ambiente &amp; Educação: Revista de Educação Ambiental",
+        "journal": "Ambiente & Educação: Revista de Educação Ambiental",
         "doi": "https://doi.org/10.14295/ambeduc.v27i2.14735",
         "coAuthorIds": [
           "victor-marchezini"
@@ -6514,7 +6301,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (CEMADEN). Especialista em vulnerabilidade socioambiental, gestão de desastres.",
+      "pt": "Pesquisador Associado do Eixo 2 (CEMADEN). Especialista em vulnerabilidade socioambiental, gestão de desastres.",
       "en": "Axis 2 Associate Researcher (CEMADEN). Specialist in Vulnerabilidade Socioambiental, Gestão de Desastres."
     },
     "methods": [
@@ -6539,7 +6326,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "A Composite Index to Estimate Losses and Damages Due to Natural Hazards in the BRICS Countries",
         "year": 2024,
-        "journal": "Scientific Publication",
+        "journal": "SSRN Working Paper",
         "doi": "https://doi.org/10.2139/ssrn.5011221",
         "coAuthorIds": [
           "carlos-nobre"
@@ -6557,14 +6344,24 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": true
       },
       {
-        "title": "Natural Hazards Fatalities in Brazil, 1979–2019",
-        "year": 2022,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.21203/rs.3.rs-1609882/v1",
+        "title": "O que é evidência científica e o que é especulação sobre o El Niño que vem por aí",
+        "year": 2026,
+        "journal": "The Conversation Brasil",
+        "doi": "https://doi.org/10.64628/ade.w6e4cjhjs",
         "coAuthorIds": [
-          "carlos-nobre"
+          "jose-marengo"
         ],
-        "crossAxis": true
+        "crossAxis": false
+      },
+      {
+        "title": "Emergência climática: o que o Brasil precisa fazer para enfrentar os impactos esperados do El Niño que já começou",
+        "year": 2026,
+        "journal": "The Conversation Brasil",
+        "doi": "https://doi.org/10.64628/ade.mmrufyurc",
+        "coAuthorIds": [
+          "jose-marengo"
+        ],
+        "crossAxis": false
       },
       {
         "title": "Desastres, impactos e vulnerabilidades relacionados às mudanças climáticas no Brasil",
@@ -6587,26 +6384,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "coAuthorIds": [
           "jose-marengo",
           "enner-herenio-de-alcantara"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "O que é evidência científica e o que é especulação sobre o El Niño que vem por aí",
-        "year": 2026,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.64628/ade.w6e4cjhjs",
-        "coAuthorIds": [
-          "jose-marengo"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Emergência climática: o que o Brasil precisa fazer para enfrentar os impactos esperados do El Niño que já começou",
-        "year": 2026,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.64628/ade.mmrufyurc",
-        "coAuthorIds": [
-          "jose-marengo"
         ],
         "crossAxis": false
       }
@@ -6644,7 +6421,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       1
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (CEMADEN). Especialista em meteorologia sinótica, previsão de tempo.",
+      "pt": "Pesquisador Associado do Eixo 2 (CEMADEN). Especialista em meteorologia sinótica, previsão de tempo.",
       "en": "Axis 2 Associate Researcher (CEMADEN). Specialist in Meteorologia Sinótica, Previsão de Tempo."
     },
     "methods": [
@@ -6692,8 +6469,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (CEMADEN). Especialista em hidrologia, modelagem de bacias.",
-      "en": "Axis 2 Associate Researcher (CEMADEN). Specialist in Hidrologia, Modelagem de Bacias."
+      "pt": "Pesquisador Associado do Eixo 2 (CEMADEN). Especialista em hidrologia, modelagem de bacias.",
+      "en": "Axis 2 Associate Researcher (CEMADEN). Specialist in Hydrology, Modelagem de Bacias."
     },
     "methods": [
       "Hidrologia",
@@ -6762,7 +6539,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (CEMADEN). Especialista em sistemas de alerta, defesa civil.",
+      "pt": "Pesquisador Associado do Eixo 2 (CEMADEN). Especialista em sistemas de alerta, defesa civil.",
       "en": "Axis 2 Associate Researcher (CEMADEN). Specialist in Sistemas de Alerta, Defesa Civil."
     },
     "methods": [
@@ -6808,44 +6585,22 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "Implementation Challenges of Disaster Risk Management Policies: The Needs and Capacities of Municipal Civil Defense Units in Brazil",
-        "year": 2024,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.2139/ssrn.4973704",
-        "coAuthorIds": [
-          "victor-marchezini",
-          "luciana-de-resende-londe"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Communication in the Brazilian civil defense system",
-        "year": 2023,
-        "journal": "International Journal of Disaster Risk Reduction",
-        "doi": "https://doi.org/10.1016/j.ijdrr.2023.103869",
-        "coAuthorIds": [
-          "luciana-de-resende-londe",
-          "victor-marchezini"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Communication in the Brazilian Civil Defense System",
-        "year": 2022,
-        "journal": "SSRN Electronic Journal",
-        "doi": "https://doi.org/10.2139/ssrn.4305920",
-        "coAuthorIds": [
-          "luciana-de-resende-londe",
-          "victor-marchezini"
-        ],
-        "crossAxis": false
-      },
-      {
         "title": "Estudos em riscos de desastres: almejando a transdisciplinaridade, mas alcançando análises compartimentadas",
         "year": 2025,
         "journal": "Revista Ciência Geográfica",
         "doi": "https://doi.org/10.18817/26755122.29.3.2025.4349",
         "coAuthorIds": [
+          "luciana-de-resende-londe"
+        ],
+        "crossAxis": false
+      },
+      {
+        "title": "Implementation Challenges of Disaster Risk Management Policies: The Needs and Capacities of Municipal Civil Defense Units in Brazil",
+        "year": 2024,
+        "journal": "SSRN Working Paper",
+        "doi": "https://doi.org/10.2139/ssrn.4973704",
+        "coAuthorIds": [
+          "victor-marchezini",
           "luciana-de-resende-londe"
         ],
         "crossAxis": false
@@ -6857,6 +6612,17 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "doi": "https://doi.org/10.1016/j.ijdrr.2023.104200",
         "coAuthorIds": [
           "regina-celia-dos-santos-alvala"
+        ],
+        "crossAxis": false
+      },
+      {
+        "title": "Communication in the Brazilian civil defense system",
+        "year": 2023,
+        "journal": "International Journal of Disaster Risk Reduction",
+        "doi": "https://doi.org/10.1016/j.ijdrr.2023.103869",
+        "coAuthorIds": [
+          "luciana-de-resende-londe",
+          "victor-marchezini"
         ],
         "crossAxis": false
       }
@@ -6891,7 +6657,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (ECA-USP / Colaboradora). Especialista em educomunicação, jornalismo ambiental.",
+      "pt": "Pesquisador Associado do Eixo 2 (ECA-USP / Colaboradora). Especialista em educomunicação, jornalismo ambiental.",
       "en": "Axis 2 Associate Researcher (ECA-USP / Colaboradora). Specialist in Educomunicação, Jornalismo Ambiental."
     },
     "methods": [
@@ -7001,7 +6767,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (CEMADEN). Especialista em sociologia dos desastres, alerta centrado nas pessoas.",
+      "pt": "Pesquisador Associado do Eixo 2 (CEMADEN). Especialista em sociologia dos desastres, alerta centrado nas pessoas.",
       "en": "Axis 2 Associate Researcher (CEMADEN). Specialist in Sociologia dos Desastres, Alerta Centrado nas Pessoas."
     },
     "methods": [
@@ -7046,9 +6812,19 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
+        "title": "Human Displacements Related to Disasters in Brazil",
+        "year": 2025,
+        "journal": "Environmental Politics and Theory",
+        "doi": "https://doi.org/10.1007/978-3-031-87027-9_12",
+        "coAuthorIds": [
+          "luciana-de-resende-londe"
+        ],
+        "crossAxis": false
+      },
+      {
         "title": "Implementation Challenges of Disaster Risk Management Policies: The Needs and Capacities of Municipal Civil Defense Units in Brazil",
         "year": 2024,
-        "journal": "Scientific Publication",
+        "journal": "SSRN Working Paper",
         "doi": "https://doi.org/10.2139/ssrn.4973704",
         "coAuthorIds": [
           "silvia-midori-saito",
@@ -7074,27 +6850,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "doi": "https://doi.org/10.1016/j.ijdrr.2023.103869",
         "coAuthorIds": [
           "silvia-midori-saito",
-          "luciana-de-resende-londe"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Communication in the Brazilian Civil Defense System",
-        "year": 2022,
-        "journal": "SSRN Electronic Journal",
-        "doi": "https://doi.org/10.2139/ssrn.4305920",
-        "coAuthorIds": [
-          "silvia-midori-saito",
-          "luciana-de-resende-londe"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Human Displacements Related to Disasters in Brazil",
-        "year": 2025,
-        "journal": "Environmental Politics and Theory",
-        "doi": "https://doi.org/10.1007/978-3-031-87027-9_12",
-        "coAuthorIds": [
           "luciana-de-resende-londe"
         ],
         "crossAxis": false
@@ -7132,7 +6887,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (IPT-SP). Especialista em geotecnia, cartas de suscetibilidade.",
+      "pt": "Pesquisador Associado do Eixo 2 (IPT-SP). Especialista em geotecnia, cartas de suscetibilidade.",
       "en": "Axis 2 Associate Researcher (IPT-SP). Specialist in Geotecnia, Cartas de Suscetibilidade."
     },
     "methods": [
@@ -7180,7 +6935,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Review of: \"Recent Trends and Techniques in Landslide Hazard Assessment\"",
         "year": 2024,
-        "journal": "Scientific Publication",
+        "journal": "Qeios",
         "doi": "https://doi.org/10.32388/ehz6yr",
         "coAuthorIds": [],
         "crossAxis": false
@@ -7232,14 +6987,14 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "name": "Claudio José Ferreira",
     "role": "associate",
     "institution": "IPA / SEMIL-SP",
-    "unit": "Instituto de Pesquisas Ambientais",
+    "unit": "IPA • Instituto de Pesquisas Ambientais",
     "city": "São Paulo, SP",
     "primaryAxis": 2,
     "secondaryAxes": [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (Instituto de Pesquisas Ambientais). Especialista em perigos geológicos, geoprocessamento.",
+      "pt": "Pesquisador Associado do Eixo 2 (Instituto de Pesquisas Ambientais). Especialista em perigos geológicos, geoprocessamento.",
       "en": "Axis 2 Associate Researcher (Instituto de Pesquisas Ambientais). Specialist in Perigos Geológicos, Geoprocessamento."
     },
     "methods": [
@@ -7289,7 +7044,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       10
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (ICT-UNESP). Especialista em logística humanitária, suprimentos em desastres.",
+      "pt": "Pesquisador Associado do Eixo 2 (ICT-UNESP). Especialista em logística humanitária, suprimentos em desastres.",
       "en": "Axis 2 Associate Researcher (ICT-UNESP). Specialist in Logística Humanitária, Suprimentos em Desastres."
     },
     "methods": [
@@ -7310,33 +7065,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
       "coauthor"
     ],
     "publications": [
-      {
-        "title": "Planejando Rotas de Fuga em Caso de Deslizamentos – Estudo em Campos do Jordão-Brasil",
-        "year": 2023,
-        "journal": "Revista FSA",
-        "doi": "https://doi.org/10.12819/2023.20.9.8",
-        "coAuthorIds": [
-          "debora-olivato",
-          "victor-marchezini"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "DISPUTAS EM TORNO DA CULTURA MATERIAL EM RELOOTED E UNCHARTED IV",
-        "year": 2026,
-        "journal": "Convergências: estudos em Humanidades Digitais",
-        "doi": "https://doi.org/10.59616/conehd.v1i12.3453",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Stress singularities of some common kernel transformed viscoelastic models",
-        "year": 2025,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.2139/ssrn.5686211",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
       {
         "title": "POR QUE OS SISTEMAS DINÂMICOS PODEM SER PROPOSTA PARA UMA NOVA PEDAGOGIA?",
         "year": 2024,
@@ -7359,6 +7087,17 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "journal": "BRAZILIAN ELECTRONIC JOURNAL OF MATHEMATICS",
         "doi": "https://doi.org/10.14393/bejom-v5-2024-73402",
         "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Planejando Rotas de Fuga em Caso de Deslizamentos – Estudo em Campos do Jordão-Brasil",
+        "year": 2023,
+        "journal": "Revista FSA",
+        "doi": "https://doi.org/10.12819/2023.20.9.8",
+        "coAuthorIds": [
+          "debora-olivato",
+          "victor-marchezini"
+        ],
         "crossAxis": false
       },
       {
@@ -7397,7 +7136,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 2,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 2 (CEMADEN). Especialista em geologia de engenharia, movimentos de massa.",
+      "pt": "Pesquisador Associado do Eixo 2 (CEMADEN). Especialista em geologia de engenharia, movimentos de massa.",
       "en": "Axis 2 Associate Researcher (CEMADEN). Specialist in Geologia de Engenharia, Movimentos de Massa."
     },
     "methods": [
@@ -7438,7 +7177,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "How Extreme Events Challenge Landslide Susceptibility: Reassessing Geomorphic Response to High-Magnitude Rainfall",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "SSRN Working Paper",
         "doi": "https://doi.org/10.2139/ssrn.5430427",
         "coAuthorIds": [],
         "crossAxis": false
@@ -7473,7 +7212,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "carlos-eduardo-keutenedjian-mady",
     "name": "Carlos Eduardo Keutenedjian Mady",
     "role": "associate",
-    "institution": "UNICAMP / USP",
+    "institution": "USP",
     "unit": "FEM-UNICAMP",
     "city": "Campinas, SP",
     "primaryAxis": 3,
@@ -7482,7 +7221,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       8
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 3 (FEM-UNICAMP). Especialista em termodinâmica, exergia.",
+      "pt": "Pesquisador Associado do Eixo 3 (FEM-UNICAMP). Especialista em termodinâmica, exergia.",
       "en": "Axis 3 Associate Researcher (FEM-UNICAMP). Specialist in Termodinâmica, Exergia."
     },
     "methods": [
@@ -7600,8 +7339,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       10
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 3 (IEE-USP). Especialista em sistemas elétricos, transição energética.",
-      "en": "Axis 3 Associate Researcher (IEE-USP). Specialist in Sistemas Elétricos, Transição Energética."
+      "pt": "Pesquisador Associado do Eixo 3 (IEE-USP). Especialista em sistemas elétricos, transição energética.",
+      "en": "Axis 3 Associate Researcher (IEE-USP). Specialist in Sistemas Elétricos, Energy Transition."
     },
     "methods": [
       "Sistemas Elétricos",
@@ -7683,7 +7422,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 3,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 3 (EP-USP / IEE-USP). Especialista em eletrônica de potência, microrredes.",
+      "pt": "Pesquisador Associado do Eixo 3 (EP-USP / IEE-USP). Especialista em eletrônica de potência, microrredes.",
       "en": "Axis 3 Associate Researcher (EP-USP / IEE-USP). Specialist in Eletrônica de Potência, Microrredes."
     },
     "methods": [
@@ -7733,8 +7472,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       11
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 3 (IEE-USP). Especialista em fotovoltaica, eletrificação rural.",
-      "en": "Axis 3 Associate Researcher (IEE-USP). Specialist in Fotovoltaica, Eletrificação Rural."
+      "pt": "Pesquisador Associado do Eixo 3 (IEE-USP). Especialista em fotovoltaica, eletrificação rural.",
+      "en": "Axis 3 Associate Researcher (IEE-USP). Specialist in Photovoltaics, Eletrificação Rural."
     },
     "methods": [
       "Fotovoltaica",
@@ -7756,6 +7495,14 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
+        "title": "What to expect from agrivoltaic systems? A comprehensive review of experimental findings and field applications",
+        "year": 2025,
+        "journal": "Renewable and Sustainable Energy Reviews",
+        "doi": "https://doi.org/10.1016/j.rser.2025.116137",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
         "title": "Acompanhamento da degradação de geradores fotovoltaicos no IEE-USP",
         "year": 2020,
         "journal": "Anais Congresso Brasileiro de Energia Solar - CBENS",
@@ -7766,70 +7513,78 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "Rotas Tecnológicas para Aproveitamento da Palha de Cana-de-Açúcar: Uma Avaliação Multidimensional",
-        "year": 2026,
-        "journal": "Anais do 13º Congresso Latino Americano - Associação de Técnicos de Açúcar da América Latina e Caribe - ATALAC 2026",
-        "doi": "https://doi.org/10.68425/atalac-2026-228664",
+        "title": "ALTERNATIVA DE BAIXO CUSTO PARA IMAGENS EM ELETROLUMINESCÊNCIA DE MÓDULOS FOTOVOLTAICOS",
+        "year": 2018,
+        "journal": "Anais Congresso Brasileiro de Energia Solar",
+        "doi": "https://doi.org/10.59627/cbens.2018.321",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "FROM CALL TO ENROLLMENT: DIGITAL AND DOCUMENTARY BARRIERS IN BRAZILIAN HIGHER EDUCATION ADMISSION",
-        "year": 2026,
-        "journal": "Artefactum - revista de estudos interdisciplinares",
-        "doi": "https://doi.org/10.23900/artefactum.v25i5.3397",
+        "title": "Comparative study of PV power forecast using parametric and nonparametric PV models",
+        "year": 2017,
+        "journal": "Solar Energy",
+        "doi": "https://doi.org/10.1016/j.solener.2017.07.032",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Aplicação de modelos de linguagem de grande escala (LLMs) na manutenção corretiva de colhedoras de cana-de-açúcar",
-        "year": 2026,
-        "journal": "Anais do 13º Congresso Latino Americano - Associação de Técnicos de Açúcar da América Latina e Caribe - ATALAC 2026",
-        "doi": "https://doi.org/10.68425/atalac-2026-228663",
+        "title": "PV power forecast using a nonparametric PV model",
+        "year": 2015,
+        "journal": "Solar Energy",
+        "doi": "https://doi.org/10.1016/j.solener.2015.03.006",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Morro do Jurumenha",
-        "year": 2025,
-        "journal": "Resgate: Revista Interdisciplinar de  Cultura",
-        "doi": "https://doi.org/10.20396/resgate.v33i00.8676622",
+        "title": "Extreme overirradiance events in São Paulo, Brazil",
+        "year": 2014,
+        "journal": "Solar Energy",
+        "doi": "https://doi.org/10.1016/j.solener.2014.09.012",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Contrato de namoro ou união estável? Entenda a diferença e as implicações jurídicas de cada um",
-        "year": 2025,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.64628/ade.etdrencmn",
+        "title": "Using a shading matrix to estimate the shading factor and the irradiation in a three-dimensional model of a receiving surface in an urban environment",
+        "year": 2013,
+        "journal": "Solar Energy",
+        "doi": "https://doi.org/10.1016/j.solener.2013.02.015",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Casamento e capacidade civil: uma escolha entre autonomia e proteção",
-        "year": 2025,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.64628/ade.gu5uksety",
+        "title": "Qualificação de sistemas fotovoltaicos conectados à rede",
+        "year": 2012,
+        "journal": "Digital Library of Theses and Dissertations (Universidade de São Paulo)",
+        "doi": "https://doi.org/10.11606/d.86.2012.tde-28062012-102236",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Revitalization and analysis of operation of the autonomous photovoltaic system of the Uacari Floating Lodging House, Amazon‐Brazil",
+        "year": 2011,
+        "journal": "Progress in Photovoltaics Research and Applications",
+        "doi": "https://doi.org/10.1002/pip.1217",
         "coAuthorIds": [],
         "crossAxis": false
       }
     ],
-    "openalexId": "A5122575906",
-    "worksCount": 44,
-    "citedByCount": 11,
-    "empiricalTopics": [
-      "Race, Identity, and Education in Brazil",
-      "Forensic Anthropology and Bioarchaeology Studies",
-      "Diverse Music Education Insights",
-      "Crime, Illicit Activities, and Governance",
-      "Brazilian Legal Issues"
-    ],
-    "orcid": "0000-0002-7277-4094",
     "homeState": "SP",
     "studiedStates": [
       "SP"
     ],
-    "profileClaimed": false
+    "profileClaimed": false,
+    "openalexId": "A5001196695",
+    "orcid": "0000-0003-4493-641X",
+    "worksCount": 38,
+    "citedByCount": 681,
+    "empiricalTopics": [
+      "Photovoltaic System Optimization Techniques",
+      "Solar Radiation and Photovoltaics",
+      "Power Systems and Renewable Energy",
+      "Solar Thermal and Photovoltaic Systems",
+      "Photovoltaic Systems and Sustainability"
+    ]
   },
   {
     "id": "michael-moses-aba",
@@ -7843,7 +7598,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 3 (IEE-USP). Especialista em política energética, acesso à energia.",
+      "pt": "Pesquisador Associado do Eixo 3 (IEE-USP). Especialista em política energética, acesso à energia.",
       "en": "Axis 3 Associate Researcher (IEE-USP). Specialist in Política Energética, Acesso à Energia."
     },
     "methods": [
@@ -7866,7 +7621,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Accelerating Electric Vehicle Adoption in Nigeria: A System Dynamics Analysis",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "SSRN Working Paper",
         "doi": "https://doi.org/10.2139/ssrn.5381095",
         "coAuthorIds": [
           "nilton-bispo-amado",
@@ -7927,7 +7682,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       10
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 3 (IEE-USP). Especialista em planejamento energético, hidreletricidade.",
+      "pt": "Pesquisador Associado do Eixo 3 (IEE-USP). Especialista em planejamento energético, hidreletricidade.",
       "en": "Axis 3 Associate Researcher (IEE-USP). Specialist in Planejamento Energético, Hidreletricidade."
     },
     "methods": [
@@ -7949,6 +7704,17 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
+        "title": "Accelerating Electric Vehicle Adoption in Nigeria: A System Dynamics Analysis",
+        "year": 2025,
+        "journal": "SSRN Working Paper",
+        "doi": "https://doi.org/10.2139/ssrn.5381095",
+        "coAuthorIds": [
+          "michael-moses-aba",
+          "ildo-sauer"
+        ],
+        "crossAxis": false
+      },
+      {
         "title": "Who Should Own the Residual Rights over Distributed Resources?",
         "year": 2024,
         "journal": "Energies",
@@ -7957,6 +7723,17 @@ export const SEED_RESEARCHERS: Researcher[] = [
           "erick-del-bianco-pelegia",
           "ildo-sauer",
           "welson-bassi"
+        ],
+        "crossAxis": false
+      },
+      {
+        "title": "Comparative review of hydrogen and electricity as energy carriers for the energy transition",
+        "year": 2024,
+        "journal": "International Journal of Hydrogen Energy",
+        "doi": "https://doi.org/10.1016/j.ijhydene.2024.01.034",
+        "coAuthorIds": [
+          "ildo-sauer",
+          "michael-moses-aba"
         ],
         "crossAxis": false
       },
@@ -7973,10 +7750,10 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "Accelerating Electric Vehicle Adoption in Nigeria: A System Dynamics Analysis",
-        "year": 2025,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.2139/ssrn.5381095",
+        "title": "Energy transition pathways for the Nigerian Road Transport: Implication for energy carrier, Powertrain technology, and CO2 emission",
+        "year": 2023,
+        "journal": "Sustainable Production and Consumption",
+        "doi": "https://doi.org/10.1016/j.spc.2023.03.019",
         "coAuthorIds": [
           "michael-moses-aba",
           "ildo-sauer"
@@ -7984,23 +7761,11 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "Comparative review of hydrogen and electricity as energy carriers for the energy transition",
-        "year": 2024,
-        "journal": "International Journal of Hydrogen Energy",
-        "doi": "https://doi.org/10.1016/j.ijhydene.2024.01.034",
-        "coAuthorIds": [
-          "ildo-sauer",
-          "michael-moses-aba"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Energy transition pathways for the Nigerian Road Transport: Implication for energy carrier, Powertrain technology, and CO2 emission",
+        "title": "Reassessing the neoclassical substitution model: the increasing flows evidence",
         "year": 2023,
-        "journal": "Sustainable Production and Consumption",
-        "doi": "https://doi.org/10.1016/j.spc.2023.03.019",
+        "journal": "Desenvolvimento e Meio Ambiente",
+        "doi": "https://doi.org/10.5380/dma.v62i0.87977",
         "coAuthorIds": [
-          "michael-moses-aba",
           "ildo-sauer"
         ],
         "crossAxis": false
@@ -8013,16 +7778,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "coAuthorIds": [
           "ildo-sauer",
           "erick-del-bianco-pelegia"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Reassessing the neoclassical substitution model: the increasing flows evidence",
-        "year": 2023,
-        "journal": "Desenvolvimento e Meio Ambiente",
-        "doi": "https://doi.org/10.5380/dma.v62i0.87977",
-        "coAuthorIds": [
-          "ildo-sauer"
         ],
         "crossAxis": false
       }
@@ -8056,7 +7811,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       8
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 3 (IEE-USP). Especialista em biogás, bioenergia.",
+      "pt": "Pesquisador Associado do Eixo 3 (IEE-USP). Especialista em biogás, bioenergia.",
       "en": "Axis 3 Associate Researcher (IEE-USP). Specialist in Biogás, Bioenergia."
     },
     "methods": [
@@ -8139,7 +7894,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 3,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 3 (IEE-USP). Especialista em geração distribuída, qualidade de energia.",
+      "pt": "Pesquisador Associado do Eixo 3 (IEE-USP). Especialista em geração distribuída, qualidade de energia.",
       "en": "Axis 3 Associate Researcher (IEE-USP). Specialist in Geração Distribuída, Qualidade de Energia."
     },
     "methods": [
@@ -8199,7 +7954,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       2
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 3 (IEE-USP). Especialista em descargas atmosféricas, proteção elétrica.",
+      "pt": "Pesquisador Associado do Eixo 3 (IEE-USP). Especialista em descargas atmosféricas, proteção elétrica.",
       "en": "Axis 3 Associate Researcher (IEE-USP). Specialist in Descargas Atmosféricas, Proteção Elétrica."
     },
     "methods": [
@@ -8317,8 +8072,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "eduardo-delgado-assad",
     "name": "Eduardo Delgado Assad",
     "role": "associate",
-    "institution": "EMBRAPA / UNICAMP",
-    "unit": "Embrapa / FGVAgro",
+    "institution": "UNICAMP",
+    "unit": "EMBRAPA • Embrapa / FGVAgro",
     "city": "Campinas, SP",
     "primaryAxis": 4,
     "secondaryAxes": [
@@ -8327,7 +8082,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       11
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 4 (Embrapa / FGVAgro). Especialista em abc+ baixo carbono, zarc.",
+      "pt": "Pesquisador Associado do Eixo 4 (Embrapa / FGVAgro). Especialista em abc+ baixo carbono, zarc.",
       "en": "Axis 4 Associate Researcher (Embrapa / FGVAgro). Specialist in ABC+ Baixo Carbono, ZARC."
     },
     "methods": [
@@ -8364,14 +8119,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "year": 2024,
         "journal": "Estudos Avançados",
         "doi": "https://doi.org/10.1590/s0103-4014.202438112.015",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "The skull of Liolaemus huayra compared to other species of Liolaemus and Phymaturus (Squamata, Liolaemidae)",
-        "year": 2024,
-        "journal": "The Anatomical Record",
-        "doi": "https://doi.org/10.1002/ar.25423",
         "coAuthorIds": [],
         "crossAxis": false
       },
@@ -8413,7 +8160,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       10
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 4 (FGVAgro). Especialista em economia agrícola, modelagem cge agro.",
+      "pt": "Pesquisador Associado do Eixo 4 (FGVAgro). Especialista em economia agrícola, modelagem cge agro.",
       "en": "Axis 4 Associate Researcher (FGVAgro). Specialist in Economia Agrícola, Modelagem CGE Agro."
     },
     "methods": [
@@ -8464,7 +8211,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       10
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 5 (EESC-USP). Especialista em mobilidade urbana sustentável, planejamento urbano.",
+      "pt": "Pesquisador Associado do Eixo 5 (EESC-USP). Especialista em mobilidade urbana sustentável, planejamento urbano.",
       "en": "Axis 5 Associate Researcher (EESC-USP). Specialist in Mobilidade Urbana Sustentável, Planejamento Urbano."
     },
     "methods": [
@@ -8514,8 +8261,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       2
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 5 (EESC-USP). Especialista em hidrologia urbana, monitoramento hidrológico.",
-      "en": "Axis 5 Associate Researcher (EESC-USP). Specialist in Hidrologia Urbana, Monitoramento Hidrológico."
+      "pt": "Pesquisador Associado do Eixo 5 (EESC-USP). Especialista em hidrologia urbana, monitoramento hidrológico.",
+      "en": "Axis 5 Associate Researcher (EESC-USP). Specialist in Hydrology Urbana, Monitoramento Hidrológico."
     },
     "methods": [
       "Hidrologia Urbana",
@@ -8564,7 +8311,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 5 (EESC-USP). Especialista em gestão de bacias, segurança hídrica.",
+      "pt": "Pesquisador Associado do Eixo 5 (EESC-USP). Especialista em gestão de bacias, segurança hídrica.",
       "en": "Axis 5 Associate Researcher (EESC-USP). Specialist in Gestão de Bacias, Segurança Hídrica."
     },
     "methods": [
@@ -8603,8 +8350,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "danielle-de-almeida-bressiani",
     "name": "Danielle de Almeida Bressiani",
     "role": "associate",
-    "institution": "UFPel / Colab. EESC",
-    "unit": "Engenharia Hídrica",
+    "institution": "USP",
+    "unit": "UFPel • Engenharia Hídrica",
     "city": "Pelotas, RS / São Carlos",
     "primaryAxis": 5,
     "secondaryAxes": [
@@ -8612,7 +8359,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       4
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 5 (Engenharia Hídrica). Especialista em swat, modelagem hidrológica.",
+      "pt": "Pesquisador Associado do Eixo 5 (Engenharia Hídrica). Especialista em swat, modelagem hidrológica.",
       "en": "Axis 5 Associate Researcher (Engenharia Hídrica). Specialist in SWAT, Modelagem Hidrológica."
     },
     "methods": [
@@ -8644,7 +8391,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Analysis of SWAT+ model performance: A comparative study using different software and algorithms",
         "year": 2025,
-        "journal": "Environmental Modelling &amp; Software",
+        "journal": "Environmental Modelling & Software",
         "doi": "https://doi.org/10.1016/j.envsoft.2025.106425",
         "coAuthorIds": [],
         "crossAxis": false
@@ -8676,7 +8423,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Impactos do uso e cobertura do solo na produção de sedimentos em área de manancial peri-urbano tropical",
         "year": 2022,
-        "journal": "Sociedade &amp; Natureza",
+        "journal": "Sociedade & Natureza",
         "doi": "https://doi.org/10.14393/sn-v34-2022-64640",
         "coAuthorIds": [],
         "crossAxis": false
@@ -8720,7 +8467,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 5 (EESC-USP). Especialista em serviços ecossistêmicos hídricos, psa água.",
+      "pt": "Pesquisador Associado do Eixo 5 (EESC-USP). Especialista em serviços ecossistêmicos hídricos, psa água.",
       "en": "Axis 5 Associate Researcher (EESC-USP). Specialist in Serviços Ecossistêmicos Hídricos, PSA Água."
     },
     "methods": [
@@ -8742,7 +8489,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Ancestral Human-Water Feedbacks Help on New Regional Models of Anthropogenic Effects and Interactions with Local Communities",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu25-15950",
         "coAuthorIds": [
           "eduardo-mendiondo",
@@ -8756,7 +8503,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Are Brazilian schools safe? Incorporating school resilience as response to water related disasters and adaptive management",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu24-18385",
         "coAuthorIds": [
           "marcos-roberto-benso",
@@ -8826,7 +8573,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       4
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 5 (EESC-USP). Especialista em balanço hídrico, erosão do solo.",
+      "pt": "Pesquisador Associado do Eixo 5 (EESC-USP). Especialista em balanço hídrico, erosão do solo.",
       "en": "Axis 5 Associate Researcher (EESC-USP). Specialist in Balanço Hídrico, Erosão do Solo."
     },
     "methods": [
@@ -8849,19 +8596,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "Are Brazilian schools safe? Incorporating school resilience as response to water related disasters and adaptive management",
-        "year": 2025,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.5194/egusphere-egu24-18385",
-        "coAuthorIds": [
-          "denise-taffarello",
-          "marcos-roberto-benso",
-          "suzana-maria-gico-lima-montenegro",
-          "eduardo-mendiondo"
-        ],
-        "crossAxis": false
-      },
-      {
         "title": "Mapping Floods and Inundations in Urban Areas Using Machine Learning: An Approach Based on Press Reports with Natural and Anthropogenic Factors",
         "year": 2026,
         "journal": "Journal of Environmental Engineering",
@@ -8878,6 +8612,19 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
+        "title": "Are Brazilian schools safe? Incorporating school resilience as response to water related disasters and adaptive management",
+        "year": 2025,
+        "journal": "EGU General Assembly",
+        "doi": "https://doi.org/10.5194/egusphere-egu24-18385",
+        "coAuthorIds": [
+          "denise-taffarello",
+          "marcos-roberto-benso",
+          "suzana-maria-gico-lima-montenegro",
+          "eduardo-mendiondo"
+        ],
+        "crossAxis": false
+      },
+      {
         "title": "Lower carbon uptake rates resulting from converting wooded Cerrado to pasture-dominated agricultural area in the Brazilian savanna",
         "year": 2025,
         "journal": "Agricultural and Forest Meteorology",
@@ -8888,7 +8635,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Progress in implementing diverse strategies to enhance the understanding of water vapor and greenhouse gas fluxes across varied land covers in tropical regions",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu25-7715",
         "coAuthorIds": [],
         "crossAxis": false
@@ -8898,14 +8645,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "year": 2025,
         "journal": "Journal of Environmental Engineering",
         "doi": "https://doi.org/10.1061/joeedu.eeeng-8223",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Lower Carbon Uptake Rates Resulting from Converting Wooded Cerrado to Pasture-Dominated Agricultural Area in the Brazilian Savanna",
-        "year": 2024,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.2139/ssrn.4899262",
         "coAuthorIds": [],
         "crossAxis": false
       }
@@ -8941,7 +8680,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       10
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 5 (EESC-USP). Especialista em risco hidroagrícola, seguros climáticos.",
+      "pt": "Pesquisador Associado do Eixo 5 (EESC-USP). Especialista em risco hidroagrícola, seguros climáticos.",
       "en": "Axis 5 Associate Researcher (EESC-USP). Specialist in Risco Hidroagrícola, Seguros Climáticos."
     },
     "methods": [
@@ -8963,9 +8702,19 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
+        "title": "Assessing the Influence of Socio-Economic and Environmental Drivers on Water Availability Ecosystem Services: A Geographically Weighted Regression approach",
+        "year": 2026,
+        "journal": "EGU General Assembly",
+        "doi": "https://doi.org/10.5194/egusphere-egu26-892",
+        "coAuthorIds": [
+          "eduardo-mendiondo"
+        ],
+        "crossAxis": false
+      },
+      {
         "title": "Are Brazilian schools safe? Incorporating school resilience as response to water related disasters and adaptive management",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu24-18385",
         "coAuthorIds": [
           "denise-taffarello",
@@ -8976,19 +8725,9 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "Assessing the Influence of Socio-Economic and Environmental Drivers on Water Availability Ecosystem Services: A Geographically Weighted Regression approach",
-        "year": 2026,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.5194/egusphere-egu26-892",
-        "coAuthorIds": [
-          "eduardo-mendiondo"
-        ],
-        "crossAxis": false
-      },
-      {
         "title": "A serious game approach to promote non-traditional solutions and ecosystem services for water adaptive management",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu24-13529",
         "coAuthorIds": [
           "eduardo-mendiondo"
@@ -9008,18 +8747,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Spatiotemporal distribution of hydrological extremes in Brazil",
         "year": 2022,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu22-410",
-        "coAuthorIds": [
-          "eduardo-mendiondo"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Index-Based Insurance to Mitigate Current and Future Extreme Events Financial Losses for Water Utilities",
-        "year": 2022,
-        "journal": "SSRN Electronic Journal",
-        "doi": "https://doi.org/10.2139/ssrn.4270166",
         "coAuthorIds": [
           "eduardo-mendiondo"
         ],
@@ -9028,7 +8757,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Index-based Insurance to Mitigate Drought Financial Losses for Water Supply Sector",
         "year": 2022,
-        "journal": "Scientific Publication",
+        "journal": "IAHS Scientific Assembly",
         "doi": "https://doi.org/10.5194/iahs2022-645",
         "coAuthorIds": [
           "eduardo-mendiondo"
@@ -9057,15 +8786,15 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "maria-clara-fava",
     "name": "Maria Clara Fava",
     "role": "associate",
-    "institution": "UFABC / EESC",
-    "unit": "Engenharia Ambiental",
+    "institution": "USP",
+    "unit": "UFABC • Engenharia Ambiental",
     "city": "Santo André / São Carlos, SP",
     "primaryAxis": 5,
     "secondaryAxes": [
       2
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 5 (Engenharia Ambiental). Especialista em previsão de enchentes, ciência cidadã.",
+      "pt": "Pesquisador Associado do Eixo 5 (Engenharia Ambiental). Especialista em previsão de enchentes, ciência cidadã.",
       "en": "Axis 5 Associate Researcher (Engenharia Ambiental). Specialist in Previsão de Enchentes, Ciência Cidadã."
     },
     "methods": [
@@ -9084,64 +8813,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "availability": [
       "coauthor"
     ],
-    "publications": [
-      {
-        "title": "NOVAS FRONTEIRAS NO TRATAMENTO DO DIABETES MELLITUS",
-        "year": 2025,
-        "journal": "Estratégias aplicadas para o cuidado na prevenção e tratamento do pé de pessoas com diabetes",
-        "doi": "https://doi.org/10.51859/amplla.eac970.1125-10",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Production Credits",
-        "year": 2024,
-        "journal": "Art Music Activism",
-        "doi": "https://doi.org/10.5622/illinois/9780252045714.002.0011",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "About the Author",
-        "year": 2024,
-        "journal": "Art Music Activism",
-        "doi": "https://doi.org/10.5622/illinois/9780252045714.002.0010",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Keeping Politics at Bay",
-        "year": 2024,
-        "journal": "Art Music Activism",
-        "doi": "https://doi.org/10.5622/illinois/9780252045714.003.0004",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Bourgeois Modernism for the Proletariat",
-        "year": 2024,
-        "journal": "Art Music Activism",
-        "doi": "https://doi.org/10.5622/illinois/9780252045714.003.0002",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "A Leftist Myth",
-        "year": 2024,
-        "journal": "Art Music Activism",
-        "doi": "https://doi.org/10.5622/illinois/9780252045714.003.0006",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Copyright Page",
-        "year": 2024,
-        "journal": "Art Music Activism",
-        "doi": "https://doi.org/10.5622/illinois/9780252045714.002.0004",
-        "coAuthorIds": [],
-        "crossAxis": false
-      }
-    ],
+    "publications": [],
     "openalexId": "A5000559430",
     "orcid": "0000-0002-8201-4339",
     "worksCount": 50,
@@ -9171,7 +8843,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       6
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 5 (EESC-USP). Especialista em limnologia, qualidade da água.",
+      "pt": "Pesquisador Associado do Eixo 5 (EESC-USP). Especialista em limnologia, qualidade da água.",
       "en": "Axis 5 Associate Researcher (EESC-USP). Specialist in Limnologia, Qualidade da Água."
     },
     "methods": [
@@ -9212,7 +8884,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Restoration from eutrophication in interconnected reservoirs: Using a model approach to assess the propagation of water quality improvements downstream along a cascade system",
         "year": 2022,
-        "journal": "Environmental Modelling &amp; Software",
+        "journal": "Environmental Modelling & Software",
         "doi": "https://doi.org/10.1016/j.envsoft.2022.105308",
         "coAuthorIds": [],
         "crossAxis": false
@@ -9228,7 +8900,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Microalgae from Food Agro-Industrial Effluent as a Renewable Resource for Agriculture: A Life Cycle Approach",
         "year": 2022,
-        "journal": "Scientific Publication",
+        "journal": "SSRN Working Paper",
         "doi": "https://doi.org/10.2139/ssrn.4109357",
         "coAuthorIds": [],
         "crossAxis": false
@@ -9236,7 +8908,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Deterministic modelling of freshwater lakes and reservoirs: Current trends and recent progress",
         "year": 2021,
-        "journal": "Environmental Modelling &amp; Software",
+        "journal": "Environmental Modelling & Software",
         "doi": "https://doi.org/10.1016/j.envsoft.2021.105143",
         "coAuthorIds": [],
         "crossAxis": false
@@ -9244,7 +8916,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Influence of Sulfur and Light Intensity in Nutrient Removal, and Hydrogen and Ethanol Production by Optimized Biomass of Chlamydomonas Reinhardtii in Batch Anaerobic Photobioreactors",
         "year": 2021,
-        "journal": "Scientific Publication",
+        "journal": "Research Square",
         "doi": "https://doi.org/10.21203/rs.3.rs-355711/v1",
         "coAuthorIds": [],
         "crossAxis": false
@@ -9273,16 +8945,16 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "marina-batalini-de-macedo",
     "name": "Marina Batalini de Macedo",
     "role": "associate",
-    "institution": "UNIFEI / EESC",
-    "unit": "Recursos Hídricos",
+    "institution": "USP",
+    "unit": "UNIFEI • Recursos Hídricos",
     "city": "Itajubá, MG / São Carlos",
     "primaryAxis": 5,
     "secondaryAxes": [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 5 (Recursos Hídricos). Especialista em soluções baseadas na natureza, drenagem sustentável.",
-      "en": "Axis 5 Associate Researcher (Recursos Hídricos). Specialist in Soluções Baseadas na Natureza, Drenagem Sustentável."
+      "pt": "Pesquisador Associado do Eixo 5 (Recursos Hídricos). Especialista em soluções baseadas na natureza, drenagem sustentável.",
+      "en": "Axis 5 Associate Researcher (Water Resources). Specialist in Soluções Baseadas na Natureza, Drenagem Sustentável."
     },
     "methods": [
       "Soluções Baseadas na Natureza",
@@ -9311,7 +8983,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "DESNVOLVIMENTO DE SENSOR DE VAZÃO DE BAIXO CUSTO COM  MONITORAMENTO EM TEMPO REAL PARA MEDIDAS DE DRENAGEM SUSTENTÁVEL",
+        "title": "DESNVOLVIMENTO DE SENSOR DE VAZÃO DE BAIXO CUSTO COM MONITORAMENTO EM TEMPO REAL PARA MEDIDAS DE DRENAGEM SUSTENTÁVEL",
         "year": 2025,
         "journal": "Ciência,Tecnologia e Inovação para um Brasil justo, sustentável e desenvolvido",
         "doi": "https://doi.org/10.29327/1626690.7-148",
@@ -9319,7 +8991,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "DIMENSIONAMENTO DE JARDINS DE CHUVA PARA O CAMPUS DA PUC NA CIDADE  DE CURITIBA/PR",
+        "title": "DIMENSIONAMENTO DE JARDINS DE CHUVA PARA O CAMPUS DA PUC NA CIDADE DE CURITIBA/PR",
         "year": 2025,
         "journal": "Ciência,Tecnologia e Inovação para um Brasil justo, sustentável e desenvolvido",
         "doi": "https://doi.org/10.29327/1626690.7-18",
@@ -9329,7 +9001,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Review of: \"Policy-Based Water Management Challenges at the Local Level Under Non-traditional Security Perspective: The Case of Hanoi City, Vietnam\"",
         "year": 2024,
-        "journal": "Scientific Publication",
+        "journal": "Qeios",
         "doi": "https://doi.org/10.32388/smf22t",
         "coAuthorIds": [],
         "crossAxis": false
@@ -9343,7 +9015,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "COMPARAÇÃO DO RISCO DO NEXO CHEIA – SANEAMENTO – SAÚDE PÚBLICA PARA O CENÁRIO ATUAL E CENÁRIO FUTURO COM MUDANÇAS CLIMÁTICAS NA CIDADE  DE SÃO PAULO – SP",
+        "title": "COMPARAÇÃO DO RISCO DO NEXO CHEIA – SANEAMENTO – SAÚDE PÚBLICA PARA O CENÁRIO ATUAL E CENÁRIO FUTURO COM MUDANÇAS CLIMÁTICAS NA CIDADE DE SÃO PAULO – SP",
         "year": 2024,
         "journal": "VI Simpósio de Iniciação Científica: Ciência como ferramenta de transformação da Sociedade",
         "doi": "https://doi.org/10.29327/1386870.6-44",
@@ -9391,8 +9063,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       2
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 5 (ENS-UFSC). Especialista em hidrologia de processos, extremos hidrológicos.",
-      "en": "Axis 5 Associate Researcher (ENS-UFSC). Specialist in Hidrologia de Processos, Extremos Hidrológicos."
+      "pt": "Pesquisador Associado do Eixo 5 (ENS-UFSC). Especialista em hidrologia de processos, extremos hidrológicos.",
+      "en": "Axis 5 Associate Researcher (ENS-UFSC). Specialist in Hydrology de Processos, Climate Extremes Hidrológicos."
     },
     "methods": [
       "Hidrologia de Processos",
@@ -9415,7 +9087,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Supplementary material to \"Attribution of Changes in small and large Floods across Brazil\"",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "EGUsphere",
         "doi": "https://doi.org/10.5194/egusphere-2025-6456-supplement",
         "coAuthorIds": [],
         "crossAxis": false
@@ -9423,7 +9095,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Attribution of Changes in small and large Floods across Brazil",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "EGUsphere",
         "doi": "https://doi.org/10.5194/egusphere-2025-6456",
         "coAuthorIds": [],
         "crossAxis": false
@@ -9431,7 +9103,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "From synoptic baseflow campaigns to hydrological processes understanding: a meta-analysis",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu26-10592",
         "coAuthorIds": [],
         "crossAxis": false
@@ -9439,7 +9111,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Improving runoff generation knowledge through baseflow campaigns",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu24-336",
         "coAuthorIds": [],
         "crossAxis": false
@@ -9499,8 +9171,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 5 (CTG-UFPE). Especialista em recursos hídricos no semiárido, drenagem costeira.",
-      "en": "Axis 5 Associate Researcher (CTG-UFPE). Specialist in Recursos Hídricos no Semiárido, Drenagem Costeira."
+      "pt": "Pesquisador Associado do Eixo 5 (CTG-UFPE). Especialista em recursos hídricos no semiárido, drenagem costeira.",
+      "en": "Axis 5 Associate Researcher (CTG-UFPE). Specialist in Water Resources no Semiárido, Drenagem Costeira."
     },
     "methods": [
       "Recursos Hídricos no Semiárido",
@@ -9522,7 +9194,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Ancestral Human-Water Feedbacks Help on New Regional Models of Anthropogenic Effects and Interactions with Local Communities",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu25-15950",
         "coAuthorIds": [
           "denise-taffarello",
@@ -9536,7 +9208,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Are Brazilian schools safe? Incorporating school resilience as response to water related disasters and adaptive management",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu24-18385",
         "coAuthorIds": [
           "denise-taffarello",
@@ -9577,8 +9249,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 6 (FSP-USP). Especialista em saúde ambiental, avaliação de risco à saúde.",
-      "en": "Axis 6 Associate Researcher (FSP-USP). Specialist in Saúde Ambiental, Avaliação de Risco à Saúde."
+      "pt": "Pesquisador Associado do Eixo 6 (FSP-USP). Especialista em saúde ambiental, avaliação de risco à saúde.",
+      "en": "Axis 6 Associate Researcher (FSP-USP). Specialist in Environmental Health, Avaliação de Risco à Saúde."
     },
     "methods": [
       "Saúde Ambiental",
@@ -9602,7 +9274,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Ancestral Human-Water Feedbacks Help on New Regional Models of Anthropogenic Effects and Interactions with Local Communities",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu25-15950",
         "coAuthorIds": [
           "denise-taffarello",
@@ -9616,7 +9288,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "RESILIÊNCIA SOCIAL EM CONTEXTOS DE MUDANÇAS CLIMÁTICAS: UM PANORAMA TEÓRICO E CONCEITUAL",
         "year": 2025,
-        "journal": "Gestão de Desastres &amp; Sistemas Complexos no Contexto de Mudanças Climáticas",
+        "journal": "Gestão de Desastres & Sistemas Complexos no Contexto de Mudanças Climáticas",
         "doi": "https://doi.org/10.55333/rima-978-65-83933-22-5_004",
         "coAuthorIds": [
           "abel-lulendo-m-bala",
@@ -9654,7 +9326,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       4
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 6 (FSP-USP). Especialista em nutrição em saúde pública, insegurança alimentar.",
+      "pt": "Pesquisador Associado do Eixo 6 (FSP-USP). Especialista em nutrição em saúde pública, insegurança alimentar.",
       "en": "Axis 6 Associate Researcher (FSP-USP). Specialist in Nutrição em Saúde Pública, Insegurança Alimentar."
     },
     "methods": [
@@ -9763,7 +9435,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       1
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 6 (IAG-USP / FSP). Especialista em biometeorologia humana, conforto térmico.",
+      "pt": "Pesquisador Associado do Eixo 6 (IAG-USP / FSP). Especialista em biometeorologia humana, conforto térmico.",
       "en": "Axis 6 Associate Researcher (IAG-USP / FSP). Specialist in Biometeorologia Humana, Conforto Térmico."
     },
     "methods": [
@@ -9794,7 +9466,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Effects of gonadectomy and testosterone replacement on impulsive behavior in male rats using DRL 72 seconds",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "SSRN Working Paper",
         "doi": "https://doi.org/10.2139/ssrn.5862709",
         "coAuthorIds": [],
         "crossAxis": false
@@ -9810,16 +9482,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Review of: \"Analysis of Gender Representations in Recommended Biology Textbooks Used by Senior School Students in Nasarawa State, Nigeria\"",
         "year": 2024,
-        "journal": "Scientific Publication",
+        "journal": "Qeios",
         "doi": "https://doi.org/10.32388/0gatrm",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "CONSTITUIÇÃO E ESPETÁCULO",
-        "year": 2024,
-        "journal": "Revista da Faculdade de Direito",
-        "doi": "https://doi.org/10.22456/0104-6594.124974",
         "coAuthorIds": [],
         "crossAxis": false
       },
@@ -9860,8 +9524,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       2
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 6 (FSP-USP). Especialista em epidemiologia espacial, dengue & arboviroses.",
-      "en": "Axis 6 Associate Researcher (FSP-USP). Specialist in Epidemiologia Espacial, Dengue & Arboviroses."
+      "pt": "Pesquisador Associado do Eixo 6 (FSP-USP). Especialista em epidemiologia espacial, dengue & arboviroses.",
+      "en": "Axis 6 Associate Researcher (FSP-USP). Specialist in Epidemiology Espacial, Dengue & Arboviroses."
     },
     "methods": [
       "Epidemiologia Espacial",
@@ -9884,58 +9548,66 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "A LGPD E O TRATAMENTO DE DADOS: DESAFIOS E APLICAÇÕES NO MINISTÉRIO PÚBLICO",
-        "year": 2025,
-        "journal": "A proteção de dados pessoais sob a ótica do Ministério Público brasileiro",
-        "doi": "https://doi.org/10.69592/979-13-7011-276-9-cap-4",
+        "title": "Spatiotemporal ecological study of COVID-19 mortality in the city of São Paulo, Brazil: Shifting of the high mortality risk from areas with the best to those with the worst socio-economic conditions",
+        "year": 2020,
+        "journal": "Travel Medicine and Infectious Disease",
+        "doi": "https://doi.org/10.1016/j.tmaid.2020.101945",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "A new approach to MacMahon’s Partition Analysis and associated applications",
-        "year": 2025,
-        "journal": "Linear and Multilinear Algebra",
-        "doi": "https://doi.org/10.1080/03081087.2024.2411428",
+        "title": "COVID-19 and dengue fever: A dangerous combination for the health system in Brazil",
+        "year": 2020,
+        "journal": "Travel Medicine and Infectious Disease",
+        "doi": "https://doi.org/10.1016/j.tmaid.2020.101659",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Consolidar la Agenda 2030: incluir a los jóvenes sin dejar a nadie atrás",
-        "year": 2024,
-        "journal": "Plural Episteme: Interdisciplinary Open Access Journal",
-        "doi": "https://doi.org/10.56183/plepist.v2i1.646",
+        "title": "Dengue in Araraquara, state of São Paulo: epidemiology, climate and Aedes aegypti infestation",
+        "year": 2018,
+        "journal": "Revista de Saúde Pública",
+        "doi": "https://doi.org/10.11606/s1518-8787.2018052000414",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "A basis- and integral-free representation of time-dependent perturbation theory via the Omega matrix calculus",
-        "year": 2023,
-        "journal": "Annales de l’Institut Henri Poincaré D, Combinatorics, Physics and their Interactions",
-        "doi": "https://doi.org/10.4171/aihpd/173",
+        "title": "Evidence of natural Zika virus infection in neotropical non-human primates in Brazil",
+        "year": 2018,
+        "journal": "Scientific Reports",
+        "doi": "https://doi.org/10.1038/s41598-018-34423-6",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "A beta regression analysis of COVID-19 mortality in Brazil",
-        "year": 2023,
-        "journal": "Infectious Disease Modelling",
-        "doi": "https://doi.org/10.1016/j.idm.2023.02.005",
+        "title": "Impact of environmental factors on neglected emerging arboviral diseases",
+        "year": 2017,
+        "journal": "PLoS neglected tropical diseases",
+        "doi": "https://doi.org/10.1371/journal.pntd.0005959",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "A new approach to multi-delay matrix valued fractional linear differential equations with constant coefficients",
-        "year": 2023,
-        "journal": "Fractional Calculus and Applied Analysis",
-        "doi": "https://doi.org/10.1007/s13540-023-00183-y",
+        "title": "Áreas de vulnerabilidade para co-infecção HIV-aids/TB em Ribeirão Preto, SP",
+        "year": 2011,
+        "journal": "Revista de Saúde Pública",
+        "doi": "https://doi.org/10.1590/s0034-89102011005000018",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Matrix computations with the Omega calculus",
-        "year": 2022,
-        "journal": "Linear and Multilinear Algebra",
-        "doi": "https://doi.org/10.1080/03081087.2021.1903379",
+        "title": "Spatial correlation of incidence of dengue with socioeconomic, demographic and environmental variables in a Brazilian city",
+        "year": 2008,
+        "journal": "The Science of The Total Environment",
+        "doi": "https://doi.org/10.1016/j.scitotenv.2008.01.010",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Variáveis socioeconômicas e a transmissão de dengue",
+        "year": 2007,
+        "journal": "Revista de Saúde Pública",
+        "doi": "https://doi.org/10.1590/s0034-89102007000600006",
         "coAuthorIds": [],
         "crossAxis": false
       }
@@ -9944,7 +9616,18 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "studiedStates": [
       "SP"
     ],
-    "profileClaimed": false
+    "profileClaimed": false,
+    "openalexId": "A5053358676",
+    "orcid": "0000-0003-2686-8740",
+    "worksCount": 240,
+    "citedByCount": 7755,
+    "empiricalTopics": [
+      "Mosquito-borne diseases and control",
+      "Dengue and Mosquito Control Research",
+      "Research on Leishmaniasis Studies",
+      "Malaria Research and Control",
+      "Climate Change and Health Impacts"
+    ]
   },
   {
     "id": "maria-tereza-pepe-razzolini",
@@ -9958,7 +9641,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 6 (FSP-USP). Especialista em microbiologia ambiental, água & saúde.",
+      "pt": "Pesquisador Associado do Eixo 6 (FSP-USP). Especialista em microbiologia ambiental, água & saúde.",
       "en": "Axis 6 Associate Researcher (FSP-USP). Specialist in Microbiologia Ambiental, Água & Saúde."
     },
     "methods": [
@@ -10014,8 +9697,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 6,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 6 (FSP-USP). Especialista em saúde ambiental, epidemiologia.",
-      "en": "Axis 6 Associate Researcher (FSP-USP). Specialist in Saúde Ambiental, Epidemiologia."
+      "pt": "Pesquisador Associado do Eixo 6 (FSP-USP). Especialista em saúde ambiental, epidemiologia.",
+      "en": "Axis 6 Associate Researcher (FSP-USP). Specialist in Environmental Health, Epidemiology."
     },
     "methods": [
       "Saúde Ambiental",
@@ -10049,7 +9732,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 6,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 6 (FSP-USP). Especialista em cronobiologia, saúde do trabalhador.",
+      "pt": "Pesquisador Associado do Eixo 6 (FSP-USP). Especialista em cronobiologia, saúde do trabalhador.",
       "en": "Axis 6 Associate Researcher (FSP-USP). Specialist in Cronobiologia, Saúde do Trabalhador."
     },
     "methods": [
@@ -10084,7 +9767,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 6,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 6 (FSP-USP). Especialista em saúde coletiva, vigilância.",
+      "pt": "Pesquisador Associado do Eixo 6 (FSP-USP). Especialista em saúde coletiva, vigilância.",
       "en": "Axis 6 Associate Researcher (FSP-USP). Specialist in Saúde Coletiva, Vigilância."
     },
     "methods": [
@@ -10157,7 +9840,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 6,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 6 (FSP-USP). Especialista em saúde pública, clima & saúde.",
+      "pt": "Pesquisador Associado do Eixo 6 (FSP-USP). Especialista em saúde pública, clima & saúde.",
       "en": "Axis 6 Associate Researcher (FSP-USP). Specialist in Saúde Pública, Clima & Saúde."
     },
     "methods": [
@@ -10179,7 +9862,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "RESILIÊNCIA SOCIAL EM CONTEXTOS DE MUDANÇAS CLIMÁTICAS: UM PANORAMA TEÓRICO E CONCEITUAL",
         "year": 2025,
-        "journal": "Gestão de Desastres &amp; Sistemas Complexos no Contexto de Mudanças Climáticas",
+        "journal": "Gestão de Desastres & Sistemas Complexos no Contexto de Mudanças Climáticas",
         "doi": "https://doi.org/10.55333/rima-978-65-83933-22-5_004",
         "coAuthorIds": [
           "abel-lulendo-m-bala",
@@ -10204,8 +9887,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 6,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 6 (FSP-USP). Especialista em epidemiologia, saúde pública.",
-      "en": "Axis 6 Associate Researcher (FSP-USP). Specialist in Epidemiologia, Saúde Pública."
+      "pt": "Pesquisador Associado do Eixo 6 (FSP-USP). Especialista em epidemiologia, saúde pública.",
+      "en": "Axis 6 Associate Researcher (FSP-USP). Specialist in Epidemiology, Saúde Pública."
     },
     "methods": [
       "Epidemiologia",
@@ -10226,20 +9909,12 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "RESILIÊNCIA SOCIAL EM CONTEXTOS DE MUDANÇAS CLIMÁTICAS: UM PANORAMA TEÓRICO E CONCEITUAL",
         "year": 2025,
-        "journal": "Gestão de Desastres &amp; Sistemas Complexos no Contexto de Mudanças Climáticas",
+        "journal": "Gestão de Desastres & Sistemas Complexos no Contexto de Mudanças Climáticas",
         "doi": "https://doi.org/10.55333/rima-978-65-83933-22-5_004",
         "coAuthorIds": [
           "vinicius-bigogno-costa",
           "adelaide-cassia-nardocci"
         ],
-        "crossAxis": false
-      },
-      {
-        "title": "Anthocyanin Profile and Color Diversity in Paeonia: From Phytochemical Analysis to Aesthetic Preferences",
-        "year": 2026,
-        "journal": "Phyton",
-        "doi": "https://doi.org/10.32604/phyton.2026.083046",
-        "coAuthorIds": [],
         "crossAxis": false
       }
     ],
@@ -10259,8 +9934,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 6,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 6 (FSP-USP). Especialista em saúde ambiental, cronobiologia.",
-      "en": "Axis 6 Associate Researcher (FSP-USP). Specialist in Saúde Ambiental, Cronobiologia."
+      "pt": "Pesquisador Associado do Eixo 6 (FSP-USP). Especialista em saúde ambiental, cronobiologia.",
+      "en": "Axis 6 Associate Researcher (FSP-USP). Specialist in Environmental Health, Cronobiologia."
     },
     "methods": [
       "Saúde Ambiental",
@@ -10299,14 +9974,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "year": 2026,
         "journal": "Journal of Modern Italian Studies",
         "doi": "https://doi.org/10.1080/1354571x.2026.2735688",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "O SERVIÇO SOCIAL NA ERA DA LGPD",
-        "year": 2026,
-        "journal": "Missões: Revista de Ciências Humanas e Sociais",
-        "doi": "https://doi.org/10.62236/48x6ph58",
         "coAuthorIds": [],
         "crossAxis": false
       },
@@ -10353,8 +10020,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       11
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 6 (FSP-USP). Especialista em saúde na amazônia, epidemiologia.",
-      "en": "Axis 6 Associate Researcher (FSP-USP). Specialist in Saúde na Amazônia, Epidemiologia."
+      "pt": "Pesquisador Associado do Eixo 6 (FSP-USP). Especialista em saúde na amazônia, epidemiologia.",
+      "en": "Axis 6 Associate Researcher (FSP-USP). Specialist in Saúde na Amazônia, Epidemiology."
     },
     "methods": [
       "Saúde na Amazônia",
@@ -10375,33 +10042,17 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "Cuidados en disputa: ciudadanía condicionada, migración femenina y trabajo reproductivo entre Argentina y Alemania",
-        "year": 2026,
-        "journal": "Cuadernos de antropología social",
-        "doi": "https://doi.org/10.34096/cas.i63.17117",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Entre déclassement et ascension sociale : les paradoxes de la migration des femmes philippines en Allemagne",
-        "year": 2026,
-        "journal": "Migrations Société",
-        "doi": "https://doi.org/10.3917/migra.204.0143",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
         "title": "Co2 Hydrogenation Over Cu.Zno.Al2o3 Catalysts Promoted with Alkaline Earth Oxides: Improved Methanol Selectivity Upon Mgo Promotion",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "SSRN Working Paper",
         "doi": "https://doi.org/10.2139/ssrn.5234764",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Improved methanol selectivity on CO\n                    2\n                    hydrogenation over Cu·ZnO·Al\n                    2\n                    O\n                    3\n                    catalyst promoted with MgO",
+        "title": "Improved methanol selectivity on CO 2 hydrogenation over Cu·ZnO·Al 2 O 3 catalyst promoted with MgO",
         "year": 2025,
-        "journal": "Reaction Chemistry &amp; Engineering",
+        "journal": "Reaction Chemistry & Engineering",
         "doi": "https://doi.org/10.1039/d5re00300h",
         "coAuthorIds": [],
         "crossAxis": false
@@ -10425,7 +10076,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Alkaline-Earth Promotion of Cu.Zno.Al2o3 Catalyst for Co2 Hydrogenation: Effect of Magnesian-Zincian-Malachite Precursor on Methanol Selectivity",
         "year": 2024,
-        "journal": "Scientific Publication",
+        "journal": "SSRN Working Paper",
         "doi": "https://doi.org/10.2139/ssrn.4725493",
         "coAuthorIds": [],
         "crossAxis": false
@@ -10448,8 +10099,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 6,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 6 (FSP-USP). Especialista em saúde pública, epidemiologia.",
-      "en": "Axis 6 Associate Researcher (FSP-USP). Specialist in Saúde Pública, Epidemiologia."
+      "pt": "Pesquisador Associado do Eixo 6 (FSP-USP). Especialista em saúde pública, epidemiologia.",
+      "en": "Axis 6 Associate Researcher (FSP-USP). Specialist in Saúde Pública, Epidemiology."
     },
     "methods": [
       "Saúde Pública",
@@ -10492,30 +10143,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "APRENDIZAGEM BASEADA EM PROJETOS: MAPEAMENTO DE PRODUÇÕES CIENTÍFICAS NA ÁREA DE ENSINO DE CIÊNCIAS E MATEMÁTICA",
-        "year": 2023,
-        "journal": "Revista Brasileira de Ensino de Ciências e Matemática",
-        "doi": "https://doi.org/10.5335/rbecm.v5i2.13056",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Suicídio e seus fatores psicossociais",
-        "year": 2022,
-        "journal": "Bem-estar e qualidade de vida: prevenção, intervenção e inovações",
-        "doi": "https://doi.org/10.47573/aya.5379.2.138.11",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Análise Textual Discursiva em narrativas docentes: uma  abordagem teórico-prática",
-        "year": 2022,
-        "journal": "Revista Insignare Scientia - RIS",
-        "doi": "https://doi.org/10.36661/2595-4520.2022v5n5.13276",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
         "title": "Intervenção Fisioterapêutica em Crianças com Acidente Vascular Cerebral (AVC)",
         "year": 2022,
         "journal": "Revista Conexão Saúde FIB",
@@ -10545,7 +10172,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 7 (NEPAM-UNICAMP). Especialista em qualidade de vida, educação & sustentabilidade.",
+      "pt": "Pesquisador Associado do Eixo 7 (NEPAM-UNICAMP). Especialista em qualidade de vida, educação & sustentabilidade.",
       "en": "Axis 7 Associate Researcher (NEPAM-UNICAMP). Specialist in Qualidade de Vida, Educação & Sustentabilidade."
     },
     "methods": [
@@ -10587,7 +10214,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "ESTRATÉGIAS DE ADAPTAÇÃO EM DEBATE: RESPOSTAS AO   DESLOCAMENTO CLIMÁTICO",
+        "title": "ESTRATÉGIAS DE ADAPTAÇÃO EM DEBATE: RESPOSTAS AO DESLOCAMENTO CLIMÁTICO",
         "year": 2026,
         "journal": "Anais do XII Enanppas 2025",
         "doi": "https://doi.org/10.29327/9786527222279.1208119",
@@ -10595,7 +10222,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "Territorial Normatization , wind Energy and Unequal Spatialization of the Impacts of Wind Energy Around the World:  A Systematic Review",
+        "title": "Territorial Normatization , wind Energy and Unequal Spatialization of the Impacts of Wind Energy Around the World: A Systematic Review",
         "year": 2025,
         "journal": "Proceedings of The World Conference on Climate Change and Global Warming",
         "doi": "https://doi.org/10.33422/ccgconf.v2i1.1012",
@@ -10605,7 +10232,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Forecasting the costs of battery electric buses: A system dynamics model perspective",
         "year": 2024,
-        "journal": "Research in Transportation Business &amp; Management",
+        "journal": "Research in Transportation Business & Management",
         "doi": "https://doi.org/10.1016/j.rtbm.2024.101223",
         "coAuthorIds": [],
         "crossAxis": false
@@ -10645,7 +10272,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 7 (IFCH / NEPAM-UNICAMP). Especialista em sociologia ambiental, difusão.",
+      "pt": "Pesquisador Associado do Eixo 7 (IFCH / NEPAM-UNICAMP). Especialista em sociologia ambiental, difusão.",
       "en": "Axis 7 Associate Researcher (IFCH / NEPAM-UNICAMP). Specialist in Sociologia Ambiental, Difusão."
     },
     "methods": [
@@ -10697,8 +10324,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 7,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 7 (NEPAM-UNICAMP). Especialista em educação ambiental, comunicação.",
-      "en": "Axis 7 Associate Researcher (NEPAM-UNICAMP). Specialist in Educação Ambiental, Comunicação."
+      "pt": "Pesquisador Associado do Eixo 7 (NEPAM-UNICAMP). Especialista em educação ambiental, comunicação.",
+      "en": "Axis 7 Associate Researcher (NEPAM-UNICAMP). Specialist in Environmental Education, Comunicação."
     },
     "methods": [
       "Educação Ambiental",
@@ -10761,7 +10388,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 8 (IEE-USP / IGc-USP). Especialista em mineralogia, reservatórios geológicos.",
+      "pt": "Pesquisador Associado do Eixo 8 (IEE-USP / IGc-USP). Especialista em mineralogia, reservatórios geológicos.",
       "en": "Axis 8 Associate Researcher (IEE-USP / IGc-USP). Specialist in Mineralogia, Reservatórios Geológicos."
     },
     "methods": [
@@ -10812,7 +10439,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 8,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 8 (IGc-USP). Especialista em geologia estrutural, geotectônica.",
+      "pt": "Pesquisador Associado do Eixo 8 (IGc-USP). Especialista em geologia estrutural, geotectônica.",
       "en": "Axis 8 Associate Researcher (IGc-USP). Specialist in Geologia Estrutural, Geotectônica."
     },
     "methods": [
@@ -10849,7 +10476,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 8,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 8 (IGc-USP). Especialista em modelagem geológica 3d, recursos minerais críticos.",
+      "pt": "Pesquisador Associado do Eixo 8 (IGc-USP). Especialista em modelagem geológica 3d, recursos minerais críticos.",
       "en": "Axis 8 Associate Researcher (IGc-USP). Specialist in Modelagem Geológica 3D, Recursos Minerais Críticos."
     },
     "methods": [
@@ -10902,7 +10529,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 8 (DECiv-UFSCar). Especialista em infraestrutura resiliente, materiais de baixo carbono.",
+      "pt": "Pesquisador Associado do Eixo 8 (DECiv-UFSCar). Especialista em infraestrutura resiliente, materiais de baixo carbono.",
       "en": "Axis 8 Associate Researcher (DECiv-UFSCar). Specialist in Infraestrutura Resiliente, Materiais de Baixo Carbono."
     },
     "methods": [
@@ -10968,7 +10595,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       3
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 8 (IEE-USP). Especialista em engenharia de carbono, ccus.",
+      "pt": "Pesquisador Associado do Eixo 8 (IEE-USP). Especialista em engenharia de carbono, ccus.",
       "en": "Axis 8 Associate Researcher (IEE-USP). Specialist in Engenharia de Carbono, CCUS."
     },
     "methods": [
@@ -10997,7 +10624,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "bruno-peregrina-puga",
     "name": "Bruno Peregrina Puga",
     "role": "associate",
-    "institution": "UNICAMP / USP",
+    "institution": "USP",
     "unit": "IE-UNICAMP",
     "city": "Campinas, SP",
     "primaryAxis": 9,
@@ -11006,7 +10633,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       10
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (IE-UNICAMP). Especialista em governança da água, economia institucional.",
+      "pt": "Pesquisador Associado do Eixo 9 (IE-UNICAMP). Especialista em governança da água, economia institucional.",
       "en": "Axis 9 Associate Researcher (IE-UNICAMP). Specialist in Governança da Água, Economia Institucional."
     },
     "methods": [
@@ -11054,7 +10681,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Fragmentation or Integration? Rethinking the Governance of Nature-Based Solutions: Evidence from Brazilian Cities",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "SSRN Working Paper",
         "doi": "https://doi.org/10.2139/ssrn.6182518",
         "coAuthorIds": [],
         "crossAxis": false
@@ -11070,7 +10697,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "How injustice is produced in nature-based solutions: Institutional pathways across three Brazilian cities",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "SSRN Working Paper",
         "doi": "https://doi.org/10.2139/ssrn.6428328",
         "coAuthorIds": [],
         "crossAxis": false
@@ -11098,15 +10725,15 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "flavia-mendes-de-almeida-collaco",
     "name": "Flávia Mendes de Almeida Collaço",
     "role": "associate",
-    "institution": "UFCE / USP",
-    "unit": "IEE-USP",
+    "institution": "USP",
+    "unit": "UFCE • IEE-USP",
     "city": "São Paulo, SP",
     "primaryAxis": 9,
     "secondaryAxes": [
       3
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (IEE-USP). Especialista em planejamento energético urbano, leap.",
+      "pt": "Pesquisador Associado do Eixo 9 (IEE-USP). Especialista em planejamento energético urbano, leap.",
       "en": "Axis 9 Associate Researcher (IEE-USP). Specialist in Planejamento Energético Urbano, LEAP."
     },
     "methods": [
@@ -11151,7 +10778,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Caminhos para a transição energética justa no Brasil",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "Portal de Livros Abertos da USP",
         "doi": "https://doi.org/10.11606/9786588109755",
         "coAuthorIds": [],
         "crossAxis": false
@@ -11167,7 +10794,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Justice or just plans? Reviewing the energy transition strategy of Brazil's Ceará state",
         "year": 2025,
-        "journal": "Energy Research &amp; Social Science",
+        "journal": "Energy Research & Social Science",
         "doi": "https://doi.org/10.1016/j.erss.2024.103865",
         "coAuthorIds": [],
         "crossAxis": false
@@ -11210,7 +10837,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       8
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (IEE-USP). Especialista em resíduos sólidos, saneamento.",
+      "pt": "Pesquisador Associado do Eixo 9 (IEE-USP). Especialista em resíduos sólidos, saneamento.",
       "en": "Axis 9 Associate Researcher (IEE-USP). Specialist in Resíduos Sólidos, Saneamento."
     },
     "methods": [
@@ -11235,7 +10862,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Compostagem e sustentabilidade urbana",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "Portal de Livros Abertos da USP",
         "doi": "https://doi.org/10.11606/9786588109779",
         "coAuthorIds": [],
         "crossAxis": false
@@ -11283,7 +10910,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Política Nacional de Resíduos Sólidos do Brasil: perspectivas das redes de cooperativas de catadores",
         "year": 2022,
-        "journal": "Ambiente &amp; Sociedade",
+        "journal": "Ambiente & Sociedade",
         "doi": "https://doi.org/10.1590/1809-4422asoc20210151r1td",
         "coAuthorIds": [],
         "crossAxis": false
@@ -11309,7 +10936,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (IAU-USP). Especialista em urbanismo climático, planejamento regional.",
+      "pt": "Pesquisador Associado do Eixo 9 (IAU-USP). Especialista em urbanismo climático, planejamento regional.",
       "en": "Axis 9 Associate Researcher (IAU-USP). Specialist in Urbanismo Climático, Planejamento Regional."
     },
     "methods": [
@@ -11407,7 +11034,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (CDSA-UFCG). Especialista em direito das águas, governança no semiárido.",
+      "pt": "Pesquisador Associado do Eixo 9 (CDSA-UFCG). Especialista em direito das águas, governança no semiárido.",
       "en": "Axis 9 Associate Researcher (CDSA-UFCG). Specialist in Direito das Águas, Governança no Semiárido."
     },
     "methods": [
@@ -11457,7 +11084,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       2
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (IMar-UNIFESP). Especialista em governança costeira e marinha, planejamento espacial.",
+      "pt": "Pesquisador Associado do Eixo 9 (IMar-UNIFESP). Especialista em governança costeira e marinha, planejamento espacial.",
       "en": "Axis 9 Associate Researcher (IMar-UNIFESP). Specialist in Governança Costeira e Marinha, Planejamento Espacial."
     },
     "methods": [
@@ -11498,7 +11125,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       11
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (FSP-USP). Especialista em nexo água-energia-alimento, saúde planetária.",
+      "pt": "Pesquisador Associado do Eixo 9 (FSP-USP). Especialista em nexo água-energia-alimento, saúde planetária.",
       "en": "Axis 9 Associate Researcher (FSP-USP). Specialist in Nexo Água-Energia-Alimento, Saúde Planetária."
     },
     "methods": [
@@ -11521,27 +11148,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "Resiliência urbana em uma perspectiva sistêmica",
-        "year": 2021,
-        "journal": "arq.urb",
-        "doi": "https://doi.org/10.37916/arq.urb.vi32.547",
-        "coAuthorIds": [
-          "pedro-jacobi",
-          "leila-maria-vendrametto"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Climate Justice in Latin America",
-        "year": 2023,
-        "journal": "Climate Justice in the Majority World",
-        "doi": "https://doi.org/10.4324/9781003214021-7",
-        "coAuthorIds": [
-          "zenaida-luisa-lauda-rodriguez"
-        ],
-        "crossAxis": false
-      },
-      {
         "title": "SAÚDE E RESILIÊNCIA DE MIGRANTES VENEZUELANOS EM SÃO PAULO",
         "year": 2026,
         "journal": "Anais do XII Enanppas 2025",
@@ -11552,7 +11158,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Efetividade da aplicação dos royalties do petróleo e da gestão pública no Litoral Norte Paulista",
         "year": 2026,
-        "journal": "Ciência &amp; Trópico",
+        "journal": "Ciência & Trópico",
         "doi": "https://doi.org/10.33148/ctrpico.v50i1.2733",
         "coAuthorIds": [],
         "crossAxis": false
@@ -11560,7 +11166,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Raízes e ventos: mulheres produtoras de mandioca e a energia eólica no semiárido brasileiro",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "Portal de Livros Abertos da USP",
         "doi": "https://doi.org/10.11606/9786588109700",
         "coAuthorIds": [],
         "crossAxis": false
@@ -11579,6 +11185,27 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "journal": "Regional Environmental Change",
         "doi": "https://doi.org/10.1007/s10113-025-02486-7",
         "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Climate Justice in Latin America",
+        "year": 2023,
+        "journal": "Climate Justice in the Majority World",
+        "doi": "https://doi.org/10.4324/9781003214021-7",
+        "coAuthorIds": [
+          "zenaida-luisa-lauda-rodriguez"
+        ],
+        "crossAxis": false
+      },
+      {
+        "title": "Resiliência urbana em uma perspectiva sistêmica",
+        "year": 2021,
+        "journal": "arq.urb",
+        "doi": "https://doi.org/10.37916/arq.urb.vi32.547",
+        "coAuthorIds": [
+          "pedro-jacobi",
+          "leila-maria-vendrametto"
+        ],
         "crossAxis": false
       }
     ],
@@ -11605,8 +11232,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (CECS-UFABC). Especialista em justiça climática urbana, rios urbanos.",
-      "en": "Axis 9 Associate Researcher (CECS-UFABC). Specialist in Justiça Climática Urbana, Rios Urbanos."
+      "pt": "Pesquisador Associado do Eixo 9 (CECS-UFABC). Especialista em justiça climática urbana, rios urbanos.",
+      "en": "Axis 9 Associate Researcher (CECS-UFABC). Specialist in Climate Justice Urbana, Rios Urbanos."
     },
     "methods": [
       "Justiça Climática Urbana",
@@ -11695,15 +11322,15 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "marcelo-aversa",
     "name": "Marcelo Aversa",
     "role": "associate",
-    "institution": "UFABC / IEE",
-    "unit": "Planejamento Territorial",
+    "institution": "USP",
+    "unit": "UFABC • Planejamento Territorial",
     "city": "São Paulo, SP",
     "primaryAxis": 9,
     "secondaryAxes": [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (Planejamento Territorial). Especialista em governança metropolitana, bacias.",
+      "pt": "Pesquisador Associado do Eixo 9 (Planejamento Territorial). Especialista em governança metropolitana, bacias.",
       "en": "Axis 9 Associate Researcher (Planejamento Territorial). Specialist in Governança Metropolitana, Bacias."
     },
     "methods": [
@@ -11724,26 +11351,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "Interdisciplinaridade: Novos Desafios em Tempos Complexos",
-        "year": 2024,
-        "journal": "Ambiente &amp; Sociedade",
-        "doi": "https://doi.org/10.1590/1809-4422asoceditorialpt2024l1ed",
-        "coAuthorIds": [
-          "pedro-jacobi"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Interdisciplinaridad: Nuevos Desafíos en Tiempos Complejos",
-        "year": 2024,
-        "journal": "Ambiente &amp; Sociedade",
-        "doi": "https://doi.org/10.1590/1809-4422asoceditorialesp2024l1ed",
-        "coAuthorIds": [
-          "pedro-jacobi"
-        ],
-        "crossAxis": false
-      },
-      {
         "title": "Análise comparativa da capacidade político-interacional dos entes regulatórios de saneamento básico na Bacia Hidrográfica dos Rios Piracicaba, Capivari e Jundiaí",
         "year": 2026,
         "journal": "Anais do Encontro Nacional de Ensino e Pesquisa do Campo de Públicas",
@@ -11757,6 +11364,26 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "journal": "Anais do XII Enanppas 2025",
         "doi": "https://doi.org/10.29327/9786527222279.1217363",
         "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Interdisciplinaridade: Novos Desafios em Tempos Complexos",
+        "year": 2024,
+        "journal": "Ambiente & Sociedade",
+        "doi": "https://doi.org/10.1590/1809-4422asoceditorialpt2024l1ed",
+        "coAuthorIds": [
+          "pedro-jacobi"
+        ],
+        "crossAxis": false
+      },
+      {
+        "title": "Interdisciplinaridad: Nuevos Desafíos en Tiempos Complejos",
+        "year": 2024,
+        "journal": "Ambiente & Sociedade",
+        "doi": "https://doi.org/10.1590/1809-4422asoceditorialesp2024l1ed",
+        "coAuthorIds": [
+          "pedro-jacobi"
+        ],
         "crossAxis": false
       },
       {
@@ -11803,7 +11430,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       7
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (IEE-USP). Especialista em governança climática, participação social.",
+      "pt": "Pesquisador Associado do Eixo 9 (IEE-USP). Especialista em governança climática, participação social.",
       "en": "Axis 9 Associate Researcher (IEE-USP). Specialist in Governança Climática, Participação Social."
     },
     "methods": [
@@ -11833,50 +11460,10 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "Fathers Not Wanted? Why (Increasingly) Fewer Fathers than Mothers Claim Childcare Benefit",
-        "year": 2025,
-        "journal": "Equality in progress",
-        "doi": "https://doi.org/10.1007/978-3-658-49266-3_8",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Unsicherheitsprobleme und ihre Lösungen auf Märkten",
-        "year": 2025,
-        "journal": "Die richtige Wahl",
-        "doi": "https://doi.org/10.1007/978-3-658-49037-9_3",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Erste Orientierung",
-        "year": 2025,
-        "journal": "Die richtige Wahl",
-        "doi": "https://doi.org/10.1007/978-3-658-49037-9_1",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "ÚTEROS ARTIFICIAIS E OBSOLESCÊNCIA PROGRAMADA: O QUE A BIOÉTICA E O FEMINISMO TEM A VER COM A CORRIDA TRANSUMANISTA DE REPRODUÇÃO SINTÉTICA DE BEBÊS",
-        "year": 2025,
-        "journal": "Revista ft",
-        "doi": "https://doi.org/10.69849/revistaft/dt10202502230001",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
         "title": "Digital technologies in children’s everyday lives and in ‘doing family’",
         "year": 2024,
         "journal": "Families, Relationships and Societies",
         "doi": "https://doi.org/10.1332/20467435y2024d000000019",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "História e didática: diálogos eletivos a partir do Brasil",
-        "year": 2024,
-        "journal": "Revista de Historia (Concepción)",
-        "doi": "https://doi.org/10.29393/rh31-5hdms10005",
         "coAuthorIds": [],
         "crossAxis": false
       }
@@ -11891,8 +11478,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "maria-mancilla-garcia",
     "name": "Maria Mancilla Garcia",
     "role": "associate",
-    "institution": "ULB / Colab.",
-    "unit": "Socioecologia",
+    "institution": "Rede Internacional",
+    "unit": "ULB • Socioecologia",
     "city": "Bruxelas / SP",
     "primaryAxis": 9,
     "secondaryAxes": [
@@ -11900,7 +11487,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       11
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (Socioecologia). Especialista em sistemas socioecológicos, governança adaptativa.",
+      "pt": "Pesquisador Associado do Eixo 9 (Socioecologia). Especialista em sistemas socioecológicos, governança adaptativa.",
       "en": "Axis 9 Associate Researcher (Socioecologia). Specialist in Sistemas Socioecológicos, Governança Adaptativa."
     },
     "methods": [
@@ -11921,14 +11508,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "Transcending Geography: The United Kingdom’s Accession to the Comprehensive and Progressive Trans-Pacific Partnership",
-        "year": 2026,
-        "journal": "Geopolitics",
-        "doi": "https://doi.org/10.1080/14650045.2024.2411339",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
         "title": "Codifying Deliberative Democracy within the EU in the Digital Era",
         "year": 2025,
         "journal": "Bulgarian Journal of International Economics and Politics",
@@ -11937,17 +11516,9 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "Deliberative democracy and law-making in the digital era",
-        "year": 2025,
-        "journal": "EURINT",
-        "doi": "https://doi.org/10.47743/eurint-2025-gar",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
         "title": "Implementation of trade and sustainable development chapters in EU free trade agreements: promoting environmental reforms?",
         "year": 2025,
-        "journal": "Journal of Environmental Policy &amp; Planning",
+        "journal": "Journal of Environmental Policy & Planning",
         "doi": "https://doi.org/10.1080/1523908x.2025.2489534",
         "coAuthorIds": [],
         "crossAxis": false
@@ -11967,14 +11538,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "doi": "https://doi.org/10.14201/shhc2023413956",
         "coAuthorIds": [],
         "crossAxis": false
-      },
-      {
-        "title": "Imposto sobre grandes fortunas (CF, Art. 153, VII), o princípio da igualdade e a efetividade da Constituição",
-        "year": 2023,
-        "journal": "Direitos Democráticos &amp; Estado Moderno",
-        "doi": "https://doi.org/10.23925/ddem.v.2.n.8.63047",
-        "coAuthorIds": [],
-        "crossAxis": false
       }
     ],
     "homeState": "SP",
@@ -11987,7 +11550,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "mark-pelling",
     "name": "Mark Pelling",
     "role": "associate",
-    "institution": "UCL / Colaborador",
+    "institution": "Rede Internacional",
     "unit": "UCL Institute for Risk & Disaster Reduction",
     "city": "Londres / SP",
     "primaryAxis": 9,
@@ -11995,7 +11558,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       2
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (UCL Institute for Risk & Disaster Reduction). Especialista em adaptação transformadora, risco urbano.",
+      "pt": "Pesquisador Associado do Eixo 9 (UCL Institute for Risk & Disaster Reduction). Especialista em adaptação transformadora, risco urbano.",
       "en": "Axis 9 Associate Researcher (UCL Institute for Risk & Disaster Reduction). Specialist in Adaptação Transformadora, Risco Urbano."
     },
     "methods": [
@@ -12035,8 +11598,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       7
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (IEE-USP). Especialista em justiça climática, planejamento urbano.",
-      "en": "Axis 9 Associate Researcher (IEE-USP). Specialist in Justiça Climática, Planejamento Urbano."
+      "pt": "Pesquisador Associado do Eixo 9 (IEE-USP). Especialista em justiça climática, planejamento urbano.",
+      "en": "Axis 9 Associate Researcher (IEE-USP). Specialist in Climate Justice, Planejamento Urbano."
     },
     "methods": [
       "Justiça Climática",
@@ -12059,6 +11622,16 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
+        "title": "Low Voltage Non-Isolated Microgrid Integration for Increased Reliability in Brazil: an Economic Perspective for Utilities",
+        "year": 2026,
+        "journal": "Proceedings of SWC2025 - ISES Solar World Congress 2025",
+        "doi": "https://doi.org/10.18086/swc.2025.07.07",
+        "coAuthorIds": [
+          "roberto-zilles"
+        ],
+        "crossAxis": true
+      },
+      {
         "title": "Abrigos climáticos para o Brasil: construindo visões e imaginários a partir do planejamento colaborativo",
         "year": 2025,
         "journal": "Revista Tecnologia e Sociedade",
@@ -12067,16 +11640,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
           "leonardo-callori-kefalas",
           "giovanna-pereira-rosseto",
           "pedro-jacobi"
-        ],
-        "crossAxis": true
-      },
-      {
-        "title": "Low Voltage Non-Isolated Microgrid Integration for Increased Reliability in Brazil: an Economic Perspective for Utilities",
-        "year": 2026,
-        "journal": "Proceedings of SWC2025 - ISES Solar World Congress 2025",
-        "doi": "https://doi.org/10.18086/swc.2025.07.07",
-        "coAuthorIds": [
-          "roberto-zilles"
         ],
         "crossAxis": true
       },
@@ -12093,23 +11656,12 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Allocation of Microgrid-Forming resources for distribution systems reliability improvement",
         "year": 2024,
-        "journal": "International Journal of Electrical Power &amp; Energy Systems",
+        "journal": "International Journal of Electrical Power & Energy Systems",
         "doi": "https://doi.org/10.1016/j.ijepes.2024.110285",
         "coAuthorIds": [
           "roberto-zilles"
         ],
         "crossAxis": true
-      },
-      {
-        "title": "Editorial N° 03/2020 The COVID-19 epoch: Interdisciplinary research towards a new just and sustainable ethic",
-        "year": 2020,
-        "journal": "Ambiente &amp; Sociedade",
-        "doi": "https://doi.org/10.1590/1809-4422asoceditorialvu2020l3ed",
-        "coAuthorIds": [
-          "zenaida-luisa-lauda-rodriguez",
-          "pedro-jacobi"
-        ],
-        "crossAxis": false
       },
       {
         "title": "A MACROMETRÓPOLE PAULISTA EM TRÊS TEMPOS: FÁBULA, PERVERSIDADE E POSSIBILIDADE",
@@ -12130,6 +11682,17 @@ export const SEED_RESEARCHERS: Researcher[] = [
           "pedro-jacobi"
         ],
         "crossAxis": false
+      },
+      {
+        "title": "Editorial N° 03/2020 The COVID-19 epoch: Interdisciplinary research towards a new just and sustainable ethic",
+        "year": 2020,
+        "journal": "Ambiente & Sociedade",
+        "doi": "https://doi.org/10.1590/1809-4422asoceditorialvu2020l3ed",
+        "coAuthorIds": [
+          "zenaida-luisa-lauda-rodriguez",
+          "pedro-jacobi"
+        ],
+        "crossAxis": false
       }
     ],
     "homeState": "SP",
@@ -12142,15 +11705,15 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "rafael-calderon-contreras",
     "name": "Rafael Calderón Contreras",
     "role": "associate",
-    "institution": "UAM / Colab.",
-    "unit": "Sustentabilidade Urbana",
+    "institution": "Rede Internacional",
+    "unit": "UAM • Sustentabilidade Urbana",
     "city": "Cidade do México / SP",
     "primaryAxis": 9,
     "secondaryAxes": [
       4
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (Sustentabilidade Urbana). Especialista em resiliência urbana, sistemas alimentares.",
+      "pt": "Pesquisador Associado do Eixo 9 (Sustentabilidade Urbana). Especialista em resiliência urbana, sistemas alimentares.",
       "en": "Axis 9 Associate Researcher (Sustentabilidade Urbana). Specialist in Resiliência Urbana, Sistemas Alimentares."
     },
     "methods": [
@@ -12173,7 +11736,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Hope as an Enabling Force of Transformative Change",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "World Biodiversity Forum",
         "doi": "https://doi.org/10.5194/wbf2026-749",
         "coAuthorIds": [],
         "crossAxis": false
@@ -12187,42 +11750,10 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "irrupción ficcionada en novelas sociales de la naciente clase media en Colombia",
-        "year": 2024,
-        "journal": "Entramado",
-        "doi": "https://doi.org/10.18041/1900-3803/entramado.2.10717",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
         "title": "Siete Desafíos de la Docencia en el Área Contable: Una Perspectiva desde la Experiencia",
         "year": 2024,
         "journal": "Realidades Educativas Entrelazadas",
         "doi": "https://doi.org/10.58400/ree.v1i3.22",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Reseña del libro: “Clases medias en América Latina: subjetividades, prácticas y genealogías”",
-        "year": 2024,
-        "journal": "Theorein. Revista de Ciencias Sociales.",
-        "doi": "https://doi.org/10.26807/theorein.v7i1.95",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Recalibrating Moscow’s Strategies in Asia Russia and Southeast Asia in a Multipolar World",
-        "year": 2024,
-        "journal": "Estudos Internacionais:  revista de relações internacionais da PUC Minas",
-        "doi": "https://doi.org/10.5752/p.2317-773x.2023v11n3p11-28",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "origen de la leyenda sobre un pacto con el diablo en Alto Lucero, Veracruz",
-        "year": 2023,
-        "journal": "Revista de El Colegio de San Luis",
-        "doi": "https://doi.org/10.21696/rcsl132420231475",
         "coAuthorIds": [],
         "crossAxis": false
       }
@@ -12247,7 +11778,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       7
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (IMar-UNIFESP). Especialista em cultura oceânica, biodiversidade costeira.",
+      "pt": "Pesquisador Associado do Eixo 9 (IMar-UNIFESP). Especialista em cultura oceânica, biodiversidade costeira.",
       "en": "Axis 9 Associate Researcher (IMar-UNIFESP). Specialist in Cultura Oceânica, Biodiversidade Costeira."
     },
     "methods": [
@@ -12281,7 +11812,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "O degelo recorde revela um planeta em transformação, e o Brasil já está vivendo esse futuro",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "The Conversation Brasil",
         "doi": "https://doi.org/10.64628/ade.qanypgmqu",
         "coAuthorIds": [],
         "crossAxis": false
@@ -12313,7 +11844,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Co-Designing Transdisciplinary Approaches for Ocean Sustainability: Insights from the OCEANS PACT Project in Brazil",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "One Ocean Science Congress",
         "doi": "https://doi.org/10.5194/oos2025-739",
         "coAuthorIds": [],
         "crossAxis": false
@@ -12321,7 +11852,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Bridging science and policy through data synthesis: Guiding environmental impact research and coastal management in Brazil",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "One Ocean Science Congress",
         "doi": "https://doi.org/10.5194/oos2025-1386",
         "coAuthorIds": [],
         "crossAxis": false
@@ -12338,8 +11869,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "samia-nascimento-sulaiman",
     "name": "Samia Nascimento Sulaiman",
     "role": "associate",
-    "institution": "UNIFESP / IEE",
-    "unit": "Gestão de Riscos",
+    "institution": "USP",
+    "unit": "UNIFESP • Gestão de Riscos",
     "city": "São Paulo, SP",
     "primaryAxis": 9,
     "secondaryAxes": [
@@ -12347,7 +11878,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       7
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (Gestão de Riscos). Especialista em prevenção de desastres, educação comunitária.",
+      "pt": "Pesquisador Associado do Eixo 9 (Gestão de Riscos). Especialista em prevenção de desastres, educação comunitária.",
       "en": "Axis 9 Associate Researcher (Gestão de Riscos). Specialist in Prevenção de Desastres, Educação Comunitária."
     },
     "methods": [
@@ -12379,42 +11910,66 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "Concepções pedagógicas sobre Educação Ambiental: estudo do Parque Municipal da cidade Dom Nivaldo Monte, Natal (RN)",
-        "year": 2026,
-        "journal": "Revista Brasileira de Educação Ambiental (RevBEA)",
-        "doi": "https://doi.org/10.34024/revbea.2026.v21.20601",
+        "title": "Advancing urban water security: The urbanization of water–society relations and entry–points for political engagement",
+        "year": 2021,
+        "journal": "Water International",
+        "doi": "https://doi.org/10.1080/02508060.2021.1937901",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Glycogen storage disease type XIV in the Middle East and North Africa region: A case report",
-        "year": 2026,
-        "journal": "World Journal of Clinical Pediatrics",
-        "doi": "https://doi.org/10.5409/wjcp.v15.i3.117375",
+        "title": "VULNERABILIDADES, RISCOS E JUSTIÇA AMBIENTAL EM ESCALA MACRO METROPOLITANA",
+        "year": 2020,
+        "journal": "Mercator",
+        "doi": "https://doi.org/10.36517/rm2021.e20003",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Exploring Roberts syndrome, unique manifestations in a four-month-old infant and genetic findings: A case report",
-        "year": 2025,
-        "journal": "World Journal of Clinical Pediatrics",
-        "doi": "https://doi.org/10.5409/wjcp.v14.i4.110750",
+        "title": "Governança ambiental urbana em face das mudanças climáticas",
+        "year": 2016,
+        "journal": "Revista USP",
+        "doi": "https://doi.org/10.11606/issn.2316-9036.v0i109p133-142",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "The unsettling reality of violence against healthcare workers: Past, present and future",
-        "year": 2024,
-        "journal": "Tropical Doctor",
-        "doi": "https://doi.org/10.1177/00494755241232175",
+        "title": "Desastres naturais: convivência com o risco",
+        "year": 2016,
+        "journal": "Estudos Avançados",
+        "doi": "https://doi.org/10.1590/s0103-40142016.30880003",
         "coAuthorIds": [],
         "crossAxis": false
       },
       {
-        "title": "Editorial: Transições - cenários e perspectivas",
-        "year": 2023,
-        "journal": "Cadernos de Estágio",
-        "doi": "https://doi.org/10.21680/2763-6488.2022v4n2id32159",
+        "title": "De que adianta? O papel da educação para a prevenção de desastres naturais",
+        "year": 2014,
+        "journal": "Digital Library of Theses and Dissertations (Universidade de São Paulo)",
+        "doi": "https://doi.org/10.11606/t.48.2014.tde-05022015-105746",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "La incuestionabilidad del riesgo",
+        "year": 2014,
+        "journal": "Ambiente & sociedade",
+        "doi": "https://doi.org/10.1590/1809-4422asocex01v1742014",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Mudanças climáticas globais: a resposta da educação",
+        "year": 2011,
+        "journal": "Revista Brasileira de Educação",
+        "doi": "https://doi.org/10.1590/s1413-24782011000100008",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Educação ambiental, sustentabilidade e ciência: o papel da mídia na difusão de conhecimentos científicos",
+        "year": 2011,
+        "journal": "Ciência & Educação (Bauru)",
+        "doi": "https://doi.org/10.1590/s1516-73132011000300008",
         "coAuthorIds": [],
         "crossAxis": false
       }
@@ -12426,7 +11981,17 @@ export const SEED_RESEARCHERS: Researcher[] = [
       "RN",
       "BA"
     ],
-    "profileClaimed": false
+    "profileClaimed": false,
+    "openalexId": "A5039531990",
+    "worksCount": 49,
+    "citedByCount": 733,
+    "empiricalTopics": [
+      "Disaster Management and Resilience",
+      "Environmental Education in Latin America",
+      "Environmental and sustainability education",
+      "Flood Risk Assessment and Management",
+      "Risk Perception and Management"
+    ]
   },
   {
     "id": "sueli-angelo-furlan",
@@ -12441,7 +12006,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       11
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (FFLCH-USP). Especialista em biogeografia, unidades de conservação.",
+      "pt": "Pesquisador Associado do Eixo 9 (FFLCH-USP). Especialista em biogeografia, unidades de conservação.",
       "en": "Axis 9 Associate Researcher (FFLCH-USP). Specialist in Biogeografia, Unidades de Conservação."
     },
     "methods": [
@@ -12467,7 +12032,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Ciências ambientais: temas atuais",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "Editora Blucher",
         "doi": "https://doi.org/10.5151/9786555502794",
         "coAuthorIds": [
           "pedro-jacobi",
@@ -12483,16 +12048,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "coAuthorIds": [
           "pedro-jacobi",
           "paulo-antonio-de-almeida-sinisgalli"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Geografia da conservação: abordagens, limites e potencialidades",
-        "year": 2023,
-        "journal": "Geography Department University of Sao Paulo",
-        "doi": "https://doi.org/10.11606/eissn.2236-2878.rdg.2023.209375",
-        "coAuthorIds": [
-          "ricardo-sartorello"
         ],
         "crossAxis": false
       },
@@ -12523,9 +12078,19 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Biogeografia Iberoamericana: Pesquisas em destaque no III CIB/I CBB/III CEB",
         "year": 2025,
-        "journal": "RC",
+        "journal": "Revista Científica de Biogeografia",
         "doi": "https://doi.org/10.51308/continentes.v1i27.685",
         "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Geografia da conservação: abordagens, limites e potencialidades",
+        "year": 2023,
+        "journal": "Geography Department University of Sao Paulo",
+        "doi": "https://doi.org/10.11606/eissn.2236-2878.rdg.2023.209375",
+        "coAuthorIds": [
+          "ricardo-sartorello"
+        ],
         "crossAxis": false
       }
     ],
@@ -12546,8 +12111,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "primaryAxis": 9,
     "secondaryAxes": [],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (IEE-USP). Especialista em governança ambiental, sustentabilidade.",
-      "en": "Axis 9 Associate Researcher (IEE-USP). Specialist in Governança Ambiental, Sustentabilidade."
+      "pt": "Pesquisador Associado do Eixo 9 (IEE-USP). Especialista em governança ambiental, sustentabilidade.",
+      "en": "Axis 9 Associate Researcher (IEE-USP). Specialist in Environmental Governance, Sustentabilidade."
     },
     "methods": [
       "Governança Ambiental",
@@ -12566,6 +12131,14 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
+        "title": "Desastres não são naturais e por que ainda falhamos na sua prevenção",
+        "year": 2026,
+        "journal": "Portal de Livros Abertos da USP",
+        "doi": "https://doi.org/10.11606/9786588109793",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
         "title": "Rumo à COP30: a urgência de aterrissar e territorializar as negociações climáticas em Belém",
         "year": 2025,
         "journal": "Revista USP",
@@ -12573,14 +12146,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "coAuthorIds": [
           "pedro-jacobi"
         ],
-        "crossAxis": false
-      },
-      {
-        "title": "Desastres não são naturais e por que ainda falhamos na sua prevenção",
-        "year": 2026,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.11606/9786588109793",
-        "coAuthorIds": [],
         "crossAxis": false
       },
       {
@@ -12612,8 +12177,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       7
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (IEE-USP). Especialista em educação ambiental, governança hídrica.",
-      "en": "Axis 9 Associate Researcher (IEE-USP). Specialist in Educação Ambiental, Governança Hídrica."
+      "pt": "Pesquisador Associado do Eixo 9 (IEE-USP). Especialista em educação ambiental, governança hídrica.",
+      "en": "Axis 9 Associate Researcher (IEE-USP). Specialist in Environmental Education, Governança Hídrica."
     },
     "methods": [
       "Educação Ambiental",
@@ -12651,7 +12216,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       2
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (IEE-USP / RESAMA). Especialista em migrações climáticas, direitos humanos.",
+      "pt": "Pesquisador Associado do Eixo 9 (IEE-USP / RESAMA). Especialista em migrações climáticas, direitos humanos.",
       "en": "Axis 9 Associate Researcher (IEE-USP / RESAMA). Specialist in Migrações Climáticas, Direitos Humanos."
     },
     "methods": [
@@ -12675,28 +12240,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "Editorial N° 03/2020 The COVID-19 epoch: Interdisciplinary research towards a new just and sustainable ethic",
-        "year": 2020,
-        "journal": "Ambiente &amp; Sociedade",
-        "doi": "https://doi.org/10.1590/1809-4422asoceditorialvu2020l3ed",
-        "coAuthorIds": [
-          "pedro-henrique-campello-torres",
-          "pedro-jacobi"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "The interactions among science, politics and communication in a context of crisis",
-        "year": 2020,
-        "journal": "Ambiente &amp; Sociedade",
-        "doi": "https://doi.org/10.1590/1809-4422asoceditorialvu2020l5ed",
-        "coAuthorIds": [
-          "gabriela-marques-di-giulio",
-          "pedro-jacobi"
-        ],
-        "crossAxis": false
-      },
-      {
         "title": "4.2 Água e Desastres",
         "year": 2025,
         "journal": "Guia Encontro das Águas: Navegando pelo Médio Paraíba (PB) e Alto Tietê (SP)",
@@ -12719,7 +12262,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Nuevos Tiempos, Nuevas Agendas para la Ciudadanía Ambiental",
         "year": 2023,
-        "journal": "Ambiente &amp; Sociedade",
+        "journal": "Ambiente & Sociedade",
         "doi": "https://doi.org/10.1590/1809-4422asoceditorialesp2023l1ed",
         "coAuthorIds": [
           "pedro-jacobi"
@@ -12729,7 +12272,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "New Times, New Agendas for Environmental Citizenship",
         "year": 2023,
-        "journal": "Ambiente &amp; Sociedade",
+        "journal": "Ambiente & Sociedade",
         "doi": "https://doi.org/10.1590/1809-4422asoceditorialing2023l1ed",
         "coAuthorIds": [
           "pedro-jacobi"
@@ -12739,9 +12282,31 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Novos Tempos, Novas Agendas pela Cidadania Ambiental",
         "year": 2023,
-        "journal": "Ambiente &amp; Sociedade",
+        "journal": "Ambiente & Sociedade",
         "doi": "https://doi.org/10.1590/1809-4422asoceditorialpt2023l1ed",
         "coAuthorIds": [
+          "pedro-jacobi"
+        ],
+        "crossAxis": false
+      },
+      {
+        "title": "Editorial N° 03/2020 The COVID-19 epoch: Interdisciplinary research towards a new just and sustainable ethic",
+        "year": 2020,
+        "journal": "Ambiente & Sociedade",
+        "doi": "https://doi.org/10.1590/1809-4422asoceditorialvu2020l3ed",
+        "coAuthorIds": [
+          "pedro-henrique-campello-torres",
+          "pedro-jacobi"
+        ],
+        "crossAxis": false
+      },
+      {
+        "title": "The interactions among science, politics and communication in a context of crisis",
+        "year": 2020,
+        "journal": "Ambiente & Sociedade",
+        "doi": "https://doi.org/10.1590/1809-4422asoceditorialvu2020l5ed",
+        "coAuthorIds": [
+          "gabriela-marques-di-giulio",
           "pedro-jacobi"
         ],
         "crossAxis": false
@@ -12758,16 +12323,16 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "ana-terra-amorim-maia",
     "name": "Ana Terra Amorim-Maia",
     "role": "associate",
-    "institution": "BC3 / Colab. IEE",
-    "unit": "Justiça Climática",
+    "institution": "USP",
+    "unit": "BC3 • Justiça Climática",
     "city": "Bilbao / São Paulo",
     "primaryAxis": 9,
     "secondaryAxes": [
       6
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (Justiça Climática). Especialista em interseccionalidade, refúgios climáticos urbanos.",
-      "en": "Axis 9 Associate Researcher (Justiça Climática). Specialist in Interseccionalidade, Refúgios Climáticos Urbanos."
+      "pt": "Pesquisador Associado do Eixo 9 (Justiça Climática). Especialista em interseccionalidade, refúgios climáticos urbanos.",
+      "en": "Axis 9 Associate Researcher (Climate Justice). Specialist in Interseccionalidade, Refúgios Climáticos Urbanos."
     },
     "methods": [
       "Interseccionalidade",
@@ -12790,7 +12355,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Refúgios climáticos: o que o Brasil pode fazer antes do próximo verão para proteger vidas do calor extremo",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "The Conversation Brasil",
         "doi": "https://doi.org/10.64628/ade.t4vv39srh",
         "coAuthorIds": [],
         "crossAxis": false
@@ -12806,7 +12371,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Calor extremo nas cidades: adaptação, governança e justiça climática",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "Portal de Livros Abertos da USP",
         "doi": "https://doi.org/10.11606/9786588109724",
         "coAuthorIds": [],
         "crossAxis": false
@@ -12865,7 +12430,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       7
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (FSP-USP). Especialista em comunicação de risco, governança climática.",
+      "pt": "Pesquisador Associado do Eixo 9 (FSP-USP). Especialista em comunicação de risco, governança climática.",
       "en": "Axis 9 Associate Researcher (FSP-USP). Specialist in Comunicação de Risco, Governança Climática."
     },
     "methods": [
@@ -12890,17 +12455,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "The interactions among science, politics and communication in a context of crisis",
-        "year": 2020,
-        "journal": "Ambiente &amp; Sociedade",
-        "doi": "https://doi.org/10.1590/1809-4422asoceditorialvu2020l5ed",
-        "coAuthorIds": [
-          "zenaida-luisa-lauda-rodriguez",
-          "pedro-jacobi"
-        ],
-        "crossAxis": false
-      },
-      {
         "title": "CAPACIDADE ADAPTATIVA ÀS MUDANÇAS CLIMÁTICAS EM PEQUENOS MUNICÍPIOS BRASILEIROS: DESAFIOS INSTITUCIONAIS E TERRITORIAIS",
         "year": 2026,
         "journal": "Anais do XII Enanppas 2025",
@@ -12911,7 +12465,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Urban and Peri-Urban Agriculture as a Nature-Based Solution: A Conceptual Framework for the implementation in Latin America and the Caribbean",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu26-615",
         "coAuthorIds": [],
         "crossAxis": false
@@ -12919,7 +12473,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Urban and peri-urban agriculture as a climate-adaptive nature-based solution: A framework for implementation in Latin America and the Caribbean",
         "year": 2026,
-        "journal": "Urban Forestry &amp; Urban Greening",
+        "journal": "Urban Forestry & Urban Greening",
         "doi": "https://doi.org/10.1016/j.ufug.2026.129261",
         "coAuthorIds": [],
         "crossAxis": false
@@ -12947,6 +12501,17 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "doi": "https://doi.org/10.52780/res.v29i2.18926",
         "coAuthorIds": [],
         "crossAxis": false
+      },
+      {
+        "title": "The interactions among science, politics and communication in a context of crisis",
+        "year": 2020,
+        "journal": "Ambiente & Sociedade",
+        "doi": "https://doi.org/10.1590/1809-4422asoceditorialvu2020l5ed",
+        "coAuthorIds": [
+          "zenaida-luisa-lauda-rodriguez",
+          "pedro-jacobi"
+        ],
+        "crossAxis": false
       }
     ],
     "orcid": "0000-0003-1396-9788",
@@ -12969,7 +12534,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (IEE-USP). Especialista em governança da água, aprendizagem social.",
+      "pt": "Pesquisador Associado do Eixo 9 (IEE-USP). Especialista em governança da água, aprendizagem social.",
       "en": "Axis 9 Associate Researcher (IEE-USP). Specialist in Governança da Água, Aprendizagem Social."
     },
     "methods": [
@@ -12990,30 +12555,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "DISFUNÇÕES MOTORAS NO TRANSTORNO DO ESPECTRO AUTISTA E SUAS REPERCUSSÕES NO DESENVOLVIMENTO FUNCIONAL INFANTIL: UMA REVISÃO INTEGRATIVA",
-        "year": 2026,
-        "journal": "Revista Tópicos",
-        "doi": "https://doi.org/10.70773/revistatopicos/792001996",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "ASSOCIAÇÃO ENTRE QUALIDADE DO SONO E FUNCIONALIDADE EM CRIANÇAS COM PARALISIA CEREBRAL: UMA REVISÃO INTEGRATIVA",
-        "year": 2026,
-        "journal": "Revista Tópicos",
-        "doi": "https://doi.org/10.70773/revistatopicos/792125905",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "ATUAÇÃO DA FISIOTERAPIA, PSICOMOTRICIDADE NO TRANSTORNO DO ESPECTRO AUTISTA (TEA) NO METÓDO MEII® (MÉTODO DE ESTIMULAÇÃO INTEGRADA INTENSIVA)",
-        "year": 2025,
-        "journal": "Brazilian Journal of Implantology and Health Sciences",
-        "doi": "https://doi.org/10.36557/2674-8169.2025v7n9p1025-1041",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
         "title": "Relação entre o método de estimulação integrada intensiva (MEII®) e a análise do comportamento aplicada (ABA): revisão de literatura",
         "year": 2025,
         "journal": "Cuadernos de Educación y Desarrollo",
@@ -13032,16 +12573,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Educação Ambiental Revolucionária",
         "year": 2023,
-        "journal": "Ambiente &amp; Educação: Revista de Educação Ambiental",
+        "journal": "Ambiente & Educação: Revista de Educação Ambiental",
         "doi": "https://doi.org/10.14295/ambeduc.v28i2.14365",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "The breakdown of the anatomy memorization process",
-        "year": 2023,
-        "journal": "Journal of the Neurological Sciences",
-        "doi": "https://doi.org/10.1016/j.jns.2023.122691",
         "coAuthorIds": [],
         "crossAxis": false
       }
@@ -13065,7 +12598,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       4
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (IEE-USP). Especialista em desenvolvimento territorial, agroecologia.",
+      "pt": "Pesquisador Associado do Eixo 9 (IEE-USP). Especialista em desenvolvimento territorial, agroecologia.",
       "en": "Axis 9 Associate Researcher (IEE-USP). Specialist in Desenvolvimento Territorial, Agroecologia."
     },
     "methods": [
@@ -13086,17 +12619,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "Resiliência urbana em uma perspectiva sistêmica",
-        "year": 2021,
-        "journal": "arq.urb",
-        "doi": "https://doi.org/10.37916/arq.urb.vi32.547",
-        "coAuthorIds": [
-          "pedro-jacobi",
-          "leandro-luiz-giatti"
-        ],
-        "crossAxis": false
-      },
-      {
         "title": "APRENDIZAGEM SOCIAL E CIÊNCIA CIDADÃ NA ESCOLA: MOBILIZAÇÃO PARA ADAPTAÇÃO CLIMÁTICA",
         "year": 2026,
         "journal": "Anais do XII Enanppas 2025",
@@ -13104,6 +12626,14 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "coAuthorIds": [
           "pedro-jacobi"
         ],
+        "crossAxis": false
+      },
+      {
+        "title": "Educação baseada na natureza: uma resposta transformadora para os desafios contemporâneos",
+        "year": 2026,
+        "journal": "Portal de Livros Abertos da USP",
+        "doi": "https://doi.org/10.11606/9786588109731",
+        "coAuthorIds": [],
         "crossAxis": false
       },
       {
@@ -13127,14 +12657,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "Educação baseada na natureza: uma resposta transformadora para os desafios contemporâneos",
-        "year": 2026,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.11606/9786588109731",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
         "title": "3.2 Cenário e Cenários: População mais afetada pelo racismo ambiental no Nordeste e Sudeste do Brasil",
         "year": 2025,
         "journal": "Guia Encontro das Águas: Navegando pelo Médio Paraíba (PB) e Alto Tietê (SP)",
@@ -13148,6 +12670,17 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "journal": "Guia Encontro das Águas: Navegando pelo Médio Paraíba (PB) e Alto Tietê (SP)",
         "doi": "https://doi.org/10.55333/rima-978-65-88653-33-3_002.5",
         "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "Resiliência urbana em uma perspectiva sistêmica",
+        "year": 2021,
+        "journal": "arq.urb",
+        "doi": "https://doi.org/10.37916/arq.urb.vi32.547",
+        "coAuthorIds": [
+          "pedro-jacobi",
+          "leandro-luiz-giatti"
+        ],
         "crossAxis": false
       }
     ],
@@ -13170,8 +12703,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       7
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (IEE-USP). Especialista em educação ambiental, participação.",
-      "en": "Axis 9 Associate Researcher (IEE-USP). Specialist in Educação Ambiental, Participação."
+      "pt": "Pesquisador Associado do Eixo 9 (IEE-USP). Especialista em educação ambiental, participação.",
+      "en": "Axis 9 Associate Researcher (IEE-USP). Specialist in Environmental Education, Participação."
     },
     "methods": [
       "Educação Ambiental",
@@ -13191,6 +12724,16 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
+        "title": "Participação Comunitária e Cocriação de Soluções Climáticas com Estudantes",
+        "year": 2026,
+        "journal": "REINVENTAR O ABRIGO EM TEMPOS DE EMERGÊNCIA CLIMÁTICA",
+        "doi": "https://doi.org/10.55333/rima.978-65-83933-74-4_004",
+        "coAuthorIds": [
+          "giovanna-pereira-rosseto"
+        ],
+        "crossAxis": true
+      },
+      {
         "title": "Abrigos climáticos para o Brasil: construindo visões e imaginários a partir do planejamento colaborativo",
         "year": 2025,
         "journal": "Revista Tecnologia e Sociedade",
@@ -13203,19 +12746,9 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": true
       },
       {
-        "title": "Participação Comunitária e Cocriação de Soluções Climáticas com Estudantes",
-        "year": 2026,
-        "journal": "REINVENTAR O ABRIGO EM TEMPOS DE EMERGÊNCIA CLIMÁTICA",
-        "doi": "https://doi.org/10.55333/rima.978-65-83933-74-4_004",
-        "coAuthorIds": [
-          "giovanna-pereira-rosseto"
-        ],
-        "crossAxis": true
-      },
-      {
         "title": "Planos de Ação Climática Municipais",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "Portal de Livros Abertos da USP",
         "doi": "https://doi.org/10.11606/9786588109663",
         "coAuthorIds": [],
         "crossAxis": false
@@ -13225,14 +12758,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "year": 2026,
         "journal": "Anais do XII Enanppas 2025",
         "doi": "https://doi.org/10.29327/9786527222279.1216619",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "IDENTIDADE DOCENTE NO ENSINO SUPERIOR: ENTRE PESQUISA, ENSINO E ATUAÇÃO PROFISSIONAL",
-        "year": 2025,
-        "journal": "Docência universitária e complexidade: contexto, formação e práticas",
-        "doi": "https://doi.org/10.48209/978-65-5417-566-7",
         "coAuthorIds": [],
         "crossAxis": false
       }
@@ -13255,8 +12780,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (IEE-USP). Especialista em governança ambiental, políticas urbanas.",
-      "en": "Axis 9 Associate Researcher (IEE-USP). Specialist in Governança Ambiental, Políticas Urbanas."
+      "pt": "Pesquisador Associado do Eixo 9 (IEE-USP). Especialista em governança ambiental, políticas urbanas.",
+      "en": "Axis 9 Associate Researcher (IEE-USP). Specialist in Environmental Governance, Políticas Urbanas."
     },
     "methods": [
       "Governança Ambiental",
@@ -13303,15 +12828,15 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "micaela-trimble-nunez",
     "name": "Micaela Trimble Nuñez",
     "role": "associate",
-    "institution": "SARAS / Colab.",
-    "unit": "Governança Costeira e Hídrica",
+    "institution": "Rede Internacional",
+    "unit": "SARAS • Governança Costeira e Hídrica",
     "city": "Montevidéu / SP",
     "primaryAxis": 9,
     "secondaryAxes": [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (Governança Costeira e Hídrica). Especialista em co-gestão, pesca artesanal.",
+      "pt": "Pesquisador Associado do Eixo 9 (Governança Costeira e Hídrica). Especialista em co-gestão, pesca artesanal.",
       "en": "Axis 9 Associate Researcher (Governança Costeira e Hídrica). Specialist in Co-gestão, Pesca Artesanal."
     },
     "methods": [
@@ -13359,7 +12884,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       10
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (EACH / IEE-USP). Especialista em economia ecológica, valoração de serviços ecossistêmicos.",
+      "pt": "Pesquisador Associado do Eixo 9 (EACH / IEE-USP). Especialista em economia ecológica, valoração de serviços ecossistêmicos.",
       "en": "Axis 9 Associate Researcher (EACH / IEE-USP). Specialist in Economia Ecológica, Valoração de Serviços Ecossistêmicos."
     },
     "methods": [
@@ -13384,7 +12909,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Ciências ambientais: temas atuais",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "Editora Blucher",
         "doi": "https://doi.org/10.5151/9786555502794",
         "coAuthorIds": [
           "sueli-angelo-furlan",
@@ -13400,16 +12925,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "coAuthorIds": [
           "sueli-angelo-furlan",
           "pedro-jacobi"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "No caminho da intersetorialidade: as bases para uma governança ambiental territorial na Macrometrópole Paulista",
-        "year": 2023,
-        "journal": "Desenvolvimento e Meio Ambiente",
-        "doi": "https://doi.org/10.5380/dma.v61i0.80051",
-        "coAuthorIds": [
-          "samia-nascimento-sulaiman"
         ],
         "crossAxis": false
       },
@@ -13444,6 +12959,16 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "doi": "https://doi.org/10.29327/9786527222279.1203987",
         "coAuthorIds": [],
         "crossAxis": false
+      },
+      {
+        "title": "No caminho da intersetorialidade: as bases para uma governança ambiental territorial na Macrometrópole Paulista",
+        "year": 2023,
+        "journal": "Desenvolvimento e Meio Ambiente",
+        "doi": "https://doi.org/10.5380/dma.v61i0.80051",
+        "coAuthorIds": [
+          "samia-nascimento-sulaiman"
+        ],
+        "crossAxis": false
       }
     ],
     "orcid": "0000-0001-7822-3499",
@@ -13459,15 +12984,15 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "ricardo-sartorello",
     "name": "Ricardo Sartorello",
     "role": "associate",
-    "institution": "UMC / Colab. IEE",
-    "unit": "Geografia & Planejamento",
+    "institution": "USP",
+    "unit": "UMC • Geografia & Planejamento",
     "city": "Mogi das Cruzes, SP",
     "primaryAxis": 9,
     "secondaryAxes": [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (Geografia & Planejamento). Especialista em sig, planejamento ambiental.",
+      "pt": "Pesquisador Associado do Eixo 9 (Geografia & Planejamento). Especialista em sig, planejamento ambiental.",
       "en": "Axis 9 Associate Researcher (Geografia & Planejamento). Specialist in SIG, Planejamento Ambiental."
     },
     "methods": [
@@ -13490,6 +13015,14 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
+        "title": "Explorando a dinâmica espaço-temporal das paisagens no Brasil (2002–2020): uma perspectiva para conservação",
+        "year": 2024,
+        "journal": "GEOUSP Espaço e Tempo (Online)",
+        "doi": "https://doi.org/10.11606/issn.2179-0892.geousp.2024.230696",
+        "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
         "title": "Geografia da conservação: abordagens, limites e potencialidades",
         "year": 2023,
         "journal": "Geography Department University of Sao Paulo",
@@ -13497,14 +13030,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "coAuthorIds": [
           "sueli-angelo-furlan"
         ],
-        "crossAxis": false
-      },
-      {
-        "title": "Explorando a dinâmica espaço-temporal das paisagens no Brasil (2002–2020): uma perspectiva para conservação",
-        "year": 2024,
-        "journal": "GEOUSP Espaço e Tempo (Online)",
-        "doi": "https://doi.org/10.11606/issn.2179-0892.geousp.2024.230696",
-        "coAuthorIds": [],
         "crossAxis": false
       },
       {
@@ -13527,7 +13052,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "tatiana-tucunduva-philippi-cortese",
     "name": "Tatiana Tucunduva Philippi Cortese",
     "role": "associate",
-    "institution": "USP / UNINOVE",
+    "institution": "USP",
     "unit": "Cidades Inteligentes & Clima",
     "city": "São Paulo, SP",
     "primaryAxis": 9,
@@ -13535,7 +13060,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       7
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (Cidades Inteligentes & Clima). Especialista em adaptação em cidades, indicadores urbanos.",
+      "pt": "Pesquisador Associado do Eixo 9 (Cidades Inteligentes & Clima). Especialista em adaptação em cidades, indicadores urbanos.",
       "en": "Axis 9 Associate Researcher (Cidades Inteligentes & Clima). Specialist in Adaptação em Cidades, Indicadores Urbanos."
     },
     "methods": [
@@ -13576,7 +13101,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       6
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (FSP / IAG-USP). Especialista em qualidade do ar, emissões veiculares.",
+      "pt": "Pesquisador Associado do Eixo 9 (FSP / IAG-USP). Especialista em qualidade do ar, emissões veiculares.",
       "en": "Axis 9 Associate Researcher (FSP / IAG-USP). Specialist in Qualidade do Ar, Emissões Veiculares."
     },
     "methods": [
@@ -13600,7 +13125,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "O conteúdo da crise cíclica de superprodução de capital",
         "year": 2022,
-        "journal": "Pesquisa &amp; Debate Revista do Programa de Estudos Pós-Graduados em Economia Política",
+        "journal": "Pesquisa & Debate Revista do Programa de Estudos Pós-Graduados em Economia Política",
         "doi": "https://doi.org/10.23925/1806-9029.v34i1e60239",
         "coAuthorIds": [
           "thiago-pereira-dos-santos"
@@ -13620,14 +13145,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "year": 2025,
         "journal": "The Lancet Planetary Health",
         "doi": "https://doi.org/10.1016/j.lanplh.2025.101389",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Serva do Senhor",
-        "year": 2025,
-        "journal": "Teocomunicação",
-        "doi": "https://doi.org/10.15448/0103-314x.2025.1.47701",
         "coAuthorIds": [],
         "crossAxis": false
       },
@@ -13674,7 +13191,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (FAU-Mackenzie). Especialista em arquitetura e urbanismo, desenho urbano resiliente.",
+      "pt": "Pesquisador Associado do Eixo 9 (FAU-Mackenzie). Especialista em arquitetura e urbanismo, desenho urbano resiliente.",
       "en": "Axis 9 Associate Researcher (FAU-Mackenzie). Specialist in Arquitetura e Urbanismo, Desenho Urbano Resiliente."
     },
     "methods": [
@@ -13704,7 +13221,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "Da evidência à incidência: acesso a alimentos saudáveis e os desafios para transformar  conhecimento em políticas públicas",
+        "title": "Da evidência à incidência: acesso a alimentos saudáveis e os desafios para transformar conhecimento em políticas públicas",
         "year": 2026,
         "journal": "Anais do 64º Congresso da SOBER e XVI Congresso Mundial de Sociologia Rural (IRSA)",
         "doi": "https://doi.org/10.29327/9786527226680.1519677",
@@ -13720,15 +13237,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "Immunofluorescence Assay",
-        "year": 2025,
-        "journal": "Methods in Molecular Biology",
-        "doi": "https://doi.org/10.1007/978-1-0716-4458-4_6",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Letter to the Editor:\n                    Should Viruses Exist? A Brief Reflection on the (Re)evolution of the Virus–Life Relationship",
+        "title": "Letter to the Editor: Should Viruses Exist? A Brief Reflection on the (Re)evolution of the Virus–Life Relationship",
         "year": 2024,
         "journal": "Viral Immunology",
         "doi": "https://doi.org/10.1089/vim.2024.0037",
@@ -13772,8 +13281,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       5
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 9 (CECS-UFABC). Especialista em sensoriamento remoto, geoprocessamento.",
-      "en": "Axis 9 Associate Researcher (CECS-UFABC). Specialist in Sensoriamento Remoto, Geoprocessamento."
+      "pt": "Pesquisador Associado do Eixo 9 (CECS-UFABC). Especialista em sensoriamento remoto, geoprocessamento.",
+      "en": "Axis 9 Associate Researcher (CECS-UFABC). Specialist in Remote Sensing, Geoprocessamento."
     },
     "methods": [
       "Sensoriamento Remoto",
@@ -13795,54 +13304,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
       "coauthor"
     ],
     "publications": [
-      {
-        "title": "On the compatibility of Meinong’s Theory of Objects with Russell’s Theory of Descriptions with regards to nonexistent entities",
-        "year": 2026,
-        "journal": "Revista Ágora Filosófica",
-        "doi": "https://doi.org/10.25247/p1982-999x.2026.v26n2.p65-80",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Branch and price algorithm for the stop number minimization problem",
-        "year": 2026,
-        "journal": "Journal of Combinatorial Optimization",
-        "doi": "https://doi.org/10.1007/s10878-026-01459-8",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "&lt;span&gt;Expansion Engine&lt;/span&gt;",
-        "year": 2025,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.2139/ssrn.5462715",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Psicologia rural e questão agrária: convergências para a luta anticapitalista e por reforma agrária no Brasil",
-        "year": 2025,
-        "journal": "CONTRIBUCIONES A LAS CIENCIAS SOCIALES",
-        "doi": "https://doi.org/10.55905/revconv.18n.3-342",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Psicologia Rural e emancipação no campo brasileiro: contribuições a partir do projeto ético-político de Ignácio Martín-Baró",
-        "year": 2025,
-        "journal": "CONTRIBUCIONES A LAS CIENCIAS SOCIALES",
-        "doi": "https://doi.org/10.55905/revconv.18n.2-019",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "A Junta Brasileira Pró-Itália: os Intelectuais Católicos Brasileiros e a Guerra Ítalo-Etíope (1935-1936)",
-        "year": 2025,
-        "journal": "Catolicismo, Política e Sociedade",
-        "doi": "https://doi.org/10.47573/aya.5379.2.412.8",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
       {
         "title": "Environmental securitization in International Politics:",
         "year": 2025,
@@ -13872,7 +13333,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       11
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 10 (FEA-USP). Especialista em economia do meio ambiente, econometria climática.",
+      "pt": "Pesquisador Associado do Eixo 10 (FEA-USP). Especialista em economia do meio ambiente, econometria climática.",
       "en": "Axis 10 Associate Researcher (FEA-USP). Specialist in Economia do Meio Ambiente, Econometria Climática."
     },
     "methods": [
@@ -13921,7 +13382,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "The Impacts of Oil Palm Expansion on Deforestation in the Eastern Amazon",
         "year": 2024,
-        "journal": "Scientific Publication",
+        "journal": "SSRN Working Paper",
         "doi": "https://doi.org/10.2139/ssrn.4944872",
         "coAuthorIds": [],
         "crossAxis": false
@@ -13929,16 +13390,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Natural Gas Vehicles: Consequences to Fuel Markets and the Environment",
         "year": 2023,
-        "journal": "Scientific Publication",
+        "journal": "SocArXiv",
         "doi": "https://doi.org/10.31235/osf.io/7tvgy",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Natural Gas Vehicles: Consequences to Fuel Markets and the Environment",
-        "year": 2023,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.2139/ssrn.4600498",
         "coAuthorIds": [],
         "crossAxis": false
       },
@@ -13973,7 +13426,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       6
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 10 (FEA-USP). Especialista em economia da saúde e agricultura, microeconometria climática.",
+      "pt": "Pesquisador Associado do Eixo 10 (FEA-USP). Especialista em economia da saúde e agricultura, microeconometria climática.",
       "en": "Axis 10 Associate Researcher (FEA-USP). Specialist in Economia da Saúde e Agricultura, Microeconometria Climática."
     },
     "methods": [
@@ -14023,7 +13476,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "The effects of an elementary school reform on maternal labor outcomes",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "SSRN Working Paper",
         "doi": "https://doi.org/10.2139/ssrn.6262167",
         "coAuthorIds": [],
         "crossAxis": false
@@ -14039,16 +13492,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Marriage in the time of the HIV/AIDS epidemic",
         "year": 2025,
-        "journal": "Scientific Publication",
+        "journal": "Research Square",
         "doi": "https://doi.org/10.21203/rs.3.rs-8013255/v1",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Marriage in the Time of the Hiv/Aids Epidemic",
-        "year": 2025,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.2139/ssrn.5133024",
         "coAuthorIds": [],
         "crossAxis": false
       }
@@ -14066,7 +13511,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "diego-oliveira-brandao",
     "name": "Diego Oliveira Brandão",
     "role": "associate",
-    "institution": "Amazônia 4.0 / IEA",
+    "institution": "USP",
     "unit": "Instituto Amazônia 4.0",
     "city": "São Paulo, SP / Belém, PA",
     "primaryAxis": 11,
@@ -14075,7 +13520,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       8
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 11 (Instituto Amazônia 4.0). Especialista em restauração florestal, carbono florestal.",
+      "pt": "Pesquisador Associado do Eixo 11 (Instituto Amazônia 4.0). Especialista em restauração florestal, carbono florestal.",
       "en": "Axis 11 Associate Researcher (Instituto Amazônia 4.0). Specialist in Restauração Florestal, Carbono Florestal."
     },
     "methods": [
@@ -14098,6 +13543,16 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
+        "title": "Sociobioeconomia de Floresta em Pé: mais que preservação, uma solução econômica viável para desenvolvimento da Amazônia",
+        "year": 2023,
+        "journal": "The Conversation Brasil",
+        "doi": "https://doi.org/10.64628/ade.vfrsy3shm",
+        "coAuthorIds": [
+          "carlos-nobre"
+        ],
+        "crossAxis": false
+      },
+      {
         "title": "The Effects of Environmental Changes on Plant Species and Forest Dependent Communities in the Amazon Region",
         "year": 2022,
         "journal": "Forests",
@@ -14116,16 +13571,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "coAuthorIds": [
           "carlos-nobre",
           "lauro-euclides-soares-barata"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "Sociobioeconomia de Floresta em Pé: mais que preservação, uma solução econômica viável para desenvolvimento da Amazônia",
-        "year": 2023,
-        "journal": "Scientific Publication",
-        "doi": "https://doi.org/10.64628/ade.vfrsy3shm",
-        "coAuthorIds": [
-          "carlos-nobre"
         ],
         "crossAxis": false
       }
@@ -14152,7 +13597,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       10
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 11 (NAEA-UFPA). Especialista em economia agrária amazônica, sistemas bioeconômicos.",
+      "pt": "Pesquisador Associado do Eixo 11 (NAEA-UFPA). Especialista em economia agrária amazônica, sistemas bioeconômicos.",
       "en": "Axis 11 Associate Researcher (NAEA-UFPA). Specialist in Economia Agrária Amazônica, Sistemas Bioeconômicos."
     },
     "methods": [
@@ -14183,15 +13628,15 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "lauro-euclides-soares-barata",
     "name": "Lauro Euclides Soares Barata",
     "role": "associate",
-    "institution": "UFOPA / UNICAMP",
-    "unit": "Química de Produtos Naturais",
+    "institution": "UNICAMP",
+    "unit": "UFOPA • Química de Produtos Naturais",
     "city": "Santarém, PA",
     "primaryAxis": 11,
     "secondaryAxes": [
       8
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 11 (Química de Produtos Naturais). Especialista em fitoquímica amazônica, óleos e ativos da biodiversidade.",
+      "pt": "Pesquisador Associado do Eixo 11 (Química de Produtos Naturais). Especialista em fitoquímica amazônica, óleos e ativos da biodiversidade.",
       "en": "Axis 11 Associate Researcher (Química de Produtos Naturais). Specialist in Fitoquímica Amazônica, Óleos e Ativos da Biodiversidade."
     },
     "methods": [
@@ -14212,28 +13657,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
-        "title": "The Effects of Environmental Changes on Plant Species and Forest Dependent Communities in the Amazon Region",
-        "year": 2022,
-        "journal": "Forests",
-        "doi": "https://doi.org/10.3390/f13030466",
-        "coAuthorIds": [
-          "diego-oliveira-brandao",
-          "carlos-nobre"
-        ],
-        "crossAxis": false
-      },
-      {
-        "title": "The effects of Amazon deforestation on non-timber forest products",
-        "year": 2021,
-        "journal": "Regional Environmental Change",
-        "doi": "https://doi.org/10.1007/s10113-021-01836-5",
-        "coAuthorIds": [
-          "carlos-nobre",
-          "diego-oliveira-brandao"
-        ],
-        "crossAxis": false
-      },
-      {
         "title": "PERCURSO HISTÓRICO DA IMPLEMENTAÇÃO DO PROGRAMA BOSQUES PARA A MITIGAÇÃO DA MUDANÇA CLIMÁTICA DO PERU",
         "year": 2024,
         "journal": "Sociedade, natureza e desenvolvimento na Amazônia - Volume 04",
@@ -14250,11 +13673,33 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
+        "title": "The Effects of Environmental Changes on Plant Species and Forest Dependent Communities in the Amazon Region",
+        "year": 2022,
+        "journal": "Forests",
+        "doi": "https://doi.org/10.3390/f13030466",
+        "coAuthorIds": [
+          "diego-oliveira-brandao",
+          "carlos-nobre"
+        ],
+        "crossAxis": false
+      },
+      {
         "title": "Two Woody Scented Oils from the Amazonian Forest",
         "year": 2022,
         "journal": "Journal of the Brazilian Chemical Society",
         "doi": "https://doi.org/10.21577/0103-5053.20210136",
         "coAuthorIds": [],
+        "crossAxis": false
+      },
+      {
+        "title": "The effects of Amazon deforestation on non-timber forest products",
+        "year": 2021,
+        "journal": "Regional Environmental Change",
+        "doi": "https://doi.org/10.1007/s10113-021-01836-5",
+        "coAuthorIds": [
+          "carlos-nobre",
+          "diego-oliveira-brandao"
+        ],
         "crossAxis": false
       }
     ],
@@ -14270,8 +13715,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "luciana-cristina-de-sousa-vieira",
     "name": "Luciana Cristina de Sousa Vieira",
     "role": "associate",
-    "institution": "IEA-USP / Amazônia 4.0",
-    "unit": "Amazônia 4.0",
+    "institution": "USP",
+    "unit": "IEA-USP • Amazônia 4.0",
     "city": "São Paulo, SP / PA",
     "primaryAxis": 11,
     "secondaryAxes": [
@@ -14279,7 +13724,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 11 (Amazônia 4.0). Especialista em capacitação comunitária, biofábricas amazônia 4.0.",
+      "pt": "Pesquisador Associado do Eixo 11 (Amazônia 4.0). Especialista em capacitação comunitária, biofábricas amazônia 4.0.",
       "en": "Axis 11 Associate Researcher (Amazônia 4.0). Specialist in Capacitação Comunitária, Biofábricas Amazônia 4.0."
     },
     "methods": [
@@ -14308,7 +13753,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "Résidence universitaire et espace de circulation des savoirs scientifiques brésiliens : la Maison du Brésil à Paris (1959-1968)",
+        "title": "Résidence universitaire et espace de circulation des savoirs scientifiques brésiliens : la Maison du Brésil à Paris (1959-1968)",
         "year": 2026,
         "journal": "Brésil(s)",
         "doi": "https://doi.org/10.4000/16dun",
@@ -14340,14 +13785,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "Constituições do Brasil e os direitos das mulheres: 200 anos de resiliência feminista",
-        "year": 2025,
-        "journal": "Revista Insted de Direito",
-        "doi": "https://doi.org/10.62559/redir.v2i1.158",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
         "title": "Desafios na Organização Regional das Políticas de Saúde Mental no Brasil pós- pandemia",
         "year": 2025,
         "journal": "Boletim do Instituto de Saúde - BIS",
@@ -14368,8 +13805,8 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "id": "nathalia-cristina-costa-do-nascimento",
     "name": "Nathalia Cristina Costa do Nascimento",
     "role": "associate",
-    "institution": "IEA-USP / Amazônia 4.0",
-    "unit": "Amazônia 4.0",
+    "institution": "USP",
+    "unit": "IEA-USP • Amazônia 4.0",
     "city": "São Paulo, SP / PA",
     "primaryAxis": 11,
     "secondaryAxes": [
@@ -14377,7 +13814,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       9
     ],
     "bio": {
-      "pt": "Pesquisador(a) Associado(a) do Eixo 11 (Amazônia 4.0). Especialista em geoprocessamento amazônico, cadeias produtivas.",
+      "pt": "Pesquisador Associado do Eixo 11 (Amazônia 4.0). Especialista em geoprocessamento amazônico, cadeias produtivas.",
       "en": "Axis 11 Associate Researcher (Amazônia 4.0). Specialist in Geoprocessamento Amazônico, Cadeias Produtivas."
     },
     "methods": [
@@ -14401,7 +13838,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Amazonian Forest: The Products of Agroecological Systems: Considerations about the Natural Forest and Economic Exploitation for its Conservation and How to Develop Sustainable Agroforestry Systems that Induce the Reduction of Deforestation",
         "year": 2021,
-        "journal": "Scientific Publication",
+        "journal": "Inter-American Development Bank (IDB)",
         "doi": "https://doi.org/10.18235/0003693",
         "coAuthorIds": [
           "carlos-nobre"
@@ -14452,7 +13889,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
       {
         "title": "Urban climate characteristics simulated by convection-permitting models over the main metropolitan regions of southeastern Brazil",
         "year": 2026,
-        "journal": "Scientific Publication",
+        "journal": "EGU General Assembly",
         "doi": "https://doi.org/10.5194/egusphere-egu26-5906",
         "coAuthorIds": [
           "rosmeri-rocha",
@@ -14529,64 +13966,7 @@ export const SEED_RESEARCHERS: Researcher[] = [
     "availability": [
       "coauthor"
     ],
-    "publications": [
-      {
-        "title": "Biblia y Derechos Humanos: Fuente de sentido ante la dignidad humana transgredida",
-        "year": 2026,
-        "journal": "Salmanticensis",
-        "doi": "https://doi.org/10.36576/2660-955x.73.155",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Die Körpergesten Jesu in den Evangelien",
-        "year": 2026,
-        "journal": "Concilium",
-        "doi": "https://doi.org/10.5771/0588-9804-2026-3-241",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "The Relationship Between Submission and Sacrifice in the First Letter of Peter",
-        "year": 2025,
-        "journal": "Religions",
-        "doi": "https://doi.org/10.3390/rel16050655",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Edificar un lugar para Dios en contexto latinoamericano según la Primera carta de Pedro",
-        "year": 2024,
-        "journal": "Teología",
-        "doi": "https://doi.org/10.46553/teo.61.144.2024.p129-156",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "EL ROL DE LA UNIVERSIDAD EN BENEDICTO XVI E IGNACIO ELLACURÍA SJ: CLAVES PARA PENSAR EL APORTE DE LAS UNIVERSIDADES CATÓLICAS A LA SOCIEDAD DEL SIGLO XXI",
-        "year": 2024,
-        "journal": "Perspectiva Teológica",
-        "doi": "https://doi.org/10.20911/21768757v56n2p551/2024",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Libre para liberar y ser libres. La actualidad de Éxodo 3,7-10",
-        "year": 2023,
-        "journal": "Revista Latinoamericana de Teología",
-        "doi": "https://doi.org/10.51378/rlt.v40i119.10878",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "La Biblia como fuente original para los derechos humanos",
-        "year": 2023,
-        "journal": "Revista Latinoamericana de Teología",
-        "doi": "https://doi.org/10.51378/rlt.v40i119.10877",
-        "coAuthorIds": [],
-        "crossAxis": false
-      }
-    ],
+    "publications": [],
     "orcid": "0009-0003-7829-167X",
     "homeState": "SP",
     "studiedStates": [
@@ -14749,22 +14129,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": false
       },
       {
-        "title": "&lt;b&gt;DEFICIÊNCIA DE MICRONUTRIENTES E TRANSTORNOS NEUROPSIQUIÁTRICOS: EVIDÊNCIAS PARA INTERVENÇÕES EM REPOSIÇÃO E TERAPIAS EMERGENTES&lt;/b&gt;",
-        "year": 2026,
-        "journal": "International Integralize Scientific",
-        "doi": "https://doi.org/10.63391/vhs1k967",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Criatividade algorítmica da inteligência artificial",
-        "year": 2026,
-        "journal": "TECCOGS: Revista Digital de Tecnologias Cognitivas",
-        "doi": "https://doi.org/10.23925/1984-3585.2026i33p86-101",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
         "title": "A Wounded Hemispheric Order",
         "year": 2026,
         "journal": "CEBRI-Revista: Brazilian Journal of International Affairs",
@@ -14777,22 +14141,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "year": 2025,
         "journal": "Revista ft",
         "doi": "https://doi.org/10.69849/revistaft/ra10202512182133",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Terapia capilar na barbearia: transição entre tendência e responsabilidade profissional",
-        "year": 2024,
-        "journal": "RCMOS - Revista Científica Multidisciplinar O Saber",
-        "doi": "https://doi.org/10.51473/rcmos.v1i2.2025.1908",
-        "coAuthorIds": [],
-        "crossAxis": false
-      },
-      {
-        "title": "Intelectuais e o horizonte democrático no Paraguai  (1978-1986)",
-        "year": 2024,
-        "journal": "Intellèctus",
-        "doi": "https://doi.org/10.12957/intellectus.2024.84970",
         "coAuthorIds": [],
         "crossAxis": false
       }
@@ -14908,9 +14256,9 @@ export const SEED_RESEARCHERS: Researcher[] = [
         "crossAxis": true
       },
       {
-        "title": "NOÇÕES ECOFEMINISTAS EMERGENTES NA  ANIMAÇÃO ABUELA GRILLO: O CINEMA COMO PALCO PARA ALIANÇAS  INESPERADAS",
+        "title": "NOÇÕES ECOFEMINISTAS EMERGENTES NA ANIMAÇÃO ABUELA GRILLO: O CINEMA COMO PALCO PARA ALIANÇAS INESPERADAS",
         "year": 2023,
-        "journal": "Qual interdisciplinaridade está em jogo? Debates sobre processos  comunicacionais e educativos",
+        "journal": "Qual interdisciplinaridade está em jogo? Debates sobre processos comunicacionais e educativos",
         "doi": "https://doi.org/10.29327/5346256.1-10",
         "coAuthorIds": [],
         "crossAxis": false
@@ -15000,6 +14348,16 @@ export const SEED_RESEARCHERS: Researcher[] = [
     ],
     "publications": [
       {
+        "title": "Participação Comunitária e Cocriação de Soluções Climáticas com Estudantes",
+        "year": 2026,
+        "journal": "REINVENTAR O ABRIGO EM TEMPOS DE EMERGÊNCIA CLIMÁTICA",
+        "doi": "https://doi.org/10.55333/rima.978-65-83933-74-4_004",
+        "coAuthorIds": [
+          "leonardo-callori-kefalas"
+        ],
+        "crossAxis": true
+      },
+      {
         "title": "Abrigos climáticos para o Brasil: construindo visões e imaginários a partir do planejamento colaborativo",
         "year": 2025,
         "journal": "Revista Tecnologia e Sociedade",
@@ -15008,16 +14366,6 @@ export const SEED_RESEARCHERS: Researcher[] = [
           "leonardo-callori-kefalas",
           "pedro-henrique-campello-torres",
           "pedro-jacobi"
-        ],
-        "crossAxis": true
-      },
-      {
-        "title": "Participação Comunitária e Cocriação de Soluções Climáticas com Estudantes",
-        "year": 2026,
-        "journal": "REINVENTAR O ABRIGO EM TEMPOS DE EMERGÊNCIA CLIMÁTICA",
-        "doi": "https://doi.org/10.55333/rima.978-65-83933-74-4_004",
-        "coAuthorIds": [
-          "leonardo-callori-kefalas"
         ],
         "crossAxis": true
       }

@@ -1,13 +1,14 @@
 {
   "name": "climares-hub",
   "private": true,
-  "version": "1.0.0",
+  "version": "3.0.0",
   "type": "module",
-  "description": "Hub Interdisciplinar dos 11 Eixos do CEPID CLIMARES (IEE-USP / FAPESP)",
+  "description": "Observatório Científico Interdisciplinar dos 11 Eixos do CEPID CLIMARES (IEE-USP / FAPESP)",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
+    "curate:data": "node scripts/curate-seed-data.mjs",
     "sync:openalex": "node scripts/sync-openalex.mjs"
   },
   "dependencies": {

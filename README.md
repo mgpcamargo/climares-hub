@@ -1,34 +1,54 @@
-# CLIMARES Hub — Rede Interdisciplinar dos 11 Eixos (CEPID / FAPESP)
+# CLIMARES — Observatório Científico Interdisciplinar (v3.0)
 
-Plataforma interativa construída para combater silos entre os **11 Eixos Temáticos do CEPID CLIMARES** (sediado no IEE-USP), conectando pesquisadores de todas as instituições parceiras (USP, UNICAMP, CEMADEN, INPE, UNESP e rede associada) por meio de grafos vivos, sobreposição territorial e encaixes automáticos de **Ofertas ↔ Demandas**.
+**Live:** [https://mgpcamargo.github.io/climares-hub/](https://mgpcamargo.github.io/climares-hub/)  
+**Centro:** CEPID CLIMARES — *Centro de Pesquisa em Resiliência Climática e Sustentabilidade* (FAPESP `2024/00949-5` · Sede IEE-USP)
 
-- **Idioma principal:** Português do Brasil (`PT-BR`), com alternância acessória para Inglês (`EN`).
+Observatório interdisciplinar concebido para mapear empiricamente a colaboração científica, combater silos temáticos e articular os **11 Eixos de Pesquisa** do CEPID CLIMARES em torno de dados, modelos, territórios críticos e produção verificada (`PT-BR` / `EN`).
 
-## Principais Módulos
+---
 
-1. **Grafo da Rede (Observatório Canvas 60fps):** 3 layouts (*Anel dos 11 Eixos*, *Cascata de Impacto*, *Força Orgânica*), lente anti-silo (*Só Pontes entre Eixos*, *Pontes Latentes*), camadas de nós (*Territórios*, *Perigos*, *Dados/Ferramentas*, *Missões*), filtro por nível de carreira (ex.: pós-docs/doutorandos), foco em par de eixos e destaque *Ego*.
-2. **Constelação dos 11 Eixos & Telemetria de Silos:** Constelação radial interativa + Matriz de Acoplamento 11×11 (identificando pares com alta sinergia latente e zero colaborações ativas), ranking de *Articuladores Transversais* e exportação de relatórios FAPESP (`.md` e `.csv`).
-3. **Ofertas ↔ Demandas (Handshakes):** Pareamento automático entre o que cada pesquisador produz (ex.: projeções CMIP7, manchas SAR, modelos SWAT/CGE) e o que outros eixos precisam, com **Gerador de Apresentação** pronto para WhatsApp e E-mail.
-4. **Mapa de Territórios Compartilhados:** Mapa real dos 27 estados brasileiros (`d3-geo`) revelando convergência de múltiplos eixos nas mesmas bacias e regiões críticas (*RMSP*, *Litoral Norte SP*, *Xingu*, *Cantareira/PCJ*, *RS 2024*, etc.).
-5. **Pessoas & Acervo (CLIMARES Commons):** Diretório pesquisável com links para Lattes, ORCID, BV FAPESP, OpenAlex e catálogo de bases/ferramentas compartilhadas.
-6. **Missões Transversais:** Iniciativas conjuntas com roda de cobertura dos 11 Eixos e cadeiras abertas para convidar grupos faltantes.
+## Arquitetura de Módulos (v3.0)
 
-## Desenvolvimento Local
+1. **Síntese (`Overview`)**
+   - Painel editorial com diagrama radial vivo de acoplamento entre os 11 Eixos, telemetria consolidada (173 pesquisadores, 24 instituições normalizadas, bibliografia única higienizada, coautorias intra e inter-eixos e pontes latentes).
+   - Arquitetura estruturada em **4 Macro-Domínios** (*Base Física & Riscos*, *Sistemas Críticos & Nexo*, *Sociedade, Economia & Carbono* e *Âncoras Transversais*) com dossiê interativo de cada eixo.
+2. **Rede & Matriz (`Network & 11×11 Silo Matrix`)**
+   - **Constelação Completa (173 Pesquisadores):** Grafo de forças em Canvas HiDPI (60fps) agrupando todos os membros em torno dos centros gravitacionais dos 11 Eixos, com destaque para articuladores transversais, modo Ego e comparador bipartite (`Eixo A ↔ Eixo B`).
+   - **Órbita dos 11 Eixos:** Fluxos agregados de coautoria real vs. sinergia temática latente.
+   - **Matriz de Acoplamento & Silos 11×11:** Mapa de calor empírico identificando pares consolidados e oportunidades prioritárias anti-silo (*alta convergência temática/territorial e zero artigos conjuntos*), com exportação instantânea de **Relatório FAPESP (`.md`)** e **Matriz (`.csv`)**.
+3. **Atlas Territorial (`Cartographic Atlas`)**
+   - Cartografia interativa dos 27 Estados brasileiros (`d3-geo` + `d3-zoom`) com malha de coordenadas, câmeras regionais de 1 clique (*Brasil*, *Zoom Sudeste / Bacias SP*, *Amazônia*, *Sul*, *Semiárido*) e **Alvos Radiais Multi-Eixos** sem sobreposição visual.
+   - Diagnóstico automático de cobertura dos 11 Eixos por território (destacando eixos presentes e lacunas de integração).
+4. **Pesquisadores (`Scientific Roster`)**
+   - Diretório dos 173 membros com filtros por eixo (primário e secundário), faixa de carreira, instituição normalizada, ordenação por impacto/centralidade e alternância entre grade de cartões e tabela acadêmica densa.
+   - Gaveta detalhada de perfil com bio, identificadores verificados (OpenAlex, ORCID, Lattes, BV FAPESP, Scholar, GitHub), coautores na rede, publicações e recomendações em outros eixos.
+5. **Produção & Acervo (`Papers & CLIMARES Commons`)**
+   - **Bibliografia Verificada:** Busca transversal em centenas de artigos únicos com histograma anual interativo (`2020–2026`), filtro de coautoria inter-eixos e links DOI.
+   - **CLIMARES Commons:** Catálogo de ferramentas abertas, modelos regionais e bases observacionais do Centro (incluindo *CMIP7 Area Explorer*, *RegCM5/Eta*, *Rede CEMADEN*, *Matrizes NEREUS*, *LSF-IEE*, *Amazônia 4.0*, entre outros).
+6. **Conexões & Mural (`Matchmaker & Live Board`)**
+   - **Matchmaker Inter-Eixos:** Pareamento personalizado por eixo ou pesquisador com gerador de apresentação científica para E-mail e WhatsApp (remetente persistente).
+   - **Mural & Fórum Ao Vivo:** Sincronizado em tempo real via API pública de GitHub Issues.
+7. **Paleta Global de Busca Rápida (`⌘K` / `Ctrl+K`)**
+   - Navegação instantânea por teclado entre pesquisadores, eixos, territórios, ferramentas e artigos.
+
+---
+
+## Desenvolvimento Local & Curadoria de Dados
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Importando a Planilha Real do CLIMARES
+- **Curadoria e higienização empírica (OpenAlex / Crossref / DOI):**
+  ```bash
+  npm run curate:data
+  ```
+- **Build de produção:**
+  ```bash
+  npm run build
+  ```
 
-- **No navegador:** clique em **Importar CSV / Sync** no topo do Hub, baixe o modelo `climares_equipe_modelo.csv` e suba o cadastro oficial da equipe.
-- **Sincronização automática OpenAlex / ORCID:** coloque a lista com ORCIDs em `data/roster.json` e execute `npm run sync:openalex` (ou deixe o workflow `.github/workflows/sync-and-deploy.yml` rodar semanalmente).
+## Publicação Contínua
 
-## Publicação Online (Sem Conflito com `cmip7-downloader`)
-
-O projeto usa `base: './'` no Vite, funcionando em qualquer subpasta ou domínio:
-
-- **GitHub Project Pages (imediato):** crie um repositório `climares-hub`, faça push para `main` e ative **Settings → Pages → GitHub Actions**. Ficará online em `https://<seu-usuario>.github.io/climares-hub/` em paralelo ao `cmip7-downloader`.
-- **GitHub Organization Pages (recomendado para o Centro):** crie a organização `climares-hub` para publicar em `https://climares-hub.github.io` (e futuramente apontar `hub.climares.usp.br` via CNAME).
-- **Cloudflare Pages / Vercel:** conecte o repositório e use `npm run build` com diretório de saída `dist`.
+Todo `push` na branch `main` aciona o workflow [`.github/workflows/sync-and-deploy.yml`](.github/workflows/sync-and-deploy.yml), publicando automaticamente em `https://mgpcamargo.github.io/climares-hub/`.

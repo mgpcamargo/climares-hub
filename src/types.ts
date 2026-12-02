@@ -162,6 +162,31 @@ export interface LatentBridge {
   alreadyConnected: boolean;
 }
 
+export interface AxisMatrixCell {
+  axisA: AxisId;
+  axisB: AxisId;
+  coauthorEdges: number;
+  jointPapers: number;
+  latentBridges: number;
+  topBridgeScore: number;
+  sampleTopic?: string;
+  status: 'strong' | 'emerging' | 'silo_opportunity' | 'low';
+}
+
+export interface CommonsItem {
+  id: string;
+  kind: 'tool' | 'dataset' | 'model' | 'observatory';
+  title: Localized;
+  summary: Localized;
+  axisId: AxisId;
+  relatedAxes: AxisId[];
+  stewardIds: string[];
+  unit: string;
+  tags: string[];
+  url?: string;
+  format?: string;
+}
+
 export type MuralFolderId =
   | 'all'
   | 'general'
@@ -210,4 +235,4 @@ export interface MuralPost {
   replies?: MuralReply[];
 }
 
-export type HubView = 'people' | 'graph' | 'map' | 'mural';
+export type HubView = 'overview' | 'graph' | 'map' | 'people' | 'commons' | 'mural';
